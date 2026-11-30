@@ -1,0 +1,470 @@
+{
+  "asOf": "2026-11-30",
+  "days": 14,
+  "items": [
+    {
+      "row": "pubmed-gut-trials",
+      "lane": "gut",
+      "pmid": "43073813",
+      "doi": "10.1186/s12876-026-05252-z",
+      "title": "Oxycodone intervention causes immediate shift in microbiota composition and faecal SCFA accumulation in healthy humans.",
+      "journal": "BMC gastroenterology",
+      "date": "2026/09/01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43073813/",
+      "authors": "Nielsen LVB, Østergaard SK, Schwab C"
+    },
+    {
+      "row": "pubmed-gut-trials",
+      "lane": "gut",
+      "pmid": "43040264",
+      "doi": "10.1186/s12872-026-06399-z",
+      "title": "The gut-heart axis in atrial fibrillation: a systematic review and meta-analysis of microbiome composition and trimethylamine N-oxide concentration.",
+      "journal": "BMC cardiovascular disorders",
+      "date": "2026/08/21",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43040264/",
+      "authors": "Zając M, Kloska Z, Maślanka M"
+    },
+    {
+      "row": "pubmed-enzymes",
+      "lane": "enzymes",
+      "pmid": "43095000",
+      "doi": "10.3389/fmicb.2026.1943192",
+      "title": "Expression, purification and broad-spectrum antibacterial characterization of Pseudomonas aeruginosa phage PPAT endolysin.",
+      "journal": "Frontiers in microbiology",
+      "date": "2026/11/11",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43095000/",
+      "authors": "Xu L, Yang X, Hao R"
+    },
+    {
+      "row": "pubmed-enzymes",
+      "lane": "enzymes",
+      "pmid": "43093772",
+      "doi": "10.3390/pharmaceutics18111488",
+      "title": "A Self-Reinforcing Cu-Based Dual-Network Composite Hydrogel for Effective Bleeding Wound Management.",
+      "journal": "Pharmaceutics",
+      "date": "2026/11/18",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43093772/",
+      "authors": "Huang H, Zhang Y, Li B"
+    },
+    {
+      "row": "pubmed-enzymes",
+      "lane": "enzymes",
+      "pmid": "43087248",
+      "doi": "10.3390/gels12111044",
+      "title": "Lysozyme-Based Hydrogels: Molecular Assembly, Structural Engineering, and Multifunctional Applications.",
+      "journal": "Gels (Basel, Switzerland)",
+      "date": "2026/11/13",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43087248/",
+      "authors": "Liu T, Lv C, Li W"
+    },
+    {
+      "row": "pubmed-enzymes",
+      "lane": "enzymes",
+      "pmid": "43087159",
+      "doi": "10.3390/gels12110954",
+      "title": "Blue(®)M in Dentistry: A Narrative Review of Human Clinical Evidence and Applications.",
+      "journal": "Gels (Basel, Switzerland)",
+      "date": "2026/10/23",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43087159/",
+      "authors": "Nagy ÁT, Bogdán S, Joób-Fancsaly Á"
+    },
+    {
+      "row": "pubmed-enzymes",
+      "lane": "enzymes",
+      "pmid": "43083591",
+      "doi": "10.3390/toxics14110981",
+      "title": "Risk Assessment of Bromelain in Foods and Food Supplements.",
+      "journal": "Toxics",
+      "date": "2026/11/03",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43083591/",
+      "authors": "Hirth E, Sproll C, Franke H"
+    },
+    {
+      "row": "pubmed-enzymes",
+      "lane": "enzymes",
+      "pmid": "43079533",
+      "doi": "10.1186/s12951-026-04962-6",
+      "title": "Hyperglycemia-driven pH-gated multi-enzyme cascade nanoparticle microneedles for programmed therapy of diabetic infected wounds.",
+      "journal": "Journal of nanobiotechnology",
+      "date": "2026/09/01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43079533/",
+      "authors": "Wang J, Zhang H, Li Y"
+    },
+    {
+      "row": "pubmed-enzymes",
+      "lane": "enzymes",
+      "pmid": "43079234",
+      "doi": "10.1186/s12866-026-05540-4",
+      "title": "Synergistic effects of bacteriophages combined with antibiotics against multidrug-resistant uropathogenic Klebsiella pneumoniae.",
+      "journal": "BMC microbiology",
+      "date": "2026/09/02",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43079234/",
+      "authors": "Nawaz A, Affan RF, Alessa AH"
+    },
+    {
+      "row": "pubmed-enzymes",
+      "lane": "enzymes",
+      "pmid": "43076568",
+      "doi": "10.1021/acsnano.6c15886",
+      "title": "Janus Biofuel Cells for Electrosynergistic Enhancement of Microenvironment-Adaptive Cascade Catalysis in Infected Diabetic Wound Healing.",
+      "journal": "ACS nano",
+      "date": "2026/11/24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43076568/",
+      "authors": "Zhang G, Gao T, Ren S"
+    },
+    {
+      "row": "pubmed-enzymes",
+      "lane": "enzymes",
+      "pmid": "43070697",
+      "doi": "10.1039/d6tb02075e",
+      "title": "Multifunctional lysozyme/Zn(3)(PO(4))(2) hybrid nanoflowers: integrating pH-triggered Zn(2+) release and peroxidase-like activity for multidrug-resistant pathogen inactivation.",
+      "journal": "Journal of materials chemistry. B",
+      "date": "2026/11/23",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43070697/",
+      "authors": "Vijayan VN, Pratap A, George JA"
+    },
+    {
+      "row": "pubmed-enzymes",
+      "lane": "enzymes",
+      "pmid": "43055773",
+      "doi": "10.1007/s00253-026-14084-6",
+      "title": "Comparison of enzymes and amyloid hexapeptide for antibiofilm activity.",
+      "journal": "Applied microbiology and biotechnology",
+      "date": "2026/11/04",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43055773/",
+      "authors": "Yan Y, Huang Y, Yang S"
+    },
+    {
+      "row": "pubmed-enzymes",
+      "lane": "enzymes",
+      "pmid": "43043376",
+      "doi": "10.1021/acsabm.6c01962",
+      "title": "Versatile Metal Alloy Nanozymes Mimicking Neutrophil Enzymatic Cascades for Chloride-Driven Halogenation in Complex Biological Media.",
+      "journal": "ACS applied bio materials",
+      "date": "2026/11/17",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43043376/",
+      "authors": "Wang Q, Song D, Xu W"
+    },
+    {
+      "row": "rss-nature-microbiology",
+      "lane": "immunity",
+      "title": "Ebola virus-based antibody products cross-neutralize 2026 Bundibugyo virus glycoprotein",
+      "url": "https://www.nature.com/articles/s41564-026-02563-5",
+      "date": ""
+    },
+    {
+      "row": "rss-nature-microbiology",
+      "lane": "immunity",
+      "title": "Epithelial cell adhesion molecule on alveolar macrophages promotes the clearance of pulmonary bacterial infections",
+      "url": "https://www.nature.com/articles/s41564-026-02541-x",
+      "date": ""
+    },
+    {
+      "row": "rss-nature-microbiology",
+      "lane": "immunity",
+      "title": "Mapping unsolved lipidomes accelerates lipid discovery in major bacterial pathogens",
+      "url": "https://www.nature.com/articles/s41564-026-02525-x",
+      "date": ""
+    },
+    {
+      "row": "rss-nature-microbiology",
+      "lane": "immunity",
+      "title": "Temperature-sensitive <i>N</i><sup>6</sup>-methyladenosine interactions prime the malaria parasite for transmission",
+      "url": "https://www.nature.com/articles/s41564-026-02516-y",
+      "date": ""
+    },
+    {
+      "row": "rss-nature-microbiology",
+      "lane": "immunity",
+      "title": "Sources and drivers of antibiotic resistance genes across rivers and lakes",
+      "url": "https://www.nature.com/articles/s41564-026-02545-7",
+      "date": ""
+    },
+    {
+      "row": "rss-nature-microbiology",
+      "lane": "immunity",
+      "title": "<i>Mycobacterium tuberculosis</i> calls the cough",
+      "url": "https://www.nature.com/articles/s41564-026-02546-6",
+      "date": ""
+    },
+    {
+      "row": "rss-nature-microbiology",
+      "lane": "immunity",
+      "title": "Time-resolved single-cell phenotyping identifies two major classes of antimicrobial peptides with shared principles and key trade-offs",
+      "url": "https://www.nature.com/articles/s41564-026-02539-5",
+      "date": ""
+    },
+    {
+      "row": "rss-nature-microbiology",
+      "lane": "immunity",
+      "title": "A conserved oscillatory system that positions the divisome in Archaea",
+      "url": "https://www.nature.com/articles/s41564-026-02551-9",
+      "date": ""
+    },
+    {
+      "row": "rss-isapp",
+      "lane": "gut",
+      "title": "Strengthening connections with Japan’s biotic research community",
+      "url": "https://isappscience.org/strengthening-connections-with-japans-biotic-research-community/",
+      "date": "Fri, 27 Nov 2026 20:31:59"
+    },
+    {
+      "row": "rss-isapp",
+      "lane": "gut",
+      "title": "Beyond biotic categories: towards a mechanistic concept of biotic exposure",
+      "url": "https://isappscience.org/towards-a-mechanistic-concept-of-biotic-exposure/",
+      "date": "Fri, 27 Nov 2026 04:45:59"
+    },
+    {
+      "row": "rss-isapp",
+      "lane": "gut",
+      "title": "Predicting responses to prebiotic fibres: linking microbiota, function and clinical outcomes",
+      "url": "https://isappscience.org/predicting-responses-to-prebiotic-fibres/",
+      "date": "Tue, 03 Nov 2026 19:03:56"
+    },
+    {
+      "row": "rss-isapp",
+      "lane": "gut",
+      "title": "Next-generation probiotics: beyond lactic acid bacteria to untapped taxa and engineered strains for better health",
+      "url": "https://isappscience.org/next-generation-probiotics-beyond-lab/",
+      "date": "Tue, 03 Nov 2026 17:58:22"
+    },
+    {
+      "row": "rss-isapp",
+      "lane": "gut",
+      "title": "Reflections from outgoing ISAPP board member, Prof. Seppo Salminen",
+      "url": "https://isappscience.org/outgoing-isapp-board-member-prof-seppo-salminen/",
+      "date": "Fri, 30 Oct 2026 04:40:58"
+    },
+    {
+      "row": "rss-isapp",
+      "lane": "gut",
+      "title": "A pioneer of probiotics for women’s health",
+      "url": "https://isappscience.org/a-pioneer-of-probiotics-for-womens-health/",
+      "date": "Wed, 28 Oct 2026 21:44:32"
+    },
+    {
+      "row": "rss-isapp",
+      "lane": "gut",
+      "title": "Expert in maternal-infant nutrition and health joins ISAPP board of directors",
+      "url": "https://isappscience.org/expert-maternal-infant-nutrition-health-joins-isapp-board/",
+      "date": "Wed, 28 Oct 2026 21:20:16"
+    },
+    {
+      "row": "rss-isapp",
+      "lane": "gut",
+      "title": "ISAPP President Prof. Maria Marco Honored with LABIP Award at 15th Annual International Symposium on Lactic Acid Bacteria",
+      "url": "https://isappscience.org/maria-marco-labip-award/",
+      "date": "Fri, 25 Sep 2026 06:48:22"
+    },
+    {
+      "row": "rss-isapp",
+      "lane": "gut",
+      "title": "Harnessing the power of fermented foods as bioactive delivery systems",
+      "url": "https://isappscience.org/fermented-foods-as-bioactive-delivery-systems/",
+      "date": "Fri, 25 Sep 2026 06:22:25"
+    },
+    {
+      "row": "rss-isapp",
+      "lane": "gut",
+      "title": "Speaker spotlight: Prof. Michael Gänzle on current directions in research on lactobacilli",
+      "url": "https://isappscience.org/speaker-spotlight-prof-michael-ganzle-on-current-directions-in-research-on-lactobacilli/",
+      "date": "Sat, 29 Aug 2026 23:05:53"
+    },
+    {
+      "row": "rss-isapp",
+      "lane": "gut",
+      "title": "Better study design for better probiotic science",
+      "url": "https://isappscience.org/better-study-design-for-better-probiotic-science/",
+      "date": "Wed, 19 Aug 2026 04:56:15"
+    },
+    {
+      "row": "rss-isapp",
+      "lane": "gut",
+      "title": "Expert insights into skin microbiome research and translation",
+      "url": "https://isappscience.org/expert-insights-into-skin-microbiome-research-and-translation/",
+      "date": "Mon, 27 Jul 2026 05:02:04"
+    },
+    {
+      "row": "rss-gut-bmj",
+      "lane": "gut",
+      "title": "CAF-macrophage crosstalk fuels immunotherapy resistance",
+      "url": "http://gut.bmj.com/cgi/content/short/75/12/2301?rss=1",
+      "date": ""
+    },
+    {
+      "row": "rss-gut-bmj",
+      "lane": "gut",
+      "title": "Gut feeling: extracellular vesicles dictate livers susceptibility to colorectal cancer metastasis",
+      "url": "http://gut.bmj.com/cgi/content/short/75/12/2302?rss=1",
+      "date": ""
+    },
+    {
+      "row": "rss-gut-bmj",
+      "lane": "gut",
+      "title": "Hepatitis B immunoglobulins after liver transplantation: essential early, optional later?",
+      "url": "http://gut.bmj.com/cgi/content/short/75/12/2304?rss=1",
+      "date": ""
+    },
+    {
+      "row": "rss-gut-bmj",
+      "lane": "gut",
+      "title": "Steatosis severity and metabolic fingerprints after HCV eradication: toward an individualised approach to HCC surveillance after HCV cure",
+      "url": "http://gut.bmj.com/cgi/content/short/75/12/2306?rss=1",
+      "date": ""
+    },
+    {
+      "row": "rss-gut-bmj",
+      "lane": "gut",
+      "title": "Vascular divide: how the portal milieu shapes neutrophil activation and remote organ damage",
+      "url": "http://gut.bmj.com/cgi/content/short/75/12/2309?rss=1",
+      "date": ""
+    },
+    {
+      "row": "rss-gut-bmj",
+      "lane": "gut",
+      "title": "Artificial intelligence-tailored bowel preparation reduces laxative burden and promotes sustainable endoscopy",
+      "url": "http://gut.bmj.com/cgi/content/short/75/12/2311?rss=1",
+      "date": ""
+    },
+    {
+      "row": "rss-gut-bmj",
+      "lane": "gut",
+      "title": "Safety and efficacy of extended surveillance intervals following colorectal endoscopic submucosal dissection: an international multicentre study",
+      "url": "http://gut.bmj.com/cgi/content/short/75/12/2315?rss=1",
+      "date": ""
+    },
+    {
+      "row": "rss-gut-bmj",
+      "lane": "gut",
+      "title": "From pressure to prognosis: establishing a common language for portal hypertension in advanced chronic liver disease",
+      "url": "http://gut.bmj.com/cgi/content/short/75/12/2319?rss=1",
+      "date": ""
+    },
+    {
+      "row": "rss-gut-bmj",
+      "lane": "gut",
+      "title": "The UK experience with hepatitis B immunoglobulin use following liver transplantation: wide variation in practice despite evidence supporting cost-effective HBIG-free prophylaxis",
+      "url": "http://gut.bmj.com/cgi/content/short/75/12/2324?rss=1",
+      "date": ""
+    },
+    {
+      "row": "rss-gut-bmj",
+      "lane": "gut",
+      "title": "Endoscopic resection after neoadjuvant therapy for advanced rectal cancer with near-complete response: a retrospective multicentre case series",
+      "url": "http://gut.bmj.com/cgi/content/short/75/12/2331?rss=1",
+      "date": ""
+    },
+    {
+      "row": "rss-gut-bmj",
+      "lane": "gut",
+      "title": "Tff2 marks gastric corpus progenitors that give rise to pyloric metaplasia/SPEM following injury",
+      "url": "http://gut.bmj.com/cgi/content/short/75/12/2337?rss=1",
+      "date": ""
+    },
+    {
+      "row": "rss-gut-bmj",
+      "lane": "gut",
+      "title": "Endosomal signalling of protease-activated receptor-2 amplifies histamine-induced pain of irritable bowel syndrome",
+      "url": "http://gut.bmj.com/cgi/content/short/75/12/2351?rss=1",
+      "date": ""
+    },
+    {
+      "row": "rss-gut-bmj",
+      "lane": "gut",
+      "title": "Dangerous intestinal disease: a case of recurrent abdominal pain with lower gastrointestinal bleeding",
+      "url": "http://gut.bmj.com/cgi/content/short/75/12/2364?rss=1",
+      "date": ""
+    },
+    {
+      "row": "rss-gut-bmj",
+      "lane": "gut",
+      "title": "Stage-dependent gut microbiome and functional signatures across the liver disease spectrum: an integrative multicohort study",
+      "url": "http://gut.bmj.com/cgi/content/short/75/12/2365?rss=1",
+      "date": ""
+    },
+    {
+      "row": "rss-gut-bmj",
+      "lane": "gut",
+      "title": "Tryptophan depletion generates hyper-reactive portal neutrophils in alcoholic liver disease",
+      "url": "http://gut.bmj.com/cgi/content/short/75/12/2377?rss=1",
+      "date": ""
+    },
+    {
+      "row": "rss-gut-bmj",
+      "lane": "gut",
+      "title": "Helicobacter pylori infection, treatment and colorectal cancer risk by genetic predisposition: evidence from two randomised trials",
+      "url": "http://gut.bmj.com/cgi/content/short/75/12/2389?rss=1",
+      "date": ""
+    },
+    {
+      "row": "rss-gut-bmj",
+      "lane": "gut",
+      "title": "Pancreatic cancer fibrosis activates protumorigenic Schwann cells through a nuclear mechanosensing mechanism",
+      "url": "http://gut.bmj.com/cgi/content/short/75/12/2400?rss=1",
+      "date": ""
+    },
+    {
+      "row": "rss-gut-bmj",
+      "lane": "gut",
+      "title": "SLC6A14-mediated carnitine transmembrane uptake from PPAR{gamma}+ cancer-associated fibroblasts promotes recurrence of pancreatic cancer",
+      "url": "http://gut.bmj.com/cgi/content/short/75/12/2412?rss=1",
+      "date": ""
+    },
+    {
+      "row": "rss-gut-bmj",
+      "lane": "gut",
+      "title": "Chronic kidney disease in cirrhosis: a study of inpatients from a global perspective",
+      "url": "http://gut.bmj.com/cgi/content/short/75/12/2427?rss=1",
+      "date": ""
+    },
+    {
+      "row": "rss-gut-bmj",
+      "lane": "gut",
+      "title": "Token-guided multimodal prognosis in hepatocellular carcinoma: a framework steered by tumour-stroma ratio",
+      "url": "http://gut.bmj.com/cgi/content/short/75/12/2438?rss=1",
+      "date": ""
+    },
+    {
+      "row": "rss-gut-bmj",
+      "lane": "gut",
+      "title": "Steatosis grade and cardiometabolic burden as determinants of hepatocellular carcinoma risk after hepatitis C cure in patients with metabolic dysfunction-associated steatotic liver disease",
+      "url": "http://gut.bmj.com/cgi/content/short/75/12/2452?rss=1",
+      "date": ""
+    },
+    {
+      "row": "rss-gut-bmj",
+      "lane": "gut",
+      "title": "Impairment of Rab7-dependent STING degradation hampers HBV replication but accelerates disease progression in chronic hepatitis B comorbid with MASLD",
+      "url": "http://gut.bmj.com/cgi/content/short/75/12/2464?rss=1",
+      "date": ""
+    },
+    {
+      "row": "rss-gut-bmj",
+      "lane": "gut",
+      "title": "Diet in IBD: preventive and therapeutic concepts",
+      "url": "http://gut.bmj.com/cgi/content/short/75/12/2477?rss=1",
+      "date": ""
+    },
+    {
+      "row": "rss-gut-bmj",
+      "lane": "gut",
+      "title": "Gastric microbiota-mediated immune remodelling in gastric cancer",
+      "url": "http://gut.bmj.com/cgi/content/short/75/12/2487?rss=1",
+      "date": ""
+    },
+    {
+      "row": "rss-gut-bmj",
+      "lane": "gut",
+      "title": "GI highlights from the literature",
+      "url": "http://gut.bmj.com/cgi/content/short/75/12/2500?rss=1",
+      "date": ""
+    }
+  ],
+  "gaps": [
+    {
+      "row": "rss-eurekalert-microbiology",
+      "error": "HTTP 404"
+    }
+  ]
+}
