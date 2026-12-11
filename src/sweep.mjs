@@ -10,6 +10,7 @@
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { setTimeout as sleep } from 'node:timers/promises';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const args = Object.fromEntries(process.argv.slice(2).map((a, i, arr) => a.startsWith('--') ? [a.slice(2), arr[i + 1]] : []).filter((x) => x.length));
@@ -19,9 +20,28 @@ const registry = JSON.parse(readFileSync(join(ROOT, 'content/sources/registry.js
 const EUTILS = 'https://eutils.ncbi.nlm.nih.gov/entrez/eutils';
 const UA = 'microbiomefriendly-portal-sweep/0.1 (biome@dasexperten.com)';
 
+// The sweep shares the unauthenticated NCBI quota across all registry rows.
+let nextPubmedRequest = 0;
+
 async function pubmedJson(url) {
-  const response = await fetch(url, { headers: { 'user-agent': UA } });
-  if (!response.ok) throw new Error(`HTTP ${response.status}`);
+  let response;
+  for (let attempt = 1; attempt <= 3; attempt++) {
+    const waitMs = Math.max(0, nextPubmedRequest - Date.now());
+    if (waitMs > 60_000) throw new Error('HTTP 429: PubMed requested a longer cooldown');
+    await sleep(waitMs);
+    nextPubmedRequest = Date.now() + 400;
+    response = await fetch(url, { headers: { 'user-agent': UA } });
+    if (response.ok) break;
+    if (response.status !== 429) throw new Error(`HTTP ${response.status}`);
+    const header = response.headers.get('retry-after');
+    const seconds = Number(header);
+    const retryAt = header && Number.isFinite(seconds)
+      ? Date.now() + seconds * 1000
+      : Date.parse(header);
+    nextPubmedRequest = Math.max(Date.now() + 1000 * attempt, retryAt || 0);
+    await response.body?.cancel();
+    if (attempt === 3) throw new Error('HTTP 429 after three attempts');
+  }
   const data = await response.json();
   if (data.error) throw new Error(String(data.error));
   return data;
