@@ -19,17 +19,30 @@ const registry = JSON.parse(readFileSync(join(ROOT, 'content/sources/registry.js
 const EUTILS = 'https://eutils.ncbi.nlm.nih.gov/entrez/eutils';
 const UA = 'microbiomefriendly-portal-sweep/0.1 (biome@dasexperten.com)';
 
-async function pubmed(row) {
+async function pubmedJson(url) {
+  const response = await fetch(url, { headers: { 'user-agent': UA } });
+  if (!response.ok) throw new Error(`HTTP ${response.status}`);
+  const data = await response.json();
+  if (data.error) throw new Error(String(data.error));
+  return data;
+}
+
+async function pubmed(row, gaps) {
   const q = encodeURIComponent(row.query);
-  const es = await fetch(`${EUTILS}/esearch.fcgi?db=pubmed&term=${q}&reldate=${DAYS}&datetype=edat&retmax=${MAX}&sort=date&retmode=json`, { headers: { 'user-agent': UA } }).then((r) => r.json());
-  const ids = es.esearchresult?.idlist || [];
+  const es = await pubmedJson(`${EUTILS}/esearch.fcgi?db=pubmed&term=${q}&reldate=${DAYS}&datetype=edat&retmax=${MAX}&sort=date&retmode=json`);
+  const ids = es.esearchresult?.idlist;
+  if (!Array.isArray(ids)) throw new Error('Missing PubMed search results');
   if (!ids.length) return [];
-  const sum = await fetch(`${EUTILS}/esummary.fcgi?db=pubmed&id=${ids.join(',')}&retmode=json`, { headers: { 'user-agent': UA } }).then((r) => r.json());
-  return ids.map((id) => {
-    const d = sum.result?.[id]; if (!d) return null;
+  const sum = await pubmedJson(`${EUTILS}/esummary.fcgi?db=pubmed&id=${ids.join(',')}&retmode=json`);
+  const missing = ids.filter((id) => !sum.result?.[id]?.title || sum.result[id].error);
+  if (missing.length) {
+    gaps.push({ row: row.id, error: `Missing PubMed summaries for ${missing.join(', ')}` });
+  }
+  return ids.filter((id) => !missing.includes(id)).map((id) => {
+    const d = sum.result[id];
     const doi = (d.articleids || []).find((a) => a.idtype === 'doi')?.value || '';
     return { row: row.id, lane: row.lane, pmid: id, doi, title: d.title, journal: d.fulljournalname || d.source, date: d.sortpubdate?.slice(0, 10) || d.pubdate, url: `https://pubmed.ncbi.nlm.nih.gov/${id}/`, authors: (d.authors || []).slice(0, 3).map((a) => a.name).join(', ') };
-  }).filter(Boolean);
+  });
 }
 
 function xmlText(block, tag) { const m = block.match(new RegExp(`<${tag}[^>]*>(?:<!\\[CDATA\\[)?([\\s\\S]*?)(?:\\]\\]>)?<\\/${tag}>`, 'i')); return m ? m[1].trim() : ''; }
@@ -43,7 +56,7 @@ const out = { asOf: today, days: DAYS, items: [], gaps: [] };
 for (const row of registry.rows) {
   if (!['on', 'pilot'].includes(row.status)) continue;
   try {
-    const items = row.kind === 'pubmed' ? await pubmed(row) : row.kind === 'rss' ? await rss(row) : [];
+    const items = row.kind === 'pubmed' ? await pubmed(row, out.gaps) : row.kind === 'rss' ? await rss(row) : [];
     out.items.push(...items);
     console.log(`${row.id}: ${items.length}`);
   } catch (e) { out.gaps.push({ row: row.id, error: e.message }); console.log(`${row.id}: GAP — ${e.message}`); }
