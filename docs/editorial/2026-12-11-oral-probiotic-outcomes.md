@@ -18,4 +18,4 @@ For an independent fact check, compare tables 2, 3 and 6 with the narrative in s
 
 **Question for the reader:** If a study reports healthier gums, did it measure bleeding, plaque, or both? The answer changes what a person can reasonably expect the finding to mean.
 
-**Editorial status:** Selected for development. Independent fact check and publication review are pending. No product referral.
+**Editorial status:** English and Russian drafts and their speech versions have passed independent scientific review against the primary study. Each language completed a simulated eight-profile readability review, with six profiles following the text on first reading. Editorial register and visual production remain pending. No product referral. [Article package](../../content/news/probiotic-gum-bleeding-plaque/)

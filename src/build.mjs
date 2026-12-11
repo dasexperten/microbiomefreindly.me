@@ -13,7 +13,7 @@
  *  - sitemap index + per-locale sitemaps, robots.txt, llms.txt per locale
  * Run: node src/build.mjs   (output in dist/)
  */
-import { readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync, statSync, cpSync } from 'node:fs';
+import { readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync, statSync, cpSync, rmSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createHash } from 'node:crypto';
@@ -457,6 +457,8 @@ function write(url, html) { const p = outPath(url); mkdirSync(dirname(p), { recu
 
 function build() {
   const clusters = loadAll();
+  // A production build must discard files left by a review preview.
+  rmSync(DIST, { recursive: true, force: true });
   mkdirSync(DIST, { recursive: true });
   cpSync(join(ROOT, 'src/assets'), join(DIST, 'assets'), { recursive: true });
   const urlsByLang = Object.fromEntries(LOCALES.order.map((l) => [l, []]));
