@@ -19,3 +19,33 @@ Open with the viewer’s stool-test question. Keep the two sample locations clea
 [Read the Microbiome Friendly article](https://microbiomefriendly.me/ask/why-did-a-probiotic-work-for-my-friend)
 
 [Read the 2018 study by Zmora and colleagues in Cell](https://pubmed.ncbi.nlm.nih.gov/30193112/)
+
+## YouTube listing
+
+### English title
+
+Can a stool test tell you where a probiotic went?
+
+### English description
+
+You take a probiotic and its bacteria show up in a stool sample. What does that tell you about the lining of your gut? Researchers collected both kinds of samples from the same volunteers. Here’s what they learned when they compared them.
+
+Read the article
+https://microbiomefriendly.me/ask/why-did-a-probiotic-work-for-my-friend
+
+Original study by Zmora and colleagues in Cell (2018)
+https://pubmed.ncbi.nlm.nih.gov/30193112/
+
+### Russian title
+
+Пробиотик нашли в анализе кала. Прижился ли он в кишечнике?
+
+### Russian description
+
+После приёма пробиотика его бактерии обнаружили в кале. Можно ли по этому результату узнать, есть ли они на слизистой кишечника? В ролике разбираем исследование, в котором учёные взяли оба вида проб у одних и тех же добровольцев.
+
+Статья на русском
+https://microbiomefriendly.me/ru/ask/why-did-a-probiotic-work-for-my-friend
+
+Исследование Зморы и коллег в журнале Cell (2018)
+https://pubmed.ncbi.nlm.nih.gov/30193112/
