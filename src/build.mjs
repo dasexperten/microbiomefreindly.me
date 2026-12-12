@@ -152,16 +152,16 @@ function placeFigures(md, figs) {
   return merged.join('\n\n');
 }
 
-function sourdoughAudio(lang) {
+function filmAudio(lang) {
   return lang === 'ru' ? 'ru' : 'en';
 }
 
-function sourdoughTranscript(lang) {
-  const audio = sourdoughAudio(lang);
-  const srt = readFileSync(join(ROOT, 'docs/editorial/youtube', `sourdough-${audio}.${lang}.srt`), 'utf8');
+function filmTranscript(name, lang) {
+  const audio = filmAudio(lang);
+  const srt = readFileSync(join(ROOT, 'docs/editorial/youtube', `${name}-${audio}.${lang}.srt`), 'utf8');
   const cues = srt.trim().split(/\r?\n\s*\r?\n/).map((cue) => cue.split(/\r?\n/).slice(2).join(' '));
-  const ends = audio === 'en' ? [5, 9, 12, 16, 19, 23, 27, 30] : [4, 9, 12, 16, 19, 24, 28, 31];
-  if (cues.length !== ends.at(-1)) throw new Error(`Review transcript paragraph breaks for sourdough-${lang}`);
+  const ends = name === 'cfu-film' ? [3, 6, 9, 12, 15, 18, 20, 23, 26, 30, 33, 36] : audio === 'en' ? [5, 9, 12, 16, 19, 23, 27, 30] : [4, 9, 12, 16, 19, 24, 28, 31];
+  if (cues.length !== ends.at(-1)) throw new Error(`Review transcript paragraph breaks for ${name}-${lang}`);
   const paragraphs = ends.map((end, i) => `<p>${esc(cues.slice(i ? ends[i - 1] : 0, end).join(' '))}</p>`);
   const label = { en: 'Read transcript', es: 'Leer la transcripción', vi: 'Đọc lời thuyết minh', ru: 'Прочитать расшифровку' }[lang];
   return `<details class="film-transcript"><summary>${label}</summary>${paragraphs.join('')}</details>`;
@@ -178,7 +178,7 @@ function mediaSeconds(file) {
 function articleVideo(body, lang, url, sharedTranscript) {
   if (!body.includes('<video')) return;
   const $ = parseHtml(body);
-  const audio = sharedTranscript ? lang : sourdoughAudio(lang);
+  const audio = filmAudio(lang);
   const source = $('#film video source[type="video/mp4"]');
   const path = source.attr('src');
   if (!source.length) return;
@@ -191,7 +191,7 @@ function articleVideo(body, lang, url, sharedTranscript) {
   return {
     '@type': 'VideoObject', '@id': abs(url) + '#film', name, description: paragraphs[0],
     transcript: paragraphs.join('\n\n'), inLanguage: audio,
-    subtitleLanguage: video.find('track[kind="captions"]').map((_, el) => $(el).attr('srclang')).get(), uploadDate: sharedTranscript ? '2026-12-13' : '2026-12-12',
+    subtitleLanguage: video.find('track[kind="captions"]').map((_, el) => $(el).attr('srclang')).get(), uploadDate: path.startsWith('/media/cfu-film/') ? '2026-12-13' : '2026-12-12',
     duration: `PT${Number(seconds.toFixed(3))}S`, contentUrl: abs(path), thumbnailUrl: abs(poster), publisher: PUBLISHER,
   };
 }
@@ -202,7 +202,7 @@ function renderBody(md, sources, lang, figs) {
   html = html.replace(/<p>\s*(<!--FIG:(?:world|plate)-->)\s*<\/p>/g, '$1')
     .replace(/<!--FIG:world-->/g, (figs && figs.world) || '')
     .replace(/<!--FIG:plate-->/g, (figs && figs.plate) || '');
-  html = html.replace('<!--SOURDOUGH-TRANSCRIPT-->', () => sourdoughTranscript(lang));
+  html = html.replace('<!--SOURDOUGH-TRANSCRIPT-->', () => filmTranscript('sourdough', lang));
   // [s1] → footnote sup
   html = html.replace(/\[(s\d+)\]/g, (m, id) => {
     const i = ids.indexOf(id);
@@ -384,15 +384,21 @@ function articleAudio(lang, c, doc, url) {
 
 // The CFU film illustrates the two studies. Its narration is the article's audio transcript.
 function insertCfuFilm(body, lang, title) {
-  const base = `/media/cfu-film/${lang}`;
+  const audio = filmAudio(lang);
+  const localized = audio !== lang;
+  const base = `/media/cfu-film/${audio}`;
+  const labels = { en: 'English', ru: 'Русский', es: 'Español', vi: 'Tiếng Việt' };
+  const codes = audio === 'en' ? Object.keys(labels) : ['en', 'ru'];
+  const tracks = codes.map(code => `<track kind="captions" srclang="${code}" label="${labels[code]}" src="${base}.${code}.vtt"${localized && code === lang ? ' default' : ''}>`).join('\n');
+  const note = { es: 'Audio en inglés · Subtítulos en español', vi: 'Thuyết minh tiếng Anh · Phụ đề tiếng Việt' }[lang];
+  const caption = localized ? esc(note) : `<a class="film-channel" href="#audio-transcript">${lang === 'en' ? 'Read transcript' : 'Прочитать расшифровку'}</a>`;
   const duration = mediaClock(mediaSeconds(join(DIST, base + '.mp4')));
   const figure = `<figure class="article-film" id="film">
-    <video controls playsinline preload="none" width="1280" height="720" aria-labelledby="cfu-film-title" poster="${base}.jpg">
+    <video controls playsinline preload="none" width="1280" height="720" aria-labelledby="cfu-film-title" poster="/media/cfu-film/${lang}.jpg">
     <source src="${base}.mp4" type="video/mp4">
-    <track kind="captions" srclang="en" label="English" src="${base}.en.vtt">
-    <track kind="captions" srclang="ru" label="Русский" src="${base}.ru.vtt">
+    ${tracks}
     </video><figcaption><span id="cfu-film-title">${esc(title)} · ${duration}</span><br>
-    <a class="film-channel" href="#audio-transcript">${lang === 'en' ? 'Read transcript' : 'Прочитать расшифровку'}</a></figcaption></figure>`;
+    ${caption}</figcaption></figure>${localized ? filmTranscript('cfu-film', lang) : ''}`;
   const sections = [...body.matchAll(/<h2\b/g)];
   if (sections.length < 4) throw new Error(`Missing CFU study comparison in ${lang}`);
   const index = sections[3].index;
@@ -416,7 +422,7 @@ function articlePage(lang, c, doc, alternates, clusters) {
   };
   const audio = articleAudio(lang, c, doc, url);
   const rendered = renderBody(doc.body, sources, lang, figs);
-  const cfuFilm = audio && ARTICLE_AUDIO.get(`${c.type}/${c.slug}`) === 'cfu';
+  const cfuFilm = ['en', 'ru', 'es', 'vi'].includes(lang) && ARTICLE_AUDIO.get(`${c.type}/${c.slug}`) === 'cfu';
   const body = cfuFilm ? insertCfuFilm(rendered, lang, fm.title) : rendered;
   const facts = (fm.keyFacts || []).length
     ? `<section class="facts"><h2>${esc(t.keyFacts)}</h2><ul>${fm.keyFacts.map((k) => `<li>${nbspNumbers(esc(k.fact))}${k.source ? `<sup><a href="#${k.source}">${sources.findIndex((s) => s.id === k.source) + 1}</a></sup>` : ''}</li>`).join('')}</ul></section>` : '';
@@ -465,7 +471,7 @@ function articlePage(lang, c, doc, alternates, clusters) {
     datePublished: fm.date, dateModified: fm.asOf || fm.date, image: images,
     mainEntityOfPage: abs(url),
     author: { '@type': 'Person', name: AUTHOR.name, jobTitle: AUTHOR.role, url: AUTHOR.url, image: AUTHOR.avatar },
-    publisher: PUBLISHER, audio: audio?.schema, video: articleVideo(body, lang, url, cfuFilm ? audio.schema.transcript : undefined),
+    publisher: PUBLISHER, audio: audio?.schema, video: articleVideo(body, lang, url, cfuFilm ? audio?.schema.transcript : undefined),
     citation: sources.map((s) => ({ '@type': 'ScholarlyArticle', name: s.name, url: s.url, ...(s.doi ? { sameAs: `https://doi.org/${s.doi}` } : {}) })),
     ...(fm.entity?.latin ? { about: { '@type': 'Thing', name: fm.entity.latin, sameAs: [fm.entity.ncbiTaxId ? `https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=${fm.entity.ncbiTaxId}` : null, fm.entity.wikidata ? `https://www.wikidata.org/wiki/${fm.entity.wikidata}` : null].filter(Boolean) } } : {}),
   }, {
@@ -512,14 +518,14 @@ const HOME_MEDIA = {
   },
   es: {
     heading: 'Ver y escuchar', subscribe: 'Suscribirse en YouTube',
-    note: 'Ambos vídeos tienen audio en inglés y subtítulos en español.',
+    note: 'Los vídeos tienen audio en inglés y subtítulos en español.',
     film: ['Película · 1:50', '¿Por qué el pan de masa madre sigue siendo un alimento fermentado después de hornearlo?'],
     short: ['YouTube Short · 0:44', '¿El 5,2 % de qué? Un estudio sobre muestras de saliva'],
     shortId: '6dOBZar3GPU',
   },
   vi: {
     heading: 'Xem và nghe', subscribe: 'Đăng ký kênh YouTube',
-    note: 'Cả hai video đều có lời thuyết minh tiếng Anh và phụ đề tiếng Việt.',
+    note: 'Các video đều có lời thuyết minh tiếng Anh và phụ đề tiếng Việt.',
     film: ['Phim · 1:50', 'Vì sao bánh mì men tự nhiên vẫn là thực phẩm lên men sau khi nướng?'],
     short: ['YouTube Short · 0:44', '5,2% của cái gì? Tìm hiểu một nghiên cứu về mẫu nước bọt'],
     shortId: '6dOBZar3GPU',
@@ -536,17 +542,22 @@ const HOME_MEDIA = {
 
 function mediaRows(lang, clusters) {
   const media = HOME_MEDIA[lang];
-  const nativeRows = media.audioLabel ? [...ARTICLE_AUDIO].flatMap(([route, recording]) => {
+  const nativeRows = [...ARTICLE_AUDIO].flatMap(([route, recording]) => {
+    if (!media.audioLabel && recording !== 'cfu') return [];
     const [type, slug] = route.split('/');
     const title = recording === 'baseline-diversity' ? media.baselineTitle
       : clusters.find(c => c.type === type && c.slug === slug).langs[lang].fm.title;
-    const time = mediaClock(mediaSeconds(audioMaster(recording, lang)));
     const url = pageUrl(lang, type, slug);
-    const audioRow = [`${media.audioLabel} · ${time}`, title, url + '#audio'];
-    if (recording !== 'cfu') return [audioRow];
-    const clock = mediaClock(mediaSeconds(join(DIST, 'media/cfu-film', lang + '.mp4')));
-    return [[`${lang === 'en' ? 'Film' : 'Фильм'} · ${clock}`, title, url + '#film'], audioRow];
-  }) : [];
+    const rows = [];
+    if (media.audioLabel) {
+      const time = mediaClock(mediaSeconds(audioMaster(recording, lang)));
+      rows.push([`${media.audioLabel} · ${time}`, title, url + '#audio']);
+    }
+    if (recording !== 'cfu') return rows;
+    const clock = mediaClock(mediaSeconds(join(DIST, 'media/cfu-film', filmAudio(lang) + '.mp4')));
+    const filmLabel = { en: 'Film', ru: 'Фильм', es: 'Película', vi: 'Phim' }[lang];
+    return [[`${filmLabel} · ${clock}`, title, url + '#film'], ...rows];
+  });
   return [
     [...media.film, pageUrl(lang, 'routine', 'fermented-foods-what-they-do') + '#film'],
     ...nativeRows,
@@ -677,11 +688,13 @@ function buildFilm(name) {
   const target = join(DIST, 'media', name);
   mkdirSync(target, { recursive: true });
   if (name === 'sourdough') cpSync(join(source, 'sourdough-thumbnail.jpg'), join(target, 'poster.jpg'));
+  if (name === 'cfu-film') {
+    for (const locale of ['en', 'ru', 'es', 'vi']) cpSync(join(source, `cfu-poster-${locale}.jpg`), join(target, locale + '.jpg'));
+  }
   for (const audio of ['en', 'ru']) {
-    if (name === 'cfu-film') cpSync(join(source, `cfu-poster-${audio}.jpg`), join(target, audio + '.jpg'));
     execFileSync('ffmpeg', ['-nostdin', '-v', 'error', '-i', join(source, `${name}-${audio}.mp4`),
       '-map', '0:v:0', '-map', '0:a:0', '-c', 'copy', '-movflags', '+faststart', join(target, `${audio}.mp4`)]);
-    const captionLanguages = name === 'sourdough' && audio === 'en' ? ['en', 'ru', 'es', 'vi'] : ['en', 'ru'];
+    const captionLanguages = audio === 'en' ? ['en', 'ru', 'es', 'vi'] : ['en', 'ru'];
     for (const captions of captionLanguages) {
       const srt = readFileSync(join(source, `${name}-${audio}.${captions}.srt`), 'utf8');
       const cues = srt.replaceAll('\r\n', '\n').replace(/^(\d{2}:\d{2}:\d{2}),(\d{3}) --> (\d{2}:\d{2}:\d{2}),(\d{3})$/gm, '$1.$2 --> $3.$4');
