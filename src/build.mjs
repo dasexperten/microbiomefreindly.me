@@ -150,13 +150,18 @@ function placeFigures(md, figs) {
   return merged.join('\n\n');
 }
 
+function sourdoughAudio(lang) {
+  return lang === 'es' ? 'en' : lang;
+}
+
 function sourdoughTranscript(lang) {
-  const srt = readFileSync(join(ROOT, 'docs/editorial/youtube', `sourdough-${lang}.${lang}.srt`), 'utf8');
+  const audio = sourdoughAudio(lang);
+  const srt = readFileSync(join(ROOT, 'docs/editorial/youtube', `sourdough-${audio}.${lang}.srt`), 'utf8');
   const cues = srt.trim().split(/\r?\n\s*\r?\n/).map((cue) => cue.split(/\r?\n/).slice(2).join(' '));
-  const ends = lang === 'en' ? [5, 9, 12, 16, 19, 23, 27, 30] : [4, 9, 12, 16, 19, 24, 28, 31];
+  const ends = audio === 'en' ? [5, 9, 12, 16, 19, 23, 27, 30] : [4, 9, 12, 16, 19, 24, 28, 31];
   if (cues.length !== ends.at(-1)) throw new Error(`Review transcript paragraph breaks for sourdough-${lang}`);
   const paragraphs = ends.map((end, i) => `<p>${esc(cues.slice(i ? ends[i - 1] : 0, end).join(' '))}</p>`);
-  const label = lang === 'en' ? 'Read transcript' : 'Прочитать расшифровку';
+  const label = { en: 'Read transcript', es: 'Leer la transcripción', ru: 'Прочитать расшифровку' }[lang];
   return `<details class="film-transcript"><summary>${label}</summary>${paragraphs.join('')}</details>`;
 }
 
@@ -171,7 +176,8 @@ function mediaSeconds(file) {
 function sourdoughVideo(body, lang, url) {
   if (!body.includes('<video')) return;
   const $ = parseHtml(body);
-  const path = `/media/sourdough/${lang}.mp4`;
+  const audio = sourdoughAudio(lang);
+  const path = `/media/sourdough/${audio}.mp4`;
   const source = $('#film video source[type="video/mp4"]').filter((_, el) => $(el).attr('src') === path);
   if (!source.length) return;
   const video = source.parent();
@@ -182,7 +188,8 @@ function sourdoughVideo(body, lang, url) {
   const seconds = mediaSeconds(join(DIST, path));
   return {
     '@type': 'VideoObject', '@id': abs(url) + '#film', name, description: paragraphs[0],
-    transcript: paragraphs.join('\n\n'), inLanguage: lang, uploadDate: '2026-12-12',
+    transcript: paragraphs.join('\n\n'), inLanguage: audio,
+    subtitleLanguage: video.find('track[kind="captions"]').map((_, el) => $(el).attr('srclang')).get(), uploadDate: '2026-12-12',
     duration: `PT${Number(seconds.toFixed(3))}S`, contentUrl: abs(path), thumbnailUrl: abs(poster), publisher: PUBLISHER,
   };
 }
@@ -464,6 +471,13 @@ const HOME_MEDIA = {
     short: ['YouTube Short · 0:44', '5.2% of what? A closer look at a saliva study'],
     shortId: '6dOBZar3GPU',
   },
+  es: {
+    heading: 'Ver y escuchar', subscribe: 'Suscribirse en YouTube',
+    note: 'Ambos vídeos tienen audio en inglés y subtítulos en español.',
+    film: ['Película · 1:50', '¿Por qué el pan de masa madre sigue siendo un alimento fermentado después de hornearlo?'],
+    short: ['YouTube Short · 0:44', '¿El 5,2 % de qué? Un estudio sobre muestras de saliva'],
+    shortId: '6dOBZar3GPU',
+  },
   ru: {
     heading: 'Смотреть и слушать', subscribe: 'Подписаться на YouTube',
     film: ['Фильм · 1:36', 'Почему хлеб на закваске остаётся ферментированным после выпечки?'],
@@ -478,11 +492,11 @@ function homeMedia(lang) {
   if (!media) return '';
   const rows = [
     [...media.film, pageUrl(lang, 'routine', 'fermented-foods-what-they-do') + '#film'],
-    [...media.audio, pageUrl(lang, 'news', 'probiotic-responders-baseline-gut-diversity') + '#audio'],
+    ...(media.audio ? [[...media.audio, pageUrl(lang, 'news', 'probiotic-responders-baseline-gut-diversity') + '#audio']] : []),
     [...media.short, `https://www.youtube.com/shorts/${media.shortId}`],
   ];
   return `<section class="section section--tight home-media" id="media" aria-labelledby="media-title"><div class="wrap">
-  <h2 class="h2" id="media-title">${esc(media.heading)}</h2>
+  <h2 class="h2" id="media-title">${esc(media.heading)}</h2>${media.note ? `<p>${esc(media.note)}</p>` : ''}
   <ul>${rows.map(([format, title, url]) => `<li><a href="${attr(url)}"><span class="home-media__format">${esc(format)}</span><span class="home-media__title">${esc(title)}</span></a></li>`).join('')}</ul>
   <a class="home-media__channel" href="${CHANNEL_URL}">${esc(media.subscribe)}</a>
   </div></section>`;
@@ -603,7 +617,8 @@ function buildSourdoughFilm() {
   for (const audio of ['en', 'ru']) {
     execFileSync('ffmpeg', ['-nostdin', '-v', 'error', '-i', join(source, `sourdough-${audio}.mp4`),
       '-map', '0:v:0', '-map', '0:a:0', '-c', 'copy', '-movflags', '+faststart', join(target, `${audio}.mp4`)]);
-    for (const captions of ['en', 'ru']) {
+    const captionLanguages = audio === 'en' ? ['en', 'ru', 'es'] : ['en', 'ru'];
+    for (const captions of captionLanguages) {
       const srt = readFileSync(join(source, `sourdough-${audio}.${captions}.srt`), 'utf8');
       const cues = srt.replaceAll('\r\n', '\n').replace(/^(\d{2}:\d{2}:\d{2}),(\d{3}) --> (\d{2}:\d{2}:\d{2}),(\d{3})$/gm, '$1.$2 --> $3.$4');
       writeFileSync(join(target, `${audio}.${captions}.vtt`), 'WEBVTT\n\n' + cues);

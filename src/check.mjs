@@ -112,6 +112,7 @@ if (existsSync(join(DIST, 'build-manifest.json'))) {
   const filmPages = new Map([
     ['routine/fermented-foods-what-they-do.html', ['en', 110]],
     ['ru/routine/fermented-foods-what-they-do.html', ['ru', 96]],
+    ['es/routine/fermented-foods-what-they-do.html', ['en', 110]],
   ]);
   const audioPages = new Map([
     ['news/probiotic-responders-baseline-gut-diversity.html', 'en'],
@@ -168,6 +169,13 @@ if (existsSync(join(DIST, 'build-manifest.json'))) {
           || audio.encodingFormat !== 'audio/mp4' || !/^PT[\d.]+S$/.test(audio.duration)
           || audio.transcript !== text || parts !== text) fail(rel, 'audio player, transcript or metadata mismatch');
     }
+    if (rel === 'es/index.html') {
+      const $ = parseHtml(html);
+      const links = $('#media a').map((_, el) => $(el).attr('href')).get();
+      const expected = ['/es/routine/fermented-foods-what-they-do#film', 'https://www.youtube.com/shorts/6dOBZar3GPU', 'https://www.youtube.com/@MicrobiomeFriendlyMe'];
+      if (links.join(' ') !== expected.join(' ') || $('#media h2').text() !== 'Ver y escuchar'
+          || $('#media iframe,#media video,#media audio').length) fail(rel, 'incorrect Spanish media links');
+    }
     if (videos.length !== Number(filmPages.has(rel))) fail(rel, 'unexpected number of VideoObject entries');
     if (filmPages.has(rel)) {
       const [lang, seconds] = filmPages.get(rel);
@@ -178,6 +186,22 @@ if (existsSync(join(DIST, 'build-manifest.json'))) {
       const parts = $('.film-transcript p').map((_, el) => $(el).text()).get();
       const src = player.find('source[type="video/mp4"]').attr('src');
       const poster = player.attr('poster');
+      const captions = player.find('track[kind="captions"]');
+      const codes = captions.map((_, el) => $(el).attr('srclang')).get();
+      const expectedCodes = lang === 'en' ? ['en', 'ru', 'es'] : ['en', 'ru'];
+      if (codes.join(' ') !== expectedCodes.join(' ') || v?.subtitleLanguage?.join(' ') !== codes.join(' ')
+          || src !== `/media/sourdough/${lang}.mp4`) fail(rel, 'incorrect film audio or subtitle languages');
+      if (rel.startsWith('es/')) {
+        const selected = captions.filter('[default]');
+        const srt = readFileSync(join(ROOT, 'docs/editorial/youtube/sourdough-en.es.srt'), 'utf8').trim().replaceAll('\r\n', '\n');
+        const cueText = srt.split(/\n\s*\n/).map(cue => cue.split('\n').slice(2).join(' ')).join(' ');
+        const esVtt = readFileSync(join(DIST, 'media/sourdough/en.es.vtt'), 'utf8');
+        const enVtt = readFileSync(join(DIST, 'media/sourdough/en.en.vtt'), 'utf8');
+        if (selected.length !== 1 || selected.attr('srclang') !== 'es' || selected.attr('src') !== '/media/sourdough/en.es.vtt'
+            || parts.length !== 8 || parts.join(' ') !== cueText
+            || esVtt.match(/^.* --> .*$/gm)?.join() !== enVtt.match(/^.* --> .*$/gm)?.join())
+          fail(rel, 'Spanish captions, timing or transcript mismatch');
+      }
       if (player.length !== 1 || !src || !poster || !title || !parts.length || v?.['@type'] !== 'VideoObject'
           || v.name !== title || v.transcript !== parts.join('\n\n') || v.description !== parts[0]
           || v.contentUrl !== new URL(src, canon).href || v.thumbnailUrl !== new URL(poster, canon).href

@@ -110,6 +110,30 @@ Esa coincidencia no permite saber cuántos microbios de la comida sobrevivieron 
 
 El chucrut pasteurizado sigue siendo un alimento fermentado. El calor puede inactivar los cultivos vivos. En Stanford no se comparó el chucrut antes y después de la pasteurización. [s2][s1]
 
+<script type="module" src="/assets/js/film-anchor.js"></script>
+
+<figure class="article-film" id="film">
+<video controls playsinline preload="none" width="1280" height="720" aria-labelledby="sourdough-title" poster="/media/sourdough/poster.jpg">
+<source src="/media/sourdough/en.mp4" type="video/mp4">
+<track kind="captions" srclang="en" label="English" src="/media/sourdough/en.en.vtt">
+<track kind="captions" srclang="ru" label="Русский" src="/media/sourdough/en.ru.vtt">
+<track kind="captions" srclang="es" label="Español" src="/media/sourdough/en.es.vtt" default>
+</video>
+<figcaption><span id="sourdough-title">¿Por qué el pan de masa madre sigue siendo un alimento fermentado después de hornearlo? · 1:50</span>
+<span>Audio en inglés · Subtítulos en español</span><br>
+<a class="film-channel" href="https://www.youtube.com/@MicrobiomeFriendlyMe">Suscribirse en YouTube</a></figcaption>
+</figure>
+
+<!--SOURDOUGH-TRANSCRIPT-->
+
+<details class="film-credits"><summary>Créditos de la película</summary>
+<ul>
+<li>LVR-Institut für Landeskunde und Regionalgeschichte, <a href="https://commons.wikimedia.org/wiki/File:Vom_Korn_zum_Brot.webm">Vom Korn zum Brot</a>. Fragmentos editados, sin el sonido original. <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>.</li>
+<li>8 K, <a href="https://www.pexels.com/video/7405932/">Primer plano de los panes en el horno</a>. Imágenes del horno editadas. <a href="https://www.pexels.com/license/">Licencia de Pexels</a>.</li>
+<li>Nutrition, Food Safety &amp; Health. Fotografías recortadas · <a href="https://commons.wikimedia.org/wiki/File:Sliced_loaf_of_sourdough_bread.jpg">Pan cortado en rebanadas</a> · <a href="https://commons.wikimedia.org/wiki/File:Sourdough_bread_on_cooling_rack.jpg">Pan sobre una rejilla</a>. <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>.</li>
+</ul>
+</details>
+
 ## El único beneficio que sí son las células que te tragas
 
 Una excepción va en sentido contrario. Las personas que no pueden digerir la lactosa la toleran en el yogur, y la razón son las bacterias que se tragan: su lactasa va protegida dentro de las células, sobrevive al estómago y trabaja en el intestino delgado a medida que sube el pH y se enlentece el tránsito [s5]. Los yogures comerciales hacen esto más o menos igual de bien porque todos llevan alrededor de 10⁸ bacterias por mililitro [s5]. La declaración de salud aprobada en Europa para la digestión de la lactosa está escrita en torno a los cultivos vivos del yogur [s2]; calienta el yogur y se van las células, y con ellas se va la lactasa que guardaban dentro.
