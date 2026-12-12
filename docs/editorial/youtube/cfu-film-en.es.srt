@@ -1,0 +1,163 @@
+1
+00:00:00,300 --> 00:00:03,180
+Dos cápsulas al día.
+
+2
+00:00:03,180 --> 00:00:07,160
+Eso tomaban todos los participantes
+de un estudio en un hospital.
+
+3
+00:00:07,160 --> 00:00:10,800
+¿Cómo pudieron comparar
+tres dosis distintas?
+
+4
+00:00:11,230 --> 00:00:13,330
+La clave era el contenido.
+
+5
+00:00:13,330 --> 00:00:17,430
+Cada cápsula activa contenía
+una mezcla de dos cepas bacterianas.
+
+6
+00:00:17,430 --> 00:00:19,330
+Las demás eran placebos.
+
+7
+00:00:19,510 --> 00:00:25,050
+La dosis se midió en unidades
+formadoras de colonias, o UFC.
+
+8
+00:00:25,050 --> 00:00:27,050
+La cifra indica cuántas colonias
+
+9
+00:00:27,050 --> 00:00:29,990
+pueden crecer en las condiciones
+del ensayo.
+
+10
+00:00:30,420 --> 00:00:34,820
+255 adultos tomaban antibióticos.
+
+11
+00:00:34,820 --> 00:00:37,780
+Se les asignó al azar a tres grupos
+
+12
+00:00:37,780 --> 00:00:41,540
+y observaron quién presentó diarrea
+asociada a los antibióticos.
+
+13
+00:00:41,720 --> 00:00:46,760
+Con dos cápsulas de placebo,
+el 44,1 % presentó diarrea.
+
+14
+00:00:46,760 --> 00:00:49,620
+Con una cápsula activa y un placebo,
+
+15
+00:00:49,620 --> 00:00:52,200
+la cifra fue del 28,2 %.
+
+16
+00:00:52,380 --> 00:00:54,820
+Con dos cápsulas activas,
+
+17
+00:00:54,820 --> 00:01:00,051
+la dosis diaria se duplicó,
+de 50 000 a 100 000 millones de UFC.
+
+18
+00:01:00,051 --> 00:01:03,340
+El 15,5 % presentó diarrea.
+
+19
+00:01:03,770 --> 00:01:08,850
+Con esa mezcla y en esos pacientes,
+la dosis más alta dio mejor resultado.
+
+20
+00:01:08,850 --> 00:01:11,850
+¿Y si la dosis se multiplicara por cien?
+
+21
+00:01:12,280 --> 00:01:14,611
+En otro ensayo en la India,
+
+22
+00:01:14,611 --> 00:01:19,080
+559 niños ya tenían
+diarrea acuosa aguda.
+
+23
+00:01:19,080 --> 00:01:22,600
+Esta vez se quería saber
+cuánto duraría.
+
+24
+00:01:22,780 --> 00:01:28,880
+Los tres grupos recibieron una solución
+para reponer el agua y las sales perdidas.
+
+25
+00:01:28,880 --> 00:01:32,460
+Dos grupos recibieron además
+la misma cepa probiótica.
+
+26
+00:01:32,460 --> 00:01:35,340
+Una dosis era 100 veces mayor
+que la otra.
+
+27
+00:01:35,520 --> 00:01:38,300
+En los dos grupos con probiótico,
+la diarrea duró
+
+28
+00:01:38,300 --> 00:01:40,980
+menos que con la solución sola.
+
+29
+00:01:40,980 --> 00:01:42,300
+El equipo no halló
+
+30
+00:01:42,300 --> 00:01:46,160
+diferencias estadísticamente
+significativas entre las dos dosis.
+
+31
+00:01:46,590 --> 00:01:50,410
+Un estudio evaluó
+quién presentaría diarrea.
+
+32
+00:01:50,410 --> 00:01:53,790
+El otro, cuánto duraría.
+
+33
+00:01:53,790 --> 00:01:56,930
+También eran distintos los pacientes
+y las bacterias.
+
+34
+00:01:57,360 --> 00:02:01,180
+Si ves una cifra enorme
+en la etiqueta de un probiótico,
+
+35
+00:02:01,180 --> 00:02:03,540
+busca al lado el nombre de la cepa.
+
+36
+00:02:03,540 --> 00:02:08,190
+¿Quién tomó esa cepa en el estudio?
+¿Qué midieron los investigadores?
