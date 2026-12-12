@@ -306,8 +306,19 @@ function articlePage(lang, c, doc, alternates, clusters) {
     ? `<section class="facts"><h2>${esc(t.keyFacts)}</h2><ul>${fm.keyFacts.map((k) => `<li>${nbspNumbers(esc(k.fact))}${k.source ? `<sup><a href="#${k.source}">${sources.findIndex((s) => s.id === k.source) + 1}</a></sup>` : ''}</li>`).join('')}</ul></section>` : '';
   const faq = (fm.faq || []).length
     ? `<section class="faq"><h2>${esc(t.faq)}</h2>${fm.faq.map((q) => `<details><summary>${nbspNumbers(esc(q.q))}</summary><p>${nbspNumbers(esc(q.a))}</p></details>`).join('')}</section>` : '';
-  const srcList = sources.length
-    ? `<section class="sources" id="sources"><h2>${esc(t.sources)}</h2><ol>${sources.map((s) => `<li id="${attr(s.id)}">${esc(s.name)}${s.url ? ` — <a href="${attr(s.url)}" rel="noopener nofollow">${esc(s.doi ? `doi:${s.doi}` : s.pmid ? `PMID ${s.pmid}` : s.url)}</a>` : ''}${/^\d+$/.test(s.pmid) && /^https?:\/\/(?:dx\.)?doi\.org\//i.test(s.url) ? ` · <a href="https://pubmed.ncbi.nlm.nih.gov/${s.pmid}/" rel="noopener nofollow">PubMed</a>` : ''}</li>`).join('')}</ol></section>` : '';
+  const sourceItems = sources.map((s) => {
+    const isDoi = /^https?:\/\/(?:dx\.)?doi\.org\//i.test(s.url);
+    const isPubMed = /^https?:\/\/pubmed\.ncbi\.nlm\.nih\.gov\//i.test(s.url);
+    let label = s.url;
+    if (isDoi && s.doi) label = `doi:${s.doi}`;
+    if (isPubMed && s.pmid) label = `PMID ${s.pmid}`;
+    const links = [];
+    if (s.url) links.push(`<a href="${attr(s.url)}" rel="noopener nofollow">${esc(label)}</a>`);
+    if (isDoi && /^\d+$/.test(s.pmid)) links.push(`<a href="https://pubmed.ncbi.nlm.nih.gov/${s.pmid}/" rel="noopener nofollow">PubMed</a>`);
+    return `<li id="${attr(s.id)}">${esc(s.name)}${links.length ? ' — ' + links.join(' · ') : ''}</li>`;
+  });
+  const srcList = sourceItems.length
+    ? `<section class="sources" id="sources"><h2>${esc(t.sources)}</h2><ol>${sourceItems.join('')}</ol></section>` : '';
   const entity = fm.entity?.latin
     ? `<dl class="entity"><dt>${esc(t[fm.entity.rank] || fm.entity.rank || '')}</dt><dd><em>${esc(fm.entity.latin)}</em></dd>${fm.entity.synonyms?.length ? `<dt>Syn.</dt><dd>${esc(fm.entity.synonyms.join(', '))}</dd>` : ''}${fm.entity.ncbiTaxId ? `<dt>NCBI</dt><dd><a href="https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=${attr(fm.entity.ncbiTaxId)}" rel="noopener">txid${esc(fm.entity.ncbiTaxId)}</a></dd>` : ''}${fm.entity.wikidata ? `<dt>Wikidata</dt><dd><a href="https://www.wikidata.org/wiki/${attr(fm.entity.wikidata)}" rel="noopener">${esc(fm.entity.wikidata)}</a></dd>` : ''}</dl>` : '';
   // related: same topic, other clusters, same lang available
