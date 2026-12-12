@@ -39,7 +39,7 @@ faq:
   - q: "Se a minha diversidade intestinal é baixa, o probiótico vai funcionar em mim?"
     a: "Não. A divisão por diversidade daquele ensaio foi uma análise secundária em subgrupos de cerca de 25 pessoas, o desfecho principal de gordura corporal falhou e o patrocinador desenvolveu a cepa. É uma hipótese para ensaios futuros estratificarem, não uma regra para você aplicar em si hoje."
   - q: "Quanto tempo devo dar antes de concluir que não fez nada?"
-    a: "Pegue a duração do ensaio em que a promessa se apoia e cumpra pelo menos esse tempo. O ensaio de 2026 durou 12 semanas. Julgar depois de quatro dias não testa nada — não porque as cepas estejam ausentes, já que elas aparecem nas fezes em 1 a 2 dias, mas porque nenhum ensaio jamais mediu um desfecho clínico nessa escala de tempo."
+    a: "Os pesquisadores acompanharam os participantes por 12 semanas. Esse prazo indica quando o resultado foi avaliado. Se você toma um probiótico por causa de um sintoma específico, converse com um profissional de saúde sobre quando e como avaliar se houve melhora."
 sources:
   - id: s1
     name: "Lim A. et al., Gut Microbes, 2026"
@@ -133,7 +133,7 @@ Quatro coisas, e nenhuma delas precisa de laboratório.
 
 **O código da cepa.** Leia a designação completa nos dois potes. Mesma espécie, cepa diferente, evidência diferente.
 
-**A dose e o esquema.** Ache o ensaio em que a promessa se apoia e confira se a sua quantidade e a sua duração batem com ele. Se o ensaio durou 12 semanas e você durou quatro dias, você não testou o produto; testou a sua paciência.
+**A dose e o esquema.** Confira a dose que os participantes tomaram, por quanto tempo a tomaram e quando o resultado foi medido. Uma medição na décima segunda semana deixa em aberto o que aconteceu no quarto dia.
 
 **O seu próprio trânsito.** No estudo de persistência, o trânsito intestinal total separou os voluntários em três grupos com médias de 28,2, 47,3 e 75,6 horas [s5]. A persistência não subia simplesmente com o tempo de trânsito: só uma das cinco cepas, *L. helveticus* R0175, diferiu de forma significativa entre os grupos, e ela durou mais no grupo intermediário, não no mais lento [s5]. Então o trânsito é uma variável real, e que você pode observar sem kit nenhum — mas não é um botão que prevê quanto tempo uma cepa fica.
 

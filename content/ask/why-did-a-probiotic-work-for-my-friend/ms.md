@@ -39,7 +39,7 @@ faq:
   - q: "Kalau kepelbagaian usus saya rendah, adakah itu bermakna probiotik akan berkesan pada saya?"
     a: "Tidak. Pembahagian kepelbagaian dalam kajian itu ialah analisis sekunder dalam subkumpulan kira-kira 25 orang, titik akhir utama lemak badan gagal, dan penajanya yang membangunkan strain itu. Ia hipotesis untuk kajian akan datang menstratifikasi, bukan peraturan yang boleh anda pakai pada diri sendiri hari ini."
   - q: "Berapa lama saya patut beri masa sebelum memutuskan ia tidak berkesan?"
-    a: "Ambil tempohnya daripada kajian yang mendasari dakwaan itu dan jalankan sekurang-kurangnya selama itu. Kajian 2026 itu berjalan 12 minggu. Menilai selepas empat hari tidak menguji apa-apa — bukan kerana strain itu tiada, ia muncul dalam najis dalam masa 1–2 hari, tetapi kerana tiada kajian pernah mengukur hasil klinikal pada skala masa itu."
+    a: "Penyelidik mengikuti peserta selama 12 minggu. Tempoh itu menunjukkan bila hasilnya dinilai. Jika anda mengambil probiotik untuk gejala tertentu, bincangkan dengan doktor bila dan bagaimana perubahan gejala itu patut dinilai."
 sources:
   - id: s1
     name: "Lim A. et al., Gut Microbes, 2026"
@@ -133,7 +133,7 @@ Empat perkara, dan tiada satu pun memerlukan makmal.
 
 **Kod strainnya.** Baca nama penuh pada kedua-dua balang. Spesies sama, strain lain, bukti lain.
 
-**Dos dan jadualnya.** Cari kajian yang mendasari dakwaan itu, dan periksa bahawa jumlah dan tempoh anda sepadan dengannya. Jika kajiannya berjalan 12 minggu dan anda berjalan empat hari, anda belum menguji produk itu; anda menguji kesabaran anda.
+**Dos dan jadualnya.** Semak dos yang diambil oleh peserta, tempoh pengambilan dan masa hasilnya diukur. Ukuran pada minggu kedua belas sahaja tidak menunjukkan apa yang berlaku pada hari keempat.
 
 **Transit usus anda sendiri.** Dalam kajian kemandirian itu, masa transit usus keseluruhan mengasingkan sukarelawan kepada tiga kumpulan dengan purata 28.2, 47.3 dan 75.6 jam [s5]. Kemandirian tidak semudah naik seiring masa transit: hanya satu daripada lima strain, *L. helveticus* R0175, berbeza secara bererti antara kumpulan, dan ia bertahan paling lama dalam kumpulan pertengahan, bukan kumpulan paling perlahan [s5]. Jadi transit memang satu pemboleh ubah yang nyata, dan satu yang boleh anda perhatikan tanpa kit — tetapi ia bukan tombol yang meramal berapa lama satu strain akan tinggal.
 

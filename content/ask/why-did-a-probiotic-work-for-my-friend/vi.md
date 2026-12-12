@@ -39,7 +39,7 @@ faq:
   - q: "Nếu độ đa dạng đường ruột của tôi thấp thì lợi khuẩn sẽ hợp với tôi chứ?"
     a: "Không. Việc chia theo độ đa dạng trong thử nghiệm đó là một phân tích thứ cấp trên các nhóm nhỏ khoảng 25 người, tiêu chí chính về mỡ cơ thể đã thất bại, và nhà tài trợ chính là bên phát triển chủng. Đó là một giả thuyết để các thử nghiệm sau phân tầng theo, không phải một quy tắc bạn áp cho mình hôm nay."
   - q: "Tôi nên cho nó bao lâu trước khi kết luận nó vô dụng?"
-    a: "Hãy lấy thời gian từ chính thử nghiệm mà lời quảng cáo dựa vào, và chạy ít nhất bằng đó. Thử nghiệm năm 2026 kéo dài 12 tuần. Phán xét sau bốn ngày thì chẳng kiểm tra được gì — không phải vì các chủng vắng mặt, chúng xuất hiện trong phân trong vòng 1–2 ngày, mà vì chưa thử nghiệm nào từng đo một kết cục lâm sàng trên thang thời gian đó."
+    a: "Nhóm nghiên cứu theo dõi người tham gia trong 12 tuần. Đây là thời điểm đánh giá kết quả. Nếu bạn dùng men vi sinh vì một triệu chứng cụ thể, hãy trao đổi với bác sĩ về thời điểm và cách đánh giá xem triệu chứng có cải thiện hay không."
 sources:
   - id: s1
     name: "Lim A. et al., Gut Microbes, 2026"
@@ -133,7 +133,7 @@ Bốn thứ, và không thứ nào cần phòng thí nghiệm.
 
 **Mã chủng.** Đọc đầy đủ tên định danh trên cả hai lọ. Cùng loài, khác chủng, khác bằng chứng.
 
-**Liều và lịch dùng.** Tìm thử nghiệm mà lời quảng cáo dựa vào, rồi kiểm tra xem lượng và thời gian của bạn có khớp không. Nếu thử nghiệm chạy 12 tuần mà bạn chạy bốn ngày, bạn chưa thử sản phẩm; bạn mới thử sự kiên nhẫn của mình.
+**Liều và lịch dùng.** Hãy xem người tham gia dùng liều bao nhiêu, trong bao lâu và kết quả được đo khi nào. Chỉ số đo ở tuần thứ mười hai chưa cho biết điều gì đã xảy ra vào ngày thứ tư.
 
 **Nhu động ruột của chính bạn.** Trong nghiên cứu về độ dai dẳng, thời gian vận chuyển toàn ruột chia người tình nguyện thành ba nhóm trung bình 28,2; 47,3 và 75,6 giờ [s5]. Độ dai dẳng không đơn giản tăng theo thời gian vận chuyển: chỉ một trong năm chủng, *L. helveticus* R0175, khác biệt có ý nghĩa giữa các nhóm, và nó nán lại lâu nhất ở nhóm trung gian chứ không phải nhóm chậm nhất [s5]. Vậy nhu động là một biến số thật, và là biến số bạn quan sát được mà không cần bộ xét nghiệm — nhưng nó không phải cái núm dự báo một chủng sẽ ở lại bao lâu.
 

@@ -39,7 +39,7 @@ faq:
   - q: "Si ma diversité intestinale est faible, un probiotique marchera-t-il pour moi ?"
     a: "Non. Dans cet essai, la coupure par diversité était une analyse secondaire dans des sous-groupes d'environ 25 personnes, le critère principal sur la masse grasse a échoué, et le promoteur avait développé la souche. C'est une hypothèse à stratifier dans de futurs essais, pas une règle à vous appliquer aujourd'hui."
   - q: "Combien de temps lui laisser avant de décider que cela n'a rien fait ?"
-    a: "Prenez la durée de l'essai sur lequel repose la promesse et tenez au moins aussi longtemps. L'essai 2026 a duré 12 semaines. Juger au bout de quatre jours ne teste rien — non pas parce que les souches seraient absentes, elles apparaissent dans les selles en 1 à 2 jours, mais parce qu'aucun essai n'a jamais mesuré un résultat clinique sur cette échelle de temps."
+    a: "Les chercheurs ont suivi les participants pendant 12 semaines. Ce délai indique quand le résultat a été évalué. Si vous prenez un probiotique pour un symptôme précis, demandez à votre médecin quand et comment apprécier une éventuelle amélioration."
 sources:
   - id: s1
     name: "Lim A. et al., Gut Microbes, 2026"
@@ -133,7 +133,7 @@ Quatre choses, et aucune n'exige un laboratoire.
 
 **Le code de souche.** Lisez la désignation complète sur les deux flacons. Même espèce, souche différente, preuves différentes.
 
-**La dose et le rythme.** Trouvez l'essai sur lequel repose la promesse, et vérifiez que votre quantité et votre durée y correspondent. Si l'essai a duré 12 semaines et vous quatre jours, vous n'avez pas testé le produit ; vous avez testé votre patience.
+**La dose et le rythme.** Relevez la dose prise par les participants, la durée de la prise et le moment de la mesure. Une mesure à la douzième semaine laisse ouverte la question de ce qui se passait au quatrième jour.
 
 **Votre propre transit.** Dans l'étude de persistance, le temps de transit total répartissait les volontaires en trois groupes de 28,2, 47,3 et 75,6 heures en moyenne [s5]. La persistance ne montait pas simplement avec le temps de transit : une seule des cinq souches, *L. helveticus* R0175, différait significativement entre les groupes, et elle s'attardait le plus longtemps dans le groupe intermédiaire, pas dans le plus lent [s5]. Le transit est donc une vraie variable, observable sans aucun kit — mais ce n'est pas un bouton qui prédit combien de temps une souche reste.
 

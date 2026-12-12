@@ -39,7 +39,7 @@ faq:
   - q: "Jeśli moja różnorodność jelitowa jest niska, to czy probiotyk u mnie zadziała?"
     a: "Nie. Podział według różnorodności w tamtym badaniu był analizą wtórną w podgrupach po około 25 osób, główny punkt końcowy dotyczący tkanki tłuszczowej nie wyszedł, a szczep opracował sponsor. To hipoteza do stratyfikacji w przyszłych badaniach, a nie reguła, którą możesz dziś zastosować do siebie."
   - q: "Ile czasu mu dać, zanim uznam, że nic nie zrobił?"
-    a: "Weź czas trwania z badania, na którym opiera się dana obietnica, i wytrzymaj co najmniej tyle. Badanie z 2026 roku trwało 12 tygodni. Ocenianie po czterech dniach nie sprawdza niczego — nie dlatego, że szczepów nie ma, bo pojawiają się w stolcu w ciągu 1–2 dni, ale dlatego, że żadne badanie nigdy nie zmierzyło wyniku klinicznego w takiej skali czasu."
+    a: "Uczestników obserwowano przez 12 tygodni. Tyle czasu upłynęło do oceny wyników. Jeśli przyjmujesz probiotyk z powodu konkretnego objawu, omów z lekarzem, kiedy i po czym ocenić ewentualną poprawę."
 sources:
   - id: s1
     name: "Lim A. et al., Gut Microbes, 2026"
@@ -133,7 +133,7 @@ Cztery rzeczy i żadna nie wymaga laboratorium.
 
 **Kod szczepu.** Przeczytaj pełne oznaczenie na obu słoikach. Ten sam gatunek, inny szczep, inne dowody.
 
-**Dawka i schemat.** Znajdź badanie, na którym opiera się obietnica, i sprawdź, czy twoja ilość i twój czas się z nim zgadzają. Jeśli badanie trwało 12 tygodni, a ty cztery dni, nie sprawdziłeś produktu; sprawdziłeś swoją cierpliwość.
+**Dawka i schemat.** Sprawdź, jaką dawkę i przez jaki czas przyjmowali uczestnicy oraz kiedy badacze ocenili wynik. Pomiar w dwunastym tygodniu nie mówi, co działo się czwartego dnia.
 
 **Twój własny pasaż.** W badaniu nad utrzymywaniem się szczepów czas pasażu przez cały przewód podzielił ochotników na trzy grupy o średnich 28,2, 47,3 i 75,6 godziny [s5]. Utrzymywanie się nie rosło po prostu z czasem pasażu: tylko jeden z pięciu szczepów, *L. helveticus* R0175, różnił się istotnie między grupami, i najdłużej zalegał w grupie pośredniej, a nie w najwolniejszej [s5]. Pasaż jest więc realną zmienną, którą możesz obserwować bez żadnego zestawu — ale nie jest pokrętłem przewidującym, jak długo zostanie szczep.
 

@@ -39,7 +39,7 @@ faq:
   - q: "Kung mababa ang diversity ng bituka ko, ibig sabihin ba ay gagana sa akin ang probiotic?"
     a: "Hindi. Pangalawahing pagsusuri ang paghahati ayon sa diversity sa pagsubok na iyon, sa mga subgroup na mga 25 katao, bumagsak ang pangunahing endpoint sa taba ng katawan, at ang sponsor ang nagpaunlad ng strain. Hipotesis ito na dapat pagbatayan ng paghahati sa susunod na mga pagsubok, hindi patakarang maipapataw mo sa sarili mo ngayon."
   - q: "Gaano katagal ko ito bibigyan bago sabihing walang nagawa?"
-    a: "Kunin ang tagal mula sa pagsubok na pinagbabatayan ng pahayag at patakbuhin nang hindi bababa roon. Labindalawang linggo ang pagsubok noong 2026. Walang sinusubok ang paghusga pagkatapos ng apat na araw — hindi dahil wala ang mga strain, lumilitaw sila sa dumi sa loob ng 1–2 araw, kundi dahil walang pagsubok na sumukat ng klinikal na kalalabasan sa ganoong haba ng panahon."
+    a: "Sinubaybayan ng mga mananaliksik ang mga kalahok nang 12 linggo. Iyon ang panahon ng pagsusuri sa resulta. Kung umiinom ka ng probiotic dahil sa isang partikular na sintomas, itanong sa doktor kung kailan at paano ninyo malalaman kung bumuti ito."
 sources:
   - id: s1
     name: "Lim A. et al., Gut Microbes, 2026"
@@ -133,7 +133,7 @@ Apat na bagay, at wala sa kanilang nangangailangan ng laboratoryo.
 
 **Ang kodigo ng strain.** Basahin ang buong pagtatalaga sa dalawang garapon. Parehong espesye, ibang strain, ibang ebidensiya.
 
-**Ang dosis at ang iskedyul.** Hanapin ang pagsubok na pinagbabatayan ng pahayag, at tingnan kung tugma ang dami at ang tagal mo. Kung 12 linggo ang pagsubok at apat na araw ang sa iyo, hindi mo sinubok ang produkto; sinubok mo ang pasensiya mo.
+**Ang dosis at ang iskedyul.** Alamin ang dosis na ininom ng mga kalahok, kung gaano katagal nila itong ininom, at kung kailan sinukat ang resulta. Hindi masasabi mula sa sukat sa ikalabindalawang linggo kung ano ang nangyari sa ikaapat na araw.
 
 **Ang sarili mong transit.** Sa pag-aaral ng pagpapatuloy, hinati ng transit sa buong bituka ang mga boluntaryo sa tatlong grupong may katamtamang 28.2, 47.3 at 75.6 oras [s5]. Hindi basta tumataas ang pagpapatuloy kasabay ng tagal ng transit: isa lang sa limang strain, ang *L. helveticus* R0175, ang malaki ang pagkakaiba sa pagitan ng mga grupo, at pinakamatagal itong nanatili sa gitnang grupo, hindi sa pinakamabagal [s5]. Kaya tunay na baryable ang transit, at isa itong maoobserbahan mo nang walang kit — pero hindi ito diyal na naghuhula kung gaano katagal mananatili ang isang strain.
 

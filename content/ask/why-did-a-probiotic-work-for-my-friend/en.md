@@ -34,7 +34,7 @@ faq:
   - q: "If my gut diversity is low, does that mean a probiotic will work for me?"
     a: "No. That trial's diversity split was a secondary analysis in subgroups of about 25 people, the primary body-fat endpoint failed, and the sponsor developed the strain. It is a hypothesis for future trials to stratify on, not a rule you can apply to yourself today."
   - q: "How long should I give it before deciding it did nothing?"
-    a: "Take the duration from the trial the claim rests on and run at least that long. The 2026 trial ran 12 weeks. Judging after four days tests nothing — not because the strains are absent, they show up in stool within 1–2 days, but because no trial has ever measured a clinical outcome on that timescale."
+    a: "The study followed participants for 12 weeks. That tells you when the researchers assessed the outcome. For advice on how long to take a probiotic for a particular symptom, discuss that symptom and the expected benefit with your clinician."
 sources:
   - id: s1
     name: "Lim A. et al., Gut Microbes, 2026"
@@ -128,7 +128,7 @@ Four things, and none of them need a laboratory.
 
 **The strain code.** Read the full designation on both jars. Same species, different strain, different evidence.
 
-**The dose and the schedule.** Find the trial the claim rests on, and check that your amount and your duration match it. If the trial ran 12 weeks and you ran four days, you have not tested the product; you have tested your patience.
+**The dose and the schedule.** Check how much the participants took, for how long, and when the researchers measured the outcome. A result measured at week 12 leaves open what happened on day four.
 
 **Your own transit.** In the persistence study, whole gut transit sorted the volunteers into three groups averaging 28.2, 47.3 and 75.6 hours [s5]. Persistence did not simply rise with transit time: only one of the five strains, *L. helveticus* R0175, differed significantly between groups, and it lingered longest in the intermediate group, not the slowest one [s5]. So transit is a real variable, and one you can observe without a kit — but it is not a dial that predicts how long a strain stays.
 
