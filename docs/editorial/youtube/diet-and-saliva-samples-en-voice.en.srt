@@ -1,0 +1,59 @@
+1
+00:00:00,000 --> 00:00:02,400
+Five point two percent of what?
+
+2
+00:00:02,560 --> 00:00:06,400
+Eleven people gave saliva samples
+over fifteen months.
+
+3
+00:00:06,560 --> 00:00:09,920
+Everyone followed the same
+five diet phases.
+
+4
+00:00:10,080 --> 00:00:14,560
+Imagine sorting the samples by the mix
+of bacteria in each one.
+
+5
+00:00:14,720 --> 00:00:18,080
+Would samples from the dairy phase
+tend to land together?
+
+6
+00:00:18,240 --> 00:00:20,640
+What about the sugar phase?
+
+7
+00:00:20,800 --> 00:00:25,542
+The team estimated that the diet phase
+accounted for five point two percent
+
+8
+00:00:25,542 --> 00:00:27,566
+of the variation across samples.
+
+9
+00:00:27,726 --> 00:00:31,566
+The overall comparison fell short
+of statistical significance.
+
+10
+00:00:31,726 --> 00:00:33,966
+And dairy always came after sugar.
+
+11
+00:00:34,126 --> 00:00:38,892
+If a sample changed during the dairy
+phase, how much came from dairy itself,
+
+12
+00:00:38,892 --> 00:00:41,966
+and how much carried over
+from the months before?
+
+13
+00:00:42,126 --> 00:00:44,366
+That question is still open.
