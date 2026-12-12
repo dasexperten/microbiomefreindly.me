@@ -4,7 +4,7 @@
 
 A parent at a kitchen table reads the study summary and returns to the line about the placebo group. Frame the adult and page together. Lisa selects the adult from the approved character library. Leave a quiet field for the localized question. The card and preview each use the site's 3:2 slot.
 
-- English question: What happened with placebo?
+- English question: BMI fell on placebo too?
 - Russian question: Что показала группа плацебо?
 
 ## Article illustrations
