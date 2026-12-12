@@ -341,12 +341,19 @@ function card(lang, c, doc) {
 }
 
 /* ---------- article page ---------- */
-function baselineAudio(lang, c, doc, url) {
-  if (c.type !== 'news' || c.slug !== 'probiotic-responders-baseline-gut-diversity' || !['en', 'ru'].includes(lang)) return;
-  const path = `/media/baseline-diversity/${lang}.mp4`;
+const ARTICLE_AUDIO = new Map([
+  ['news/probiotic-responders-baseline-gut-diversity', 'baseline-diversity'],
+  ['myth/more-cfu-means-a-better-probiotic', 'cfu'],
+]);
+const AUDIO_LANGS = ['en', 'ru'];
+
+function articleAudio(lang, c, doc, url) {
+  const recording = ARTICLE_AUDIO.get(`${c.type}/${c.slug}`);
+  if (!recording || !AUDIO_LANGS.includes(lang)) return;
+  const path = `/media/${recording}/${lang}.mp4`;
   const target = join(DIST, path);
   mkdirSync(dirname(target), { recursive: true });
-  cpSync(join(ROOT, 'docs/editorial/youtube', `baseline-diversity-full-${lang}.m4a`), target);
+  cpSync(join(ROOT, 'docs/editorial/youtube', `${recording}-full-${lang}.m4a`), target);
   const seconds = mediaSeconds(target);
   const rounded = Math.round(seconds);
   const time = `${Math.floor(rounded / 60)}:${String(rounded % 60).padStart(2, '0')}`;
@@ -380,7 +387,7 @@ function articlePage(lang, c, doc, alternates, clusters) {
     world: worldSrc ? `<figure class="figfig figworld"><img src="${attr(worldSrc)}"${srcsetFor(worldSrc, 720, 1440)} sizes="(max-width: 860px) 100vw, 700px" alt="${attr(fm.images.previewAlt || fm.title)}" width="720" height="480" loading="lazy" decoding="async"></figure>` : '',
     plate: plateSrc ? `<figure class="figfig figplate figplate--${fm.images?.plate ? 'band' : 'frame'}"><img src="${attr(plateSrc)}"${srcsetFor(plateSrc, 1200, 2400)} sizes="(max-width: 860px) 100vw, 700px" alt="${attr(fm.images.heroAlt || fm.title)}" width="1200" height="${fm.images?.plate ? 900 : 675}" loading="lazy" decoding="async">${fm.images?.plate ? '' : `<figcaption>${esc(fm.images.heroAlt || '')}</figcaption>`}</figure>` : '',
   };
-  const audio = baselineAudio(lang, c, doc, url);
+  const audio = articleAudio(lang, c, doc, url);
   const body = renderBody(doc.body, sources, lang, figs);
   const facts = (fm.keyFacts || []).length
     ? `<section class="facts"><h2>${esc(t.keyFacts)}</h2><ul>${fm.keyFacts.map((k) => `<li>${nbspNumbers(esc(k.fact))}${k.source ? `<sup><a href="#${k.source}">${sources.findIndex((s) => s.id === k.source) + 1}</a></sup>` : ''}</li>`).join('')}</ul></section>` : '';
@@ -703,7 +710,9 @@ function build() {
     mkdirSync(dirname(p), { recursive: true }); writeFileSync(p, lines.join('\n'));
   }
   // Cloudflare Pages headers / redirects
-  const audioHeaders = ['en', 'ru'].map(lang => `/media/baseline-diversity/${lang}.mp4\n  Content-Type: audio/mp4\n  Cache-Control: public, max-age=3600, must-revalidate`).join('\n\n');
+  const audioHeaders = [...ARTICLE_AUDIO.values()].flatMap(recording => AUDIO_LANGS.map(lang =>
+    `/media/${recording}/${lang}.mp4\n  Content-Type: audio/mp4\n  Cache-Control: public, max-age=3600, must-revalidate`
+  )).join('\n\n');
   writeFileSync(join(DIST, '_headers'), `/*\n  X-Content-Type-Options: nosniff\n  X-Frame-Options: SAMEORIGIN\n  Referrer-Policy: strict-origin-when-cross-origin\n  Permissions-Policy: geolocation=(), microphone=(), camera=()\n\n${audioHeaders}\n\n/assets/img/*\n  Cache-Control: public, max-age=31536000, immutable\n\n/assets/flags/*\n  Cache-Control: public, max-age=31536000, immutable\n\n/assets/css/*\n  Cache-Control: public, max-age=0, must-revalidate\n`);
   /* the product site's own pages, moved to formulas. on 2026-09-03 — never a path the portal serves */
   const BRAND_PATHS = ['products', 'quiz', 'science', 'journal', 'standard', 'strains', 'akkermagic', 'akkermansia', 'neurobiome', 'glp1', 'faq', 'terms', 'privacy'];
