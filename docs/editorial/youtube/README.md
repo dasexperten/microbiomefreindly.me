@@ -16,4 +16,4 @@ For an English film, Aram Russian can appear as a third speaker for an explanati
 | Film | Final cut |
 | --- | --- |
 | Diet and saliva samples | [English](diet-and-saliva-samples-en-voice.mp4) · [Russian](diet-and-saliva-samples-ru-voice.mp4) |
-| Probiotic stool test | [English](probiotic-stool-test-approved-en.mp4) |
+| Probiotic stool test | [English](probiotic-stool-test-approved-en.mp4) · [Russian](probiotic-stool-test-approved-ru.mp4) |
