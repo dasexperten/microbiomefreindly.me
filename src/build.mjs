@@ -24,6 +24,7 @@ import { load as parseHtml } from 'cheerio/slim';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const CONTENT = join(ROOT, 'content');
+const RELATED = JSON.parse(readFileSync(join(ROOT, 'src/related-reading.json'), 'utf8'));
 const CHAPTERS = JSON.parse(readFileSync(join(ROOT, 'src/film-chapters.json'), 'utf8'));
 const CHAPTER_LABEL = {
   en: ['Film chapters', 'Watch by chapter'], ru: ['Главы фильма', 'Смотреть по главам'],
@@ -482,8 +483,13 @@ function articlePage(lang, c, doc, alternates, clusters) {
     ? `<section class="sources" id="sources"><h2>${esc(t.sources)}</h2><ol>${sourceItems.join('')}</ol></section>` : '';
   const entity = fm.entity?.latin
     ? `<dl class="entity"><dt>${esc(t[fm.entity.rank] || fm.entity.rank || '')}</dt><dd><em>${esc(fm.entity.latin)}</em></dd>${fm.entity.synonyms?.length ? `<dt>Syn.</dt><dd>${esc(fm.entity.synonyms.join(', '))}</dd>` : ''}${fm.entity.ncbiTaxId ? `<dt>NCBI</dt><dd><a href="https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=${attr(fm.entity.ncbiTaxId)}" rel="noopener">txid${esc(fm.entity.ncbiTaxId)}</a></dd>` : ''}${fm.entity.wikidata ? `<dt>Wikidata</dt><dd><a href="https://www.wikidata.org/wiki/${attr(fm.entity.wikidata)}" rel="noopener">${esc(fm.entity.wikidata)}</a></dd>` : ''}</dl>` : '';
-  // related: same topic, other clusters, same lang available
-  const related = clusters.filter((o) => o !== c && o.langs[lang] && o.type !== 'hubs' && o.langs[lang].fm.topic === fm.topic).slice(0, 3);
+  // Follow the editorial reading order, skipping translations that aren't published.
+  // New stories and hubs retain the same-topic fallback.
+  const routes = RELATED[`${c.type}/${c.slug}`] || [];
+  const available = clusters.filter(o => o !== c && o.type !== 'hubs' && o.langs[lang]);
+  const picks = routes.map(route => available.find(o => `${o.type}/${o.slug}` === route)).filter(Boolean);
+  const fallback = available.filter(o => o.langs[lang].fm.topic === fm.topic && !picks.includes(o));
+  const related = [...picks, ...fallback].slice(0, 3);
   const rail = related.length ? `<section class="rail"><h2>${esc(t.related)}</h2><div class="grid g3">${related.map((o) => card(lang, o, o.langs[lang])).join('')}</div></section>` : '';
   const hub = clusters.find((o) => o.type === 'hubs' && o.slug === fm.topic && o.langs[lang]);
   const crumbs = [[t.home, homeUrl(lang)], [c.type === 'news' ? t.nav.news : c.type === 'bacteria' ? t.nav.bacteria : t.nav.topics, typeUrl(lang, c.type)]];

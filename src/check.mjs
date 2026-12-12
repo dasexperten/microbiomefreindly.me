@@ -33,6 +33,8 @@ const norm2 = (x) => String(x || '').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, '
 
 /* ---------- source checks ---------- */
 const publishedSources = new Map();
+const relatedReading = JSON.parse(readFileSync(join(ROOT, 'src/related-reading.json'), 'utf8'));
+const publishedRoutes = new Set();
 const NEWLY_GATED = new Set(['ask', 'myth', 'routine']); // gated for the first time 2026-09-16
 for (const type of ['news', 'bacteria', 'hubs', 'ask', 'myth', 'routine']) {
   const dir = join(CONTENT, type); if (!existsSync(dir)) continue;
@@ -55,6 +57,7 @@ for (const type of ['news', 'bacteria', 'hubs', 'ask', 'myth', 'routine']) {
       const folder = lang === LOCALES.default ? '' : lang + '/';
       const file = type === 'hubs' ? `topics/${slug}/index.html` : `${type}/${slug}.html`;
       publishedSources.set(folder + file, fm.sources || []);
+      if (type !== 'hubs') publishedRoutes.add(type + '/' + slug);
       if (fm.slug && fm.slug !== slug) fail(rel, `slug "${fm.slug}" != folder "${slug}"`);
       if (fm.lang && fm.lang !== lang) fail(rel, `lang "${fm.lang}" != file "${lang}"`);
       const tl = (fm.title || '').length; const tcap = CJK.has(lang) ? 32 : CYR.has(lang) ? 55 : 60;
@@ -111,6 +114,13 @@ for (const type of ['news', 'bacteria', 'hubs', 'ask', 'myth', 'routine']) {
 }
 
 /* ---------- rendered checks ---------- */
+for (const [route, picks] of Object.entries(relatedReading)) {
+  if (!publishedRoutes.has(route) || picks.some(p => !publishedRoutes.has(p)))
+    fail(route, 'unknown related reading route');
+  if (picks.includes(route) || new Set(picks).size !== picks.length)
+    fail(route, 'self-link or duplicate in related reading');
+}
+
 if (existsSync(join(DIST, 'build-manifest.json'))) {
   const man = JSON.parse(readFileSync(join(DIST, 'build-manifest.json'), 'utf8'));
   const walk = (d) => readdirSync(d).flatMap((f) => { const p = join(d, f); return statSync(p).isDirectory() ? walk(p) : p.endsWith('.html') ? [p] : []; });
@@ -189,6 +199,18 @@ if (existsSync(join(DIST, 'build-manifest.json'))) {
     }
     if (publishedSources.has(rel)) {
       const refs = publishedSources.get(rel);
+      const prefix = man.liveLangs.includes(rel.split('/')[0]) ? rel.split('/')[0] + '/' : '';
+      const route = rel.slice(prefix.length, -5);
+      if (relatedReading[route]) {
+        const expected = relatedReading[route].filter(p => publishedSources.has(prefix + p + '.html')).slice(0, 3);
+        const page = parseHtml(html);
+        const links = page('main section.rail a.card').map((_, el) => page(el).attr('href')).get();
+        if (expected.some((p, i) => links[i] !== '/' + prefix + p))
+          fail(rel, 'related reading differs from available translations');
+        if (new Set(links).size !== links.length || links.some(link =>
+          !link.startsWith('/' + prefix) || link === '/' + prefix + route || !publishedSources.has(link.slice(1) + '.html')))
+          fail(rel, 'invalid related article link');
+      }
       if (article?.citation?.length !== refs.length) fail(rel, 'citation count differs from article');
       for (const [index, ref] of refs.entries()) {
         const entry = article?.citation?.[index];

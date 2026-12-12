@@ -1,0 +1,208 @@
+{
+  "ask/can-i-rebuild-my-gut-after-antibiotics": [
+    "routine/eating-after-antibiotics",
+    "bacteria/clostridioides-difficile",
+    "myth/you-can-reset-your-gut-in-three-days"
+  ],
+  "ask/do-probiotics-survive-stomach-acid": [
+    "myth/more-cfu-means-a-better-probiotic",
+    "bacteria/bacillus-coagulans",
+    "bacteria/lactobacillus"
+  ],
+  "ask/is-a-coated-tongue-bad": [
+    "myth/bad-breath-comes-from-the-stomach",
+    "bacteria/streptococcus-salivarius",
+    "news/probiotic-sulfur-bad-breath-periodontitis"
+  ],
+  "ask/why-did-a-probiotic-work-for-my-friend": [
+    "news/probiotic-responders-baseline-gut-diversity",
+    "myth/more-cfu-means-a-better-probiotic",
+    "ask/do-probiotics-survive-stomach-acid"
+  ],
+  "bacteria/actinomycetota": [
+    "bacteria/bifidobacterium",
+    "news/newborn-gut-bacteria-oxygen-immune-training",
+    "bacteria/pseudomonadota-proteobacteria"
+  ],
+  "bacteria/akkermansia-muciniphila": [
+    "news/akkermansia-glp1-metabolic-syndrome-trial",
+    "bacteria/verrucomicrobiota",
+    "routine/how-much-fibre-and-which-kind"
+  ],
+  "bacteria/bacillota-firmicutes": [
+    "bacteria/bacteroidota",
+    "bacteria/faecalibacterium-prausnitzii",
+    "routine/how-much-fibre-and-which-kind"
+  ],
+  "bacteria/bacillus-coagulans": [
+    "ask/do-probiotics-survive-stomach-acid",
+    "myth/more-cfu-means-a-better-probiotic",
+    "ask/why-did-a-probiotic-work-for-my-friend"
+  ],
+  "bacteria/bacteroidota": [
+    "bacteria/bacillota-firmicutes",
+    "routine/how-much-fibre-and-which-kind",
+    "bacteria/akkermansia-muciniphila"
+  ],
+  "bacteria/bifidobacterium": [
+    "bacteria/actinomycetota",
+    "news/newborn-gut-bacteria-oxygen-immune-training",
+    "myth/more-cfu-means-a-better-probiotic"
+  ],
+  "bacteria/clostridioides-difficile": [
+    "ask/can-i-rebuild-my-gut-after-antibiotics",
+    "routine/eating-after-antibiotics",
+    "bacteria/bacillota-firmicutes"
+  ],
+  "bacteria/escherichia-coli": [
+    "bacteria/pseudomonadota-proteobacteria",
+    "news/newborn-gut-bacteria-oxygen-immune-training",
+    "bacteria/clostridioides-difficile"
+  ],
+  "bacteria/faecalibacterium-prausnitzii": [
+    "routine/how-much-fibre-and-which-kind",
+    "bacteria/bacillota-firmicutes",
+    "news/vitamin-a-relay-gut-immunity"
+  ],
+  "bacteria/fusobacteriota": [
+    "bacteria/porphyromonas-gingivalis",
+    "news/probiotic-sulfur-bad-breath-periodontitis",
+    "myth/bad-breath-comes-from-the-stomach"
+  ],
+  "bacteria/helicobacter-pylori": [
+    "ask/do-probiotics-survive-stomach-acid",
+    "bacteria/pseudomonadota-proteobacteria",
+    "myth/bad-breath-comes-from-the-stomach"
+  ],
+  "bacteria/lactobacillus": [
+    "routine/fermented-foods-what-they-do",
+    "ask/do-probiotics-survive-stomach-acid",
+    "myth/more-cfu-means-a-better-probiotic"
+  ],
+  "bacteria/porphyromonas-gingivalis": [
+    "news/probiotic-gum-bleeding-plaque",
+    "bacteria/fusobacteriota",
+    "news/probiotic-sulfur-bad-breath-periodontitis",
+    "myth/antibacterial-mouthwash-is-always-good"
+  ],
+  "bacteria/pseudomonadota-proteobacteria": [
+    "bacteria/escherichia-coli",
+    "bacteria/helicobacter-pylori",
+    "bacteria/bacillota-firmicutes"
+  ],
+  "bacteria/streptococcus-mutans": [
+    "news/chewing-gum-enzymes-oral-acetaldehyde",
+    "news/diet-and-saliva-samples",
+    "myth/antibacterial-mouthwash-is-always-good",
+    "bacteria/streptococcus-salivarius"
+  ],
+  "bacteria/streptococcus-salivarius": [
+    "news/probiotic-gum-bleeding-plaque",
+    "ask/is-a-coated-tongue-bad",
+    "news/probiotic-sulfur-bad-breath-periodontitis",
+    "myth/bad-breath-comes-from-the-stomach"
+  ],
+  "bacteria/verrucomicrobiota": [
+    "bacteria/akkermansia-muciniphila",
+    "news/akkermansia-glp1-metabolic-syndrome-trial",
+    "bacteria/bacteroidota"
+  ],
+  "myth/antibacterial-mouthwash-is-always-good": [
+    "bacteria/streptococcus-salivarius",
+    "myth/bad-breath-comes-from-the-stomach",
+    "bacteria/streptococcus-mutans"
+  ],
+  "myth/bad-breath-comes-from-the-stomach": [
+    "ask/is-a-coated-tongue-bad",
+    "news/probiotic-sulfur-bad-breath-periodontitis",
+    "bacteria/helicobacter-pylori"
+  ],
+  "myth/more-cfu-means-a-better-probiotic": [
+    "ask/do-probiotics-survive-stomach-acid",
+    "ask/why-did-a-probiotic-work-for-my-friend",
+    "news/probiotic-responders-baseline-gut-diversity"
+  ],
+  "myth/you-can-reset-your-gut-in-three-days": [
+    "routine/sleep-and-your-gut",
+    "ask/can-i-rebuild-my-gut-after-antibiotics",
+    "routine/how-much-fibre-and-which-kind"
+  ],
+  "news/akkermansia-glp1-metabolic-syndrome-trial": [
+    "bacteria/akkermansia-muciniphila",
+    "bacteria/verrucomicrobiota",
+    "news/probiotic-bmi-placebo-comparison",
+    "news/probiotic-responders-baseline-gut-diversity"
+  ],
+  "news/chewing-gum-enzymes-oral-acetaldehyde": [
+    "bacteria/streptococcus-mutans",
+    "news/diet-and-saliva-samples",
+    "myth/antibacterial-mouthwash-is-always-good",
+    "ask/is-a-coated-tongue-bad"
+  ],
+  "news/diet-and-saliva-samples": [
+    "bacteria/streptococcus-mutans",
+    "news/chewing-gum-enzymes-oral-acetaldehyde",
+    "routine/fermented-foods-what-they-do"
+  ],
+  "news/gut-flagellin-systemic-inflammation-long-covid": [
+    "news/vitamin-a-relay-gut-immunity",
+    "bacteria/pseudomonadota-proteobacteria",
+    "bacteria/faecalibacterium-prausnitzii"
+  ],
+  "news/newborn-gut-bacteria-oxygen-immune-training": [
+    "bacteria/bifidobacterium",
+    "bacteria/escherichia-coli",
+    "bacteria/actinomycetota"
+  ],
+  "news/probiotic-bmi-placebo-comparison": [
+    "news/probiotic-responders-baseline-gut-diversity",
+    "myth/more-cfu-means-a-better-probiotic",
+    "bacteria/bacillota-firmicutes"
+  ],
+  "news/probiotic-gum-bleeding-plaque": [
+    "bacteria/streptococcus-salivarius",
+    "bacteria/porphyromonas-gingivalis",
+    "myth/antibacterial-mouthwash-is-always-good"
+  ],
+  "news/probiotic-responders-baseline-gut-diversity": [
+    "ask/why-did-a-probiotic-work-for-my-friend",
+    "news/probiotic-bmi-placebo-comparison",
+    "myth/more-cfu-means-a-better-probiotic",
+    "news/akkermansia-glp1-metabolic-syndrome-trial"
+  ],
+  "news/probiotic-sulfur-bad-breath-periodontitis": [
+    "myth/bad-breath-comes-from-the-stomach",
+    "bacteria/porphyromonas-gingivalis",
+    "bacteria/streptococcus-salivarius"
+  ],
+  "news/stool-proteases-irritable-bowel-nerves": [
+    "routine/how-much-fibre-and-which-kind",
+    "bacteria/faecalibacterium-prausnitzii",
+    "news/gut-flagellin-systemic-inflammation-long-covid"
+  ],
+  "news/vitamin-a-relay-gut-immunity": [
+    "news/newborn-gut-bacteria-oxygen-immune-training",
+    "bacteria/faecalibacterium-prausnitzii",
+    "news/gut-flagellin-systemic-inflammation-long-covid"
+  ],
+  "routine/eating-after-antibiotics": [
+    "ask/can-i-rebuild-my-gut-after-antibiotics",
+    "routine/fermented-foods-what-they-do",
+    "bacteria/clostridioides-difficile"
+  ],
+  "routine/fermented-foods-what-they-do": [
+    "bacteria/lactobacillus",
+    "routine/how-much-fibre-and-which-kind",
+    "myth/you-can-reset-your-gut-in-three-days"
+  ],
+  "routine/how-much-fibre-and-which-kind": [
+    "bacteria/bacteroidota",
+    "news/stool-proteases-irritable-bowel-nerves",
+    "routine/fermented-foods-what-they-do"
+  ],
+  "routine/sleep-and-your-gut": [
+    "routine/how-much-fibre-and-which-kind",
+    "bacteria/faecalibacterium-prausnitzii",
+    "myth/you-can-reset-your-gut-in-three-days"
+  ]
+}
