@@ -49,8 +49,9 @@ export function checkRoutes(dist, manifest, locales, files, fail) {
 
   const headerRules = readFileSync(join(dist, '_headers'), 'utf8').trim().split(/\n\s*\n/);
   const audioRules = headerRules.filter(rule => /Content-Type:\s*audio\/mp4/i.test(rule)).map(rule => rule.split('\n')[0]).sort();
-  if (audioRules.join(' ') !== '/media/baseline-diversity/en.mp4 /media/baseline-diversity/ru.mp4')
-    fail('_headers', 'audio/mp4 must be assigned to exactly the two published audio files');
+  const audioPaths = ['/media/baseline-diversity/en.mp4', '/media/baseline-diversity/ru.mp4', '/media/cfu/en.mp4', '/media/cfu/ru.mp4'];
+  if (audioRules.join(' ') !== audioPaths.join(' '))
+    fail('_headers', 'audio/mp4 must be assigned to exactly the published audio files');
 
   for (const lang of manifest.liveLangs) {
     const prefix = lang === locales.default ? '' : '/' + lang;

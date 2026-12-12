@@ -341,15 +341,30 @@ function card(lang, c, doc) {
 }
 
 /* ---------- article page ---------- */
-function baselineAudio(lang, c, doc, url) {
-  if (c.type !== 'news' || c.slug !== 'probiotic-responders-baseline-gut-diversity' || !['en', 'ru'].includes(lang)) return;
-  const path = `/media/baseline-diversity/${lang}.mp4`;
+const ARTICLE_AUDIO = new Map([
+  ['myth/more-cfu-means-a-better-probiotic', 'cfu'],
+  ['news/probiotic-responders-baseline-gut-diversity', 'baseline-diversity'],
+]);
+const AUDIO_LANGS = ['en', 'ru'];
+
+function audioMaster(recording, lang) {
+  return join(ROOT, 'docs/editorial/youtube', `${recording}-full-${lang}.m4a`);
+}
+
+function mediaClock(seconds) {
+  const rounded = Math.round(seconds);
+  return `${Math.floor(rounded / 60)}:${String(rounded % 60).padStart(2, '0')}`;
+}
+
+function articleAudio(lang, c, doc, url) {
+  const recording = ARTICLE_AUDIO.get(`${c.type}/${c.slug}`);
+  if (!recording || !AUDIO_LANGS.includes(lang)) return;
+  const path = `/media/${recording}/${lang}.mp4`;
   const target = join(DIST, path);
   mkdirSync(dirname(target), { recursive: true });
-  cpSync(join(ROOT, 'docs/editorial/youtube', `baseline-diversity-full-${lang}.m4a`), target);
+  cpSync(audioMaster(recording, lang), target);
   const seconds = mediaSeconds(target);
-  const rounded = Math.round(seconds);
-  const time = `${Math.floor(rounded / 60)}:${String(rounded % 60).padStart(2, '0')}`;
+  const time = mediaClock(seconds);
   const paragraphs = readFileSync(join(dirname(doc.path), `${lang}.speech.md`), 'utf8').trim().split(/\r?\n\s*\r?\n/);
   const label = lang === 'en' ? 'Listen to the audio summary' : 'Послушать аудиопересказ';
   const summary = lang === 'en' ? 'Read transcript' : 'Прочитать расшифровку';
@@ -380,7 +395,7 @@ function articlePage(lang, c, doc, alternates, clusters) {
     world: worldSrc ? `<figure class="figfig figworld"><img src="${attr(worldSrc)}"${srcsetFor(worldSrc, 720, 1440)} sizes="(max-width: 860px) 100vw, 700px" alt="${attr(fm.images.previewAlt || fm.title)}" width="720" height="480" loading="lazy" decoding="async"></figure>` : '',
     plate: plateSrc ? `<figure class="figfig figplate figplate--${fm.images?.plate ? 'band' : 'frame'}"><img src="${attr(plateSrc)}"${srcsetFor(plateSrc, 1200, 2400)} sizes="(max-width: 860px) 100vw, 700px" alt="${attr(fm.images.heroAlt || fm.title)}" width="1200" height="${fm.images?.plate ? 900 : 675}" loading="lazy" decoding="async">${fm.images?.plate ? '' : `<figcaption>${esc(fm.images.heroAlt || '')}</figcaption>`}</figure>` : '',
   };
-  const audio = baselineAudio(lang, c, doc, url);
+  const audio = articleAudio(lang, c, doc, url);
   const body = renderBody(doc.body, sources, lang, figs);
   const facts = (fm.keyFacts || []).length
     ? `<section class="facts"><h2>${esc(t.keyFacts)}</h2><ul>${fm.keyFacts.map((k) => `<li>${nbspNumbers(esc(k.fact))}${k.source ? `<sup><a href="#${k.source}">${sources.findIndex((s) => s.id === k.source) + 1}</a></sup>` : ''}</li>`).join('')}</ul></section>` : '';
@@ -468,7 +483,8 @@ const HOME_MEDIA = {
   en: {
     heading: 'Watch & listen', subscribe: 'Subscribe on YouTube',
     film: ['Film · 1:50', 'Why is sourdough still a fermented food after baking?'],
-    audio: ['Audio · 1:27', 'Weight loss and fat loss: what did the trial measure?'],
+    audioLabel: 'Audio',
+    baselineTitle: 'Weight loss and fat loss: what did the trial measure?',
     short: ['YouTube Short · 0:44', '5.2% of what? A closer look at a saliva study'],
     shortId: '6dOBZar3GPU',
   },
@@ -489,25 +505,33 @@ const HOME_MEDIA = {
   ru: {
     heading: 'Смотреть и слушать', subscribe: 'Подписаться на YouTube',
     film: ['Фильм · 1:36', 'Почему хлеб на закваске остаётся ферментированным после выпечки?'],
-    audio: ['Аудио · 1:15', 'Потеря веса и потеря жира. Что измеряли в исследовании?'],
+    audioLabel: 'Аудио',
+    baselineTitle: 'Потеря веса и потеря жира. Что измеряли в исследовании?',
     short: ['YouTube Short · 0:45', '5,2% от чего? Как учёные сравнивали пробы слюны'],
     shortId: 'lonsrsTkt2A',
   },
 };
 
-function mediaRows(lang) {
+function mediaRows(lang, clusters) {
   const media = HOME_MEDIA[lang];
+  const audioRows = media.audioLabel ? [...ARTICLE_AUDIO].map(([route, recording]) => {
+    const [type, slug] = route.split('/');
+    const title = recording === 'baseline-diversity' ? media.baselineTitle
+      : clusters.find(c => c.type === type && c.slug === slug).langs[lang].fm.title;
+    const time = mediaClock(mediaSeconds(audioMaster(recording, lang)));
+    return [`${media.audioLabel} · ${time}`, title, pageUrl(lang, type, slug) + '#audio'];
+  }) : [];
   return [
     [...media.film, pageUrl(lang, 'routine', 'fermented-foods-what-they-do') + '#film'],
-    ...(media.audio ? [[...media.audio, pageUrl(lang, 'news', 'probiotic-responders-baseline-gut-diversity') + '#audio']] : []),
+    ...audioRows,
     [...media.short, `https://www.youtube.com/shorts/${media.shortId}`],
   ];
 }
 
-function homeMedia(lang) {
+function homeMedia(lang, clusters) {
   const media = HOME_MEDIA[lang];
   if (!media) return '';
-  const rows = mediaRows(lang);
+  const rows = mediaRows(lang, clusters);
   return `<section class="section section--tight home-media" id="media" aria-labelledby="media-title"><div class="wrap">
   <h2 class="h2" id="media-title">${esc(media.heading)}</h2>${media.note ? `<p>${esc(media.note)}</p>` : ''}
   <ul>${rows.map(([format, title, url]) => `<li><a href="${attr(url)}"><span class="home-media__format">${esc(format)}</span><span class="home-media__title">${esc(title)}</span></a></li>`).join('')}</ul>
@@ -533,7 +557,7 @@ function homePage(lang, clusters, alternates) {
     : '<div class="hero__art hero__art--empty" aria-hidden="true"></div>';
   const bodyHtml = `<section class="hero"><div class="hero__in"><div class="hero__text"><div class="kicker">${esc(t.siteName)}</div><h1>${esc(t.tagline)}</h1><p class="sub">${esc(t.aboutText)}</p><div class="hero__pills">${TOPICS.map((tp) => `<span class="pill">${esc(t.topicNames[tp])}</span>`).join('')}</div></div>${heroArt}</div></section>
 ${empty && lang !== 'en' ? `<section class="section"><div class="wrap"><p class="notice">${esc(t.preparing)} <a href="/">English →</a></p></div></section>` : ''}
-${news.length ? `<section class="section"><div class="wrap"><div class="kicker">${esc(t.nav.news)}</div><h2 class="h1">${esc(t.latestNews)}</h2><div class="grid g3" style="margin-top:30px">${news.map((c) => card(lang, c, c.langs[lang])).join('')}</div><p style="margin-top:22px"><a class="more" href="${typeUrl(lang, 'news')}">${esc(t.allNews)} →</a></p></div></section>` : ''}${homeMedia(lang)}
+${news.length ? `<section class="section"><div class="wrap"><div class="kicker">${esc(t.nav.news)}</div><h2 class="h1">${esc(t.latestNews)}</h2><div class="grid g3" style="margin-top:30px">${news.map((c) => card(lang, c, c.langs[lang])).join('')}</div><p style="margin-top:22px"><a class="more" href="${typeUrl(lang, 'news')}">${esc(t.allNews)} →</a></p></div></section>` : ''}${homeMedia(lang, clusters)}
 ${bact.length ? `<section class="section ivory2"><div class="wrap"><div class="kicker">${esc(t.nav.bacteria)}</div><h2 class="h1">${esc(t.encyclopedia)}</h2><div class="grid g3" style="margin-top:30px">${bact.map((c) => card(lang, c, c.langs[lang])).join('')}</div><p style="margin-top:22px"><a class="more" href="${typeUrl(lang, 'bacteria')}">${esc(t.allBacteria)} →</a></p></div></section>` : ''}
 ${hubs.length ? `<section class="section"><div class="wrap"><div class="kicker">${esc(t.nav.topics)}</div><ul class="topic-list">${hubs.map((tp) => `<li><a href="${pageUrl(lang, 'hubs', tp)}">${esc(t.topicNames[tp])}</a></li>`).join('')}</ul></div></section>` : ''}`;
   const ld = [{ '@context': 'https://schema.org', '@type': 'WebSite', name: BRAND, url: abs(homeUrl(lang)), inLanguage: LOCALES.meta[lang].html, publisher: PUBLISHER }];
@@ -693,7 +717,7 @@ function build() {
     if (media) {
       lines.push(`## ${media.heading}`, '');
       if (media.note) lines.push(media.note, '');
-      for (const [format, title, url] of mediaRows(l)) {
+      for (const [format, title, url] of mediaRows(l, clusters)) {
         lines.push(`- [${title}](${new URL(url, ORIGIN).href}) · ${format}`);
       }
       lines.push('');
@@ -703,7 +727,9 @@ function build() {
     mkdirSync(dirname(p), { recursive: true }); writeFileSync(p, lines.join('\n'));
   }
   // Cloudflare Pages headers / redirects
-  const audioHeaders = ['en', 'ru'].map(lang => `/media/baseline-diversity/${lang}.mp4\n  Content-Type: audio/mp4\n  Cache-Control: public, max-age=3600, must-revalidate`).join('\n\n');
+  const audioHeaders = [...ARTICLE_AUDIO.values()].flatMap(recording => AUDIO_LANGS.map(lang =>
+    `/media/${recording}/${lang}.mp4\n  Content-Type: audio/mp4\n  Cache-Control: public, max-age=3600, must-revalidate`
+  )).join('\n\n');
   writeFileSync(join(DIST, '_headers'), `/*\n  X-Content-Type-Options: nosniff\n  X-Frame-Options: SAMEORIGIN\n  Referrer-Policy: strict-origin-when-cross-origin\n  Permissions-Policy: geolocation=(), microphone=(), camera=()\n\n${audioHeaders}\n\n/assets/img/*\n  Cache-Control: public, max-age=31536000, immutable\n\n/assets/flags/*\n  Cache-Control: public, max-age=31536000, immutable\n\n/assets/css/*\n  Cache-Control: public, max-age=0, must-revalidate\n`);
   /* the product site's own pages, moved to formulas. on 2026-09-03 — never a path the portal serves */
   const BRAND_PATHS = ['products', 'quiz', 'science', 'journal', 'standard', 'strains', 'akkermagic', 'akkermansia', 'neurobiome', 'glp1', 'faq', 'terms', 'privacy'];
