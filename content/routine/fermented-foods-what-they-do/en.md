@@ -108,6 +108,25 @@ This overlap compares two sets of samples. It cannot tell us how many microbes f
 
 Sourdough ferments before it is baked. Heating can inactivate the cultures while acids produced during fermentation still contribute to flavour. The trial did not compare matched portions of live and pasteurised food. [s2][s1]
 
+<figure class="article-film">
+<video controls playsinline preload="none" width="1280" height="720" aria-labelledby="sourdough-title" poster="/media/sourdough/poster.jpg">
+<source src="/media/sourdough/en.mp4" type="video/mp4">
+<track kind="captions" srclang="en" label="English" src="/media/sourdough/en.en.vtt">
+<track kind="captions" srclang="ru" label="Русский" src="/media/sourdough/en.ru.vtt">
+</video>
+<figcaption id="sourdough-title">Why is sourdough still a fermented food after baking? · 1:50</figcaption>
+</figure>
+
+<!--SOURDOUGH-TRANSCRIPT-->
+
+<details class="film-credits"><summary>Film credits</summary>
+<ul>
+<li>LVR-Institut für Landeskunde und Regionalgeschichte, <a href="https://commons.wikimedia.org/wiki/File:Vom_Korn_zum_Brot.webm">Vom Korn zum Brot</a>. Edited excerpts, original sound removed. <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>.</li>
+<li>8 K, <a href="https://www.pexels.com/video/7405932/">Close-up Footage of a Breads Inside an Oven</a>. Edited oven footage. <a href="https://www.pexels.com/license/">Pexels License</a>.</li>
+<li>Nutrition, Food Safety &amp; Health. Cropped photographs · <a href="https://commons.wikimedia.org/wiki/File:Sliced_loaf_of_sourdough_bread.jpg">Sliced loaf</a> · <a href="https://commons.wikimedia.org/wiki/File:Sourdough_bread_on_cooling_rack.jpg">Loaf on a cooling rack</a>. <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>.</li>
+</ul>
+</details>
+
 ## The one benefit that really is the swallowed cells
 
 One exception runs the other way. People who cannot digest lactose tolerate it in yoghurt, and the reason is the swallowed bacteria: their lactase is protected inside the cells, survives the stomach, and works in the small intestine as the pH rises and transit slows [s5]. Commercial yoghurts do this about equally well because they all carry roughly 10⁸ bacteria per mL [s5]. Europe's approved health claim for lactose digestion is written around live yoghurt cultures [s2]; heat the yoghurt and the cells go, and the lactase sheltered inside them goes too.

@@ -38,6 +38,8 @@
 
 ## Run it
 
+The build uses Node.js 20+ and FFmpeg on PATH. FFmpeg copies the documentary audio and video into web-ready MP4s without re-encoding. Browser caption tracks are generated from the editorial SRT files.
+
 ```bash
 npm install
 npm run build          # → dist/   (PORTAL_ORIGIN=https://… to change the canonical host)

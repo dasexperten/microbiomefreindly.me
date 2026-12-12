@@ -108,6 +108,25 @@ status: published
 
 Тесто на закваске бродит до выпечки. Нагрев может инактивировать закваску, а образовавшиеся при брожении кислоты по-прежнему влияют на вкус. В исследовании не сравнивали одинаковые порции одного продукта до и после пастеризации. [s2][s1]
 
+<figure class="article-film">
+<video controls playsinline preload="none" width="1280" height="720" aria-labelledby="sourdough-title" poster="/media/sourdough/poster.jpg">
+<source src="/media/sourdough/ru.mp4" type="video/mp4">
+<track kind="captions" srclang="en" label="English" src="/media/sourdough/ru.en.vtt">
+<track kind="captions" srclang="ru" label="Русский" src="/media/sourdough/ru.ru.vtt">
+</video>
+<figcaption id="sourdough-title">Почему хлеб на закваске остаётся ферментированным после выпечки? · 1:36</figcaption>
+</figure>
+
+<!--SOURDOUGH-TRANSCRIPT-->
+
+<details class="film-credits"><summary>Авторы и лицензии</summary>
+<ul>
+<li>LVR-Institut für Landeskunde und Regionalgeschichte, <a href="https://commons.wikimedia.org/wiki/File:Vom_Korn_zum_Brot.webm">Vom Korn zum Brot</a>. Фрагменты сокращены, оригинальный звук снят. <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>.</li>
+<li>8 K, <a href="https://www.pexels.com/video/7405932/">Close-up Footage of a Breads Inside an Oven</a>. Фрагмент съёмки хлеба в печи. <a href="https://www.pexels.com/license/">Pexels License</a>.</li>
+<li>Nutrition, Food Safety &amp; Health. Кадрированные фотографии · <a href="https://commons.wikimedia.org/wiki/File:Sliced_loaf_of_sourdough_bread.jpg">Буханка в разрезе</a> · <a href="https://commons.wikimedia.org/wiki/File:Sourdough_bread_on_cooling_rack.jpg">Хлеб на решётке</a>. <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>.</li>
+</ul>
+</details>
+
 ## Одно исключение: где работают именно съеденные бактерии
 
 Один случай устроен ровно наоборот. Люди, которые не переваривают лактозу, спокойно переносят её в йогурте, и причина — именно проглоченные бактерии: их лактаза укрыта внутри клеток, переживает желудок и работает в тонкой кишке, где кислотность падает, а содержимое движется медленнее [s5]. Промышленные йогурты справляются с этим примерно одинаково, потому что все несут около 10⁸ бактерий на миллилитр [s5]. Европейское разрешённое заявление о переваривании лактозы написано именно про живые йогуртовые культуры [s2]. Прогрейте йогурт — уйдут клетки, а вместе с ними уйдёт и укрытая внутри лактаза.

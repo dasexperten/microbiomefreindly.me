@@ -17,6 +17,7 @@ import { readFileSync, writeFileSync, mkdirSync, existsSync, readdirSync, statSy
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createHash } from 'node:crypto';
+import { execFileSync } from 'node:child_process';
 import yaml from 'js-yaml';
 import { marked } from 'marked';
 
@@ -141,12 +142,23 @@ function placeFigures(md, figs) {
   return merged.join('\n\n');
 }
 
+function sourdoughTranscript(lang) {
+  const srt = readFileSync(join(ROOT, 'docs/editorial/youtube', `sourdough-${lang}.${lang}.srt`), 'utf8');
+  const cues = srt.trim().split(/\r?\n\s*\r?\n/).map((cue) => cue.split(/\r?\n/).slice(2).join(' '));
+  const ends = lang === 'en' ? [5, 9, 12, 16, 19, 23, 27, 30] : [4, 9, 12, 16, 19, 24, 28, 31];
+  if (cues.length !== ends.at(-1)) throw new Error(`Review transcript paragraph breaks for sourdough-${lang}`);
+  const paragraphs = ends.map((end, i) => `<p>${esc(cues.slice(i ? ends[i - 1] : 0, end).join(' '))}</p>`);
+  const label = lang === 'en' ? 'Read transcript' : 'Прочитать расшифровку';
+  return `<details class="film-transcript"><summary>${label}</summary>${paragraphs.join('')}</details>`;
+}
+
 function renderBody(md, sources, lang, figs) {
   const ids = (sources || []).map((s) => s.id);
   let html = marked.parse(placeFigures(md, figs));
   html = html.replace(/<p>\s*(<!--FIG:(?:world|plate)-->)\s*<\/p>/g, '$1')
     .replace(/<!--FIG:world-->/g, (figs && figs.world) || '')
     .replace(/<!--FIG:plate-->/g, (figs && figs.plate) || '');
+  html = html.replace('<!--SOURDOUGH-TRANSCRIPT-->', () => sourdoughTranscript(lang));
   // [s1] → footnote sup
   html = html.replace(/\[(s\d+)\]/g, (m, id) => {
     const i = ids.indexOf(id);
@@ -466,12 +478,31 @@ const imgV = (u) => { if (!IMG_V.has(u)) { const f = join(ROOT, 'src', u); IMG_V
 const versionImages = (html) => html.replace(/\/assets\/img\/mbf\/[A-Za-z0-9@._\/-]+\.(?:webp|jpg|png)(?!\?v=)/g, (m) => (imgV(m) ? `${m}?v=${imgV(m)}` : m));
 function write(url, html) { const p = outPath(url); mkdirSync(dirname(p), { recursive: true }); writeFileSync(p, versionImages(html)); return url; }
 
+// Publish the documentary masters with external browser captions. Stream copy keeps the
+// original audio and picture and avoids duplicate built-in tracks in the native player.
+function buildSourdoughFilm() {
+  const source = join(ROOT, 'docs/editorial/youtube');
+  const target = join(DIST, 'media/sourdough');
+  mkdirSync(target, { recursive: true });
+  cpSync(join(source, 'sourdough-thumbnail.jpg'), join(target, 'poster.jpg'));
+  for (const audio of ['en', 'ru']) {
+    execFileSync('ffmpeg', ['-nostdin', '-v', 'error', '-i', join(source, `sourdough-${audio}.mp4`),
+      '-map', '0:v:0', '-map', '0:a:0', '-c', 'copy', '-movflags', '+faststart', join(target, `${audio}.mp4`)]);
+    for (const captions of ['en', 'ru']) {
+      const srt = readFileSync(join(source, `sourdough-${audio}.${captions}.srt`), 'utf8');
+      const cues = srt.replaceAll('\r\n', '\n').replace(/^(\d{2}:\d{2}:\d{2}),(\d{3}) --> (\d{2}:\d{2}:\d{2}),(\d{3})$/gm, '$1.$2 --> $3.$4');
+      writeFileSync(join(target, `${audio}.${captions}.vtt`), 'WEBVTT\n\n' + cues);
+    }
+  }
+}
+
 function build() {
   const clusters = loadAll();
   // A production build must discard files left by a review preview.
   rmSync(DIST, { recursive: true, force: true });
   mkdirSync(DIST, { recursive: true });
   cpSync(join(ROOT, 'src/assets'), join(DIST, 'assets'), { recursive: true });
+  buildSourdoughFilm();
   const urlsByLang = Object.fromEntries(LOCALES.order.map((l) => [l, []]));
   const liveLangs = LOCALES.order.filter((l) => l === 'en' || clusters.some((c) => c.langs[l]));
   const push = (lang, url, mod) => urlsByLang[lang].push({ url, mod });

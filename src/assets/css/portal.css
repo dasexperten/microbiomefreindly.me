@@ -201,6 +201,11 @@ sup{font-size:.6em;}
 .article-card img{width:100%;height:100%;object-fit:cover;}
 .card-cover--worded img,.card:hover .card-cover--worded img{transform:none;}
 /* the two built frames sit inside the text; <figure> only — a <div> here truncates the NBSP gate */
+.prose .article-film{margin:32px 0;}
+.article-film video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:var(--ink);border-radius:var(--r);}
+.article-film figcaption{margin-top:10px;font-weight:700;}
+.film-transcript,.film-credits{font-size:.9rem;margin-top:6px;}
+.film-transcript summary,.film-credits summary{cursor:pointer;color:var(--teal);}
 .prose .figfig{margin:34px 0;}
 .prose .figworld{aspect-ratio:3/2;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:var(--ground-2);}
 .prose .figworld img{width:100%;height:100%;object-fit:cover;}

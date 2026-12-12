@@ -12,6 +12,8 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: 22, cache: npm }
+      - name: Ensure FFmpeg is available for film packaging
+        run: command -v ffmpeg || (sudo apt-get update && sudo apt-get install -y ffmpeg)
       - run: npm ci
       - run: node src/build.mjs
       - run: node src/check.mjs
@@ -28,6 +30,8 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: 22, cache: npm }
+      - name: Ensure FFmpeg is available for film packaging
+        run: command -v ffmpeg || (sudo apt-get update && sudo apt-get install -y ffmpeg)
       - run: npm ci
       - name: deploy from main
         if: ${{ env.CLOUDFLARE_API_TOKEN != '' }}
