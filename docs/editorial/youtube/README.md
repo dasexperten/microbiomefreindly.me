@@ -26,6 +26,7 @@ Sign in to the channel to review the private playlists. [English Shorts](https:/
 | What did four of 21 probiotic products have in common? | [English](product-check-en.mp4) · [Russian](product-check-ru.mp4) | Both masters await upload. | [English](https://microbiomefriendly.me/ask/do-probiotics-survive-stomach-acid) · [Russian](https://microbiomefriendly.me/ru/ask/do-probiotics-survive-stomach-acid) |
 | What did the trial set out to measure? · [Audio summaries and transcripts](baseline-diversity.md#audio-summaries) | [English](baseline-diversity-en.mp4) · [Russian](baseline-diversity-ru.mp4) | Both masters await upload. | [English](https://microbiomefriendly.me/news/probiotic-responders-baseline-gut-diversity) · [Russian](https://microbiomefriendly.me/ru/news/probiotic-responders-baseline-gut-diversity) |
 | [Why is sourdough still a fermented food after baking? · 16:9 documentary](sourdough.md) | [English](sourdough-en.mp4) · [Russian](sourdough-ru.mp4) | Both masters await upload. | [English](https://microbiomefriendly.me/routine/fermented-foods-what-they-do) · [Russian](https://microbiomefriendly.me/ru/routine/fermented-foods-what-they-do) |
+| [Does a higher CFU count mean a better probiotic? · 16:9 documentary](cfu.md) | [English](cfu-film-en.mp4) · [Russian](cfu-film-ru.mp4) | Both masters await upload. | [English](https://microbiomefriendly.me/myth/more-cfu-means-a-better-probiotic) · [Russian](https://microbiomefriendly.me/ru/myth/more-cfu-means-a-better-probiotic) |
 
 ## Probiotic dose audio
 

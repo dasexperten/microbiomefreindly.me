@@ -1,16 +1,21 @@
 // The language ribbon wraps independently of the article width.
-const media = document.querySelector('#film, #audio');
+const blocks = document.querySelectorAll('#film, #audio');
 const header = document.querySelector('.hdr');
 const logo = header.querySelector('.hdr__logo img');
 
 function measureHeader() {
   const bounds = header.getBoundingClientRect();
   const bottom = Math.max(bounds.bottom, logo.getBoundingClientRect().bottom);
-  media.style.setProperty('--film-top', (bottom - bounds.top + 12) + 'px');
+  for (const media of blocks) media.style.setProperty('--film-top', (bottom - bounds.top + 12) + 'px');
 }
 
 function landOnMedia() {
-  if (location.hash === '#' + media.id || (media.id === 'film' && location.hash === '#sourdough-title')) {
+  const id = location.hash.slice(1);
+  const transcript = id === 'audio-transcript' && document.getElementById(id);
+  if (transcript) transcript.open = true;
+  const target = id === 'sourdough-title' ? 'film' : transcript ? 'audio' : id;
+  const media = [...blocks].find(block => block.id === target);
+  if (media) {
     measureHeader();
     media.scrollIntoView({ behavior: 'instant', block: 'start' });
   }

@@ -123,6 +123,7 @@ if (existsSync(join(DIST, 'build-manifest.json'))) {
     for (const lang of ['en', 'ru']) {
       const file = (lang === 'en' ? '' : 'ru/') + articlePath + '.html';
       audioPages.set(file, { articlePath, recording, lang });
+      if (recording === 'cfu') filmPages.set(file, [lang, lang === 'en' ? 129 : 115, 'cfu-film']);
     }
   }
   for (const file of audioPages.keys()) if (!existsSync(join(DIST, file))) fail(file, 'audio page missing');
@@ -206,20 +207,33 @@ if (existsSync(join(DIST, 'build-manifest.json'))) {
     }
     if (videos.length !== Number(filmPages.has(rel))) fail(rel, 'unexpected number of VideoObject entries');
     if (filmPages.has(rel)) {
-      const [lang, seconds] = filmPages.get(rel);
+      const [lang, seconds, film = 'sourdough'] = filmPages.get(rel);
       const $ = parseHtml(html);
       const player = $('#film video');
       const v = article?.video;
-      const title = $('#sourdough-title').text().split(' · ')[0];
+      const title = $(`#${player.attr('aria-labelledby')}`).text().split(' · ')[0];
       const parts = $('.film-transcript p').map((_, el) => $(el).text()).get();
       const src = player.find('source[type="video/mp4"]').attr('src');
       const poster = player.attr('poster');
       const captions = player.find('track[kind="captions"]');
       const codes = captions.map((_, el) => $(el).attr('srclang')).get();
       const locale = $('html').attr('lang');
-      const expectedCodes = { en: ['en', 'ru', 'es', 'vi'], vi: ['en', 'ru', 'es', 'vi'], es: ['en', 'ru', 'es'], ru: ['en', 'ru'] }[locale];
+      const expectedCodes = film === 'cfu-film' ? ['en', 'ru'] : { en: ['en', 'ru', 'es', 'vi'], vi: ['en', 'ru', 'es', 'vi'], es: ['en', 'ru', 'es'], ru: ['en', 'ru'] }[locale];
       if (codes.join(' ') !== expectedCodes.join(' ') || v?.subtitleLanguage?.join(' ') !== codes.join(' ')
-          || src !== `/media/sourdough/${lang}.mp4`) fail(rel, 'incorrect film audio or subtitle languages');
+          || src !== `/media/${film}/${lang}.mp4`) fail(rel, 'incorrect film audio or subtitle languages');
+      if (film === 'cfu-film') {
+        const home = parseHtml(readFileSync(join(DIST, lang === 'en' ? '' : lang, 'index.html'), 'utf8'));
+        const dest = new URL(canon).pathname + '#film';
+        if (home('#media a').filter((_, el) => home(el).attr('href') === dest).length !== 1
+            || !player.is('[controls][playsinline][preload="none"]:not([autoplay])')
+            || !$('#film a[href="#audio-transcript"]').length || !$('#audio details#audio-transcript').length
+            || poster !== `/media/cfu-film/${lang}.jpg` || !existsSync(join(DIST, poster))) fail(rel, 'CFU film navigation, player or poster mismatch');
+        for (const el of captions.toArray()) {
+          const path = $(el).attr('src');
+          if (path !== `/media/cfu-film/${lang}.${$(el).attr('srclang')}.vtt` || !existsSync(join(DIST, path))
+              || !/^WEBVTT[\s\S]*\d{2}:\d{2}:\d{2}\.\d{3} -->/m.test(readFileSync(join(DIST, path), 'utf8'))) fail(rel, 'invalid CFU captions');
+        }
+      }
       if (locale !== lang) {
         const selected = captions.filter('[default]');
         const srt = readFileSync(join(ROOT, `docs/editorial/youtube/sourdough-en.${locale}.srt`), 'utf8').trim().replaceAll('\r\n', '\n');
@@ -234,7 +248,7 @@ if (existsSync(join(DIST, 'build-manifest.json'))) {
       if (player.length !== 1 || !src || !poster || !title || !parts.length || v?.['@type'] !== 'VideoObject'
           || v.name !== title || v.transcript !== parts.join('\n\n') || v.description !== parts[0]
           || v.contentUrl !== new URL(src, canon).href || v.thumbnailUrl !== new URL(poster, canon).href
-          || v['@id'] !== canon + '#film' || v.inLanguage !== lang || v.uploadDate !== '2026-12-12'
+          || v['@id'] !== canon + '#film' || v.inLanguage !== lang || v.uploadDate !== (film === 'cfu-film' ? '2026-12-13' : '2026-12-12')
           || Math.round(Number(/^PT([\d.]+)S$/.exec(v.duration)?.[1])) !== seconds
           || JSON.stringify(v.publisher) !== JSON.stringify(article.publisher)) fail(rel, 'video metadata does not match the embedded film');
     }
