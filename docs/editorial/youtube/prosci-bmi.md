@@ -4,13 +4,13 @@
 
 Over three months, average body mass index fell in both groups of a childhood obesity trial. The researchers compared the change in children receiving a probiotic with the change in children receiving a placebo. How much confidence can we place in the difference?
 
-[Read the study](https://pubmed.ncbi.nlm.nih.gov/43149631/)
+[Read the Microbiome Friendly article](https://microbiomefriendly.me/news/probiotic-bmi-placebo-comparison) · [Read the study](https://pubmed.ncbi.nlm.nih.gov/43149631/)
 
 ## Что произошло в группе плацебо?
 
 За три месяца средний индекс массы тела снизился в обеих группах. В обеих группах детям давали индивидуальные рекомендации по питанию, а исследователи сравнивали пробиотик с плацебо. Насколько убедительной оказалась разница между группами?
 
-[Исследование](https://pubmed.ncbi.nlm.nih.gov/43149631/)
+[Статья Microbiome Friendly](https://microbiomefriendly.me/ru/news/probiotic-bmi-placebo-comparison) · [Исследование](https://pubmed.ncbi.nlm.nih.gov/43149631/)
 
 ## Narration
 
