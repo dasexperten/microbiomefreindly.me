@@ -22,7 +22,8 @@ for language, lines in titles.items():
         font = ImageFont.truetype(str(fonts/'Georgia.ttf'), size)
         if max(draw.textlength(line, font=font) for line in lines) <= 626:
             break
+    first_baseline = 188 if len(lines) == 3 else 280
     for n, line in enumerate(lines):
-        draw.text((48, 350-(len(lines)-2)*50+n*(size+15)), line, font=font, fill=teal if n == len(lines)-1 else ink, anchor='ls')
+        draw.text((48, first_baseline + n * (size + 15)), line, font=font, fill=teal if n == len(lines)-1 else ink, anchor='ls')
     name = root / f'sourdough-poster-{language}.jpg'
     cover.save(name, quality=94, subsampling=0, icc_profile=profile)
