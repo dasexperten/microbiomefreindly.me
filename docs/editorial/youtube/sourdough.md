@@ -7,6 +7,8 @@
 | English | [1:49.79 · 16:9](sourdough-en.mp4) | [SRT](sourdough-en.en.srt) | [SRT](sourdough-en.ru.srt) |
 | Русский | [1:35.96 · 16:9](sourdough-ru.mp4) | [SRT](sourdough-ru.en.srt) | [SRT](sourdough-ru.ru.srt) |
 
+Spanish subtitles for the English master · [SRT](sourdough-en.es.srt)
+
 ## English description
 
 Cut into a sourdough loaf and you can see where the dough rose. What happened to the yeasts and bacteria that helped it rise? Baking can kill the cultures, but the dough was already fermented when it went into the oven.
@@ -34,6 +36,24 @@ Oven footage: 8 K, “Close-up Footage of a Breads Inside an Oven”, edited exc
 Архивная съёмка: LVR-Institut für Landeskunde und Regionalgeschichte, «Vom Korn zum Brot». Фрагменты сокращены, оригинальный звук снят. https://commons.wikimedia.org/wiki/File:Vom_Korn_zum_Brot.webm · CC BY 3.0 https://creativecommons.org/licenses/by/3.0/
 
 Хлеб в печи: 8 K, «Close-up Footage of a Breads Inside an Oven», фрагмент. Лицензия Pexels. https://www.pexels.com/video/7405932/
+
+## ¿Por qué el pan de masa madre sigue siendo un alimento fermentado después de hornearlo?
+
+Al cortar el pan se ven los huecos que dejó el gas en la masa. ¿Qué pasó con las levaduras y las bacterias que ayudaron a formarlos? El calor puede matar esos microorganismos, pero la masa ya había fermentado antes de entrar en el horno.
+
+Audio en inglés con subtítulos en español.
+
+En el perfil de @MicrobiomeFriendlyMe, abre «Sitio en español» y busca «Ver y escuchar».
+
+Artículo en español
+https://microbiomefriendly.me/es/routine/fermented-foods-what-they-do#film
+
+Consenso de la ISAPP sobre alimentos fermentados
+https://pubmed.ncbi.nlm.nih.gov/33398112/
+
+Archivo del LVR-Institut für Landeskunde und Regionalgeschichte, «Vom Korn zum Brot». Fragmentos editados sin el sonido original. https://commons.wikimedia.org/wiki/File:Vom_Korn_zum_Brot.webm · CC BY 3.0 https://creativecommons.org/licenses/by/3.0/
+
+Pan en el horno, fragmento editado de «Close-up Footage of a Breads Inside an Oven», de 8 K. Licencia de Pexels. https://www.pexels.com/video/7405932/
 
 ## Production photographs
 
