@@ -22,7 +22,7 @@ keyFacts:
     source: s3
   - fact: "In an eleven-strain probiotic given to healthy volunteers, the strains were viable after gut passage, but mucosal colonisation was person-, region- and strain-specific and could not be inferred from stool."
     source: s4
-  - fact: "Across 21 probiotic formulations sold worldwide, survivability in simulated gastric and intestinal fluids was highly variable; the microorganisms in four of them survived both the acidic and the alkaline stage."
+  - fact: "Four of the 21 products matched their labels for microbial identity and viable count and contained microbes that survived both simulated digestive environments."
     source: s5
 faq:
   - q: "Should I take a probiotic with food or on an empty stomach?"
@@ -138,7 +138,7 @@ Food matters too, for the dull reason that it buffers. Bove and colleagues put *
 
 Almost every number above comes out of a machine rather than a person. These simulators are standardised, repeatable and useful — and they are not you.
 
-They also measure a narrow thing: how many colony-forming units can be recovered at the far end. Not whether those cells did anything once they arrived. Ghelardi and colleagues tested 21 probiotic formulations sold worldwide and found survivability in simulated gastric and intestinal fluids highly variable between products, with the microorganisms in four of them surviving both the acidic and the alkaline stage [s5]. That study also found the labels mostly honest and occasionally not: one product held fewer viable microbes than claimed, one contained two undeclared species, one was missing a labelled strain [s5]. Read that one knowing two of its eight authors work for a company that sells probiotics [s5]. Kesavelu and colleagues, testing 20 products sold as pharmaceuticals in India, reported poor correlation between declared and measured contents [s8]. Before you ask whether a strain survives your stomach, it is fair to ask whether it was in the bottle.
+They also measure a narrow thing: how many colony-forming units can be recovered at the far end. Not whether those cells did anything once they arrived. Ghelardi and colleagues tested 21 probiotic formulations sold worldwide and found survivability in simulated gastric and intestinal fluids highly variable between products, with four products meeting both criteria: their contents matched the label for microbial identity and viable count, and their microbes survived in both simulated environments [s5]. That study also found the labels mostly honest and occasionally not: one product held fewer viable microbes than claimed, one contained two undeclared species, one was missing a labelled strain [s5]. Read that one knowing two of its eight authors work for a company that sells probiotics [s5]. Kesavelu and colleagues, testing 20 products sold as pharmaceuticals in India, reported poor correlation between declared and measured contents [s8]. Before you ask whether a strain survives your stomach, it is fair to ask whether it was in the bottle.
 
 ## Surviving is not colonising — arriving is not settling in
 
