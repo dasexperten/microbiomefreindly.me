@@ -13,6 +13,8 @@ For an English film, Aram Russian can appear as a third speaker for an explanati
 
 ## Reference cuts
 
+Sign in to the channel to review the private playlists. [English Shorts](https://www.youtube.com/playlist?list=PLTk6X6OnAOLA) · [Русские Shorts](https://www.youtube.com/playlist?list=PLFTq7waJBRl8)
+
 | Film | Final MP4 | YouTube Studio |
 | --- | --- | --- |
 | Diet and saliva samples | [English](diet-and-saliva-samples-en-voice.mp4) · [Russian](diet-and-saliva-samples-ru-voice.mp4) | [English](https://studio.youtube.com/video/6dOBZar3GPU/edit) · [Russian](https://studio.youtube.com/video/lonsrsTkt2A/edit) |
