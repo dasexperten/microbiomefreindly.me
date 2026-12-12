@@ -29,7 +29,7 @@ sources:
     url: "https://pubmed.ncbi.nlm.nih.gov/43123234/"
     doi: "10.1007/s12223-026-01649-1"
     pmid: "43123234"
-images: {}
+images: {"card": "/assets/img/mbf/articles/probiotic-gum-bleeding-plaque/probiotic-gum-bleeding-plaque-card-en.webp", "cardLine": "What did they measure?", "cardAlt": "A woman pauses at the dental office door. What did they measure?", "og": "/assets/img/mbf/articles/probiotic-gum-bleeding-plaque/probiotic-gum-bleeding-plaque-og-en.jpg", "preview": "/assets/img/mbf/articles/probiotic-gum-bleeding-plaque/probiotic-gum-bleeding-plaque-preview.webp", "previewAlt": "Soft plaque on the enamel beside the gum margin.", "hero": "/assets/img/mbf/articles/probiotic-gum-bleeding-plaque/probiotic-gum-bleeding-plaque-hero.webp", "heroAlt": "A probe at the gum margin, plaque on enamel and inflamed gum tissue.", "plate": "/assets/img/mbf/articles/probiotic-gum-bleeding-plaque/probiotic-gum-bleeding-plaque-plate-en.webp", "plateLines": "Bleeding on probing · Plaque on teeth · Gum inflammation"}
 referral:
   product: ""
   mayaLog: ""
@@ -38,8 +38,8 @@ gates:
   marketolog: "Editorial hook scoring on clarity and fidelity. Knowledge gap 5/5, chosen: Why did a gum study track both bleeding and plaque? Direct finding 4/5: Bleeding scores fell before plaque scores in a gum trial. Challenging assumption 3/5: What does healthier gums actually mean?"
   segmentCheck: "PASS with note, 6/8, simulated English editorial profiles. One reread the follow-up comparisons and one skimmed past which group supplied the starting score."
   factCheck: "verified 2026-12-11: independent review of article and speech against primary methods and tables 2, 3 and 6"
-  register: "Pending Roberta"
-status: review
+  register: "Accepted by Roberta Di Maria, article and narration"
+status: published
 ---
 
 You might notice a little pink in the sink when you brush. At a dental examination, the question is more precise. Which sites bleed when the examiner gently touches the gum line? How much of the tooth surface carries plaque? A dentist can record both at the same visit and get a different story from each measurement. [s1]
