@@ -173,23 +173,23 @@ function mediaSeconds(file) {
 }
 
 // Use the packaged film and rendered caption/transcript as the source of the metadata.
-function sourdoughVideo(body, lang, url) {
+function articleVideo(body, lang, url, sharedTranscript) {
   if (!body.includes('<video')) return;
   const $ = parseHtml(body);
-  const audio = sourdoughAudio(lang);
-  const path = `/media/sourdough/${audio}.mp4`;
-  const source = $('#film video source[type="video/mp4"]').filter((_, el) => $(el).attr('src') === path);
+  const audio = sharedTranscript ? lang : sourdoughAudio(lang);
+  const source = $('#film video source[type="video/mp4"]');
+  const path = source.attr('src');
   if (!source.length) return;
   const video = source.parent();
   const name = $(`#${video.attr('aria-labelledby')}`).text().replace(/ · \d+:\d+$/, '');
   const poster = video.attr('poster');
-  const paragraphs = $('.film-transcript p').map((_, el) => $(el).text()).get();
-  if (!name || !poster || !paragraphs.length) throw new Error(`Incomplete sourdough film on ${url}`);
+  const paragraphs = sharedTranscript?.split('\n\n') || $('.film-transcript p').map((_, el) => $(el).text()).get();
+  if (!name || !poster || !paragraphs.length) throw new Error(`Incomplete film on ${url}`);
   const seconds = mediaSeconds(join(DIST, path));
   return {
     '@type': 'VideoObject', '@id': abs(url) + '#film', name, description: paragraphs[0],
     transcript: paragraphs.join('\n\n'), inLanguage: audio,
-    subtitleLanguage: video.find('track[kind="captions"]').map((_, el) => $(el).attr('srclang')).get(), uploadDate: '2026-12-12',
+    subtitleLanguage: video.find('track[kind="captions"]').map((_, el) => $(el).attr('srclang')).get(), uploadDate: sharedTranscript ? '2026-12-13' : '2026-12-12',
     duration: `PT${Number(seconds.toFixed(3))}S`, contentUrl: abs(path), thumbnailUrl: abs(poster), publisher: PUBLISHER,
   };
 }
@@ -371,13 +371,30 @@ function articleAudio(lang, c, doc, url) {
   const html = `<section class="article-audio" id="audio" aria-labelledby="audio-title">
     <p id="audio-title"><strong>${label}</strong> · ${time}</p>
     <audio controls preload="none" aria-labelledby="audio-title"><source src="${path}" type="audio/mp4"></audio>
-    <details class="film-transcript"><summary>${summary}</summary>${paragraphs.map(p => `<p>${esc(p)}</p>`).join('')}</details>
+    <details class="film-transcript"${recording === 'cfu' ? ' id="audio-transcript"' : ''}><summary>${summary}</summary>${paragraphs.map(p => `<p>${esc(p)}</p>`).join('')}</details>
   </section><script type="module" src="/assets/js/film-anchor.js"></script>`;
   return { html, schema: {
     '@type': 'AudioObject', '@id': abs(url) + '#audio', name: doc.fm.title, inLanguage: lang,
     contentUrl: abs(path), encodingFormat: 'audio/mp4', duration: `PT${Number(seconds.toFixed(3))}S`,
     transcript: paragraphs.join('\n\n'), publisher: PUBLISHER,
   } };
+}
+
+// The CFU film illustrates the two studies. Its narration is the article's audio transcript.
+function insertCfuFilm(body, lang, title) {
+  const base = `/media/cfu-film/${lang}`;
+  const duration = mediaClock(mediaSeconds(join(DIST, base + '.mp4')));
+  const figure = `<figure class="article-film" id="film">
+    <video controls playsinline preload="none" width="1280" height="720" aria-labelledby="cfu-film-title" poster="${base}.jpg">
+    <source src="${base}.mp4" type="video/mp4">
+    <track kind="captions" srclang="en" label="English" src="${base}.en.vtt">
+    <track kind="captions" srclang="ru" label="Русский" src="${base}.ru.vtt">
+    </video><figcaption><span id="cfu-film-title">${esc(title)} · ${duration}</span><br>
+    <a class="film-channel" href="#audio-transcript">${lang === 'en' ? 'Read transcript' : 'Прочитать расшифровку'}</a></figcaption></figure>`;
+  const sections = [...body.matchAll(/<h2\b/g)];
+  if (sections.length < 4) throw new Error(`Missing CFU study comparison in ${lang}`);
+  const index = sections[3].index;
+  return body.slice(0, index) + figure + body.slice(index);
 }
 
 function articlePage(lang, c, doc, alternates, clusters) {
@@ -396,7 +413,9 @@ function articlePage(lang, c, doc, alternates, clusters) {
     plate: plateSrc ? `<figure class="figfig figplate figplate--${fm.images?.plate ? 'band' : 'frame'}"><img src="${attr(plateSrc)}"${srcsetFor(plateSrc, 1200, 2400)} sizes="(max-width: 860px) 100vw, 700px" alt="${attr(fm.images.heroAlt || fm.title)}" width="1200" height="${fm.images?.plate ? 900 : 675}" loading="lazy" decoding="async">${fm.images?.plate ? '' : `<figcaption>${esc(fm.images.heroAlt || '')}</figcaption>`}</figure>` : '',
   };
   const audio = articleAudio(lang, c, doc, url);
-  const body = renderBody(doc.body, sources, lang, figs);
+  const rendered = renderBody(doc.body, sources, lang, figs);
+  const cfuFilm = audio && ARTICLE_AUDIO.get(`${c.type}/${c.slug}`) === 'cfu';
+  const body = cfuFilm ? insertCfuFilm(rendered, lang, fm.title) : rendered;
   const facts = (fm.keyFacts || []).length
     ? `<section class="facts"><h2>${esc(t.keyFacts)}</h2><ul>${fm.keyFacts.map((k) => `<li>${nbspNumbers(esc(k.fact))}${k.source ? `<sup><a href="#${k.source}">${sources.findIndex((s) => s.id === k.source) + 1}</a></sup>` : ''}</li>`).join('')}</ul></section>` : '';
   const faq = (fm.faq || []).length
@@ -443,7 +462,7 @@ function articlePage(lang, c, doc, alternates, clusters) {
     datePublished: fm.date, dateModified: fm.asOf || fm.date, image: images,
     mainEntityOfPage: abs(url),
     author: { '@type': 'Person', name: AUTHOR.name, jobTitle: AUTHOR.role, url: AUTHOR.url, image: AUTHOR.avatar },
-    publisher: PUBLISHER, audio: audio?.schema, video: sourdoughVideo(body, lang, url),
+    publisher: PUBLISHER, audio: audio?.schema, video: articleVideo(body, lang, url, cfuFilm ? audio.schema.transcript : undefined),
     citation: sources.map((s) => ({ '@type': 'ScholarlyArticle', name: s.name, url: s.url, ...(s.doi ? { sameAs: `https://doi.org/${s.doi}` } : {}) })),
     ...(fm.entity?.latin ? { about: { '@type': 'Thing', name: fm.entity.latin, sameAs: [fm.entity.ncbiTaxId ? `https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=${fm.entity.ncbiTaxId}` : null, fm.entity.wikidata ? `https://www.wikidata.org/wiki/${fm.entity.wikidata}` : null].filter(Boolean) } } : {}),
   }, {
@@ -523,7 +542,11 @@ function mediaRows(lang, clusters) {
   }) : [];
   return [
     [...media.film, pageUrl(lang, 'routine', 'fermented-foods-what-they-do') + '#film'],
-    ...audioRows,
+    ...audioRows.flatMap(row => {
+      if (!row[2].endsWith('/myth/more-cfu-means-a-better-probiotic#audio')) return [row];
+      const clock = mediaClock(mediaSeconds(join(DIST, 'media/cfu-film', lang + '.mp4')));
+      return [[`${lang === 'en' ? 'Film' : 'Фильм'} · ${clock}`, row[1], row[2].replace('#audio', '#film')], row];
+    }),
     [...media.short, `https://www.youtube.com/shorts/${media.shortId}`],
   ];
 }
@@ -646,17 +669,18 @@ function write(url, html) { const p = outPath(url); mkdirSync(dirname(p), { recu
 
 // Publish the documentary masters with external browser captions. Stream copy keeps the
 // original audio and picture and avoids duplicate built-in tracks in the native player.
-function buildSourdoughFilm() {
+function buildFilm(name) {
   const source = join(ROOT, 'docs/editorial/youtube');
-  const target = join(DIST, 'media/sourdough');
+  const target = join(DIST, 'media', name);
   mkdirSync(target, { recursive: true });
-  cpSync(join(source, 'sourdough-thumbnail.jpg'), join(target, 'poster.jpg'));
+  if (name === 'sourdough') cpSync(join(source, 'sourdough-thumbnail.jpg'), join(target, 'poster.jpg'));
   for (const audio of ['en', 'ru']) {
-    execFileSync('ffmpeg', ['-nostdin', '-v', 'error', '-i', join(source, `sourdough-${audio}.mp4`),
+    if (name === 'cfu-film') cpSync(join(source, `cfu-poster-${audio}.jpg`), join(target, audio + '.jpg'));
+    execFileSync('ffmpeg', ['-nostdin', '-v', 'error', '-i', join(source, `${name}-${audio}.mp4`),
       '-map', '0:v:0', '-map', '0:a:0', '-c', 'copy', '-movflags', '+faststart', join(target, `${audio}.mp4`)]);
-    const captionLanguages = audio === 'en' ? ['en', 'ru', 'es', 'vi'] : ['en', 'ru'];
+    const captionLanguages = name === 'sourdough' && audio === 'en' ? ['en', 'ru', 'es', 'vi'] : ['en', 'ru'];
     for (const captions of captionLanguages) {
-      const srt = readFileSync(join(source, `sourdough-${audio}.${captions}.srt`), 'utf8');
+      const srt = readFileSync(join(source, `${name}-${audio}.${captions}.srt`), 'utf8');
       const cues = srt.replaceAll('\r\n', '\n').replace(/^(\d{2}:\d{2}:\d{2}),(\d{3}) --> (\d{2}:\d{2}:\d{2}),(\d{3})$/gm, '$1.$2 --> $3.$4');
       writeFileSync(join(target, `${audio}.${captions}.vtt`), 'WEBVTT\n\n' + cues);
     }
@@ -669,7 +693,8 @@ function build() {
   rmSync(DIST, { recursive: true, force: true });
   mkdirSync(DIST, { recursive: true });
   cpSync(join(ROOT, 'src/assets'), join(DIST, 'assets'), { recursive: true });
-  buildSourdoughFilm();
+  buildFilm('sourdough');
+  buildFilm('cfu-film');
   const urlsByLang = Object.fromEntries(LOCALES.order.map((l) => [l, []]));
   const liveLangs = LOCALES.order.filter((l) => l === 'en' || clusters.some((c) => c.langs[l]));
   const push = (lang, url, mod) => urlsByLang[lang].push({ url, mod });
