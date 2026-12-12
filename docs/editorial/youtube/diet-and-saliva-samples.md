@@ -27,3 +27,27 @@ Bartsch et al. · Journal of Oral Microbiology (2026) · PMID 43141922
 ## Viewer links
 
 [English article](https://microbiomefriendly.me/news/diet-and-saliva-samples) · [Русская статья](https://microbiomefriendly.me/ru/news/diet-and-saliva-samples) · [Original study](https://doi.org/10.1080/20002297.2026.2765037)
+
+## YouTube listing
+
+### English title
+
+5.2% of what? A closer look at a saliva study
+
+### English description
+
+Eleven volunteers changed their diets in the same order over fifteen months. What does it mean that the diet phase accounted for 5.2% of the differences among their saliva samples? The order of the sugar and dairy phases offers a clue to what the study could tell us.
+
+Article: https://microbiomefriendly.me/news/diet-and-saliva-samples
+Study: https://doi.org/10.1080/20002297.2026.2765037
+
+### Russian title
+
+5,2% от чего? Как учёные сравнивали пробы слюны
+
+### Russian description
+
+Одиннадцать человек меняли рацион в одном порядке в течение пятнадцати месяцев. С этапом питания учёные связали 5,2% различий между пробами слюны. Разберёмся, как получилась эта цифра и почему важно, что у всех участников молочный этап шёл сразу после сахарного.
+
+Статья: https://microbiomefriendly.me/ru/news/diet-and-saliva-samples
+Исследование: https://doi.org/10.1080/20002297.2026.2765037
