@@ -1,20 +1,20 @@
 # Does a higher CFU count mean a better probiotic?
 
-## English documentary
+## English narration
 
-[English narration](../../../content/myth/more-cfu-means-a-better-probiotic/en.speech.md)
+[Listen to the English recording](cfu-full-en.m4a) · [Transcript](../../../content/myth/more-cfu-means-a-better-probiotic/en.speech.md)
 
 Two capsules a day, three different doses. How did researchers do it? In one hospital trial, the higher dose of a probiotic blend gave a better result. In a different study, researchers found no significant difference between doses a hundredfold apart. The studies asked different questions about different bacteria.
 
-[Read the evidence on Microbiome Friendly](https://microbiomefriendly.me/myth/more-cfu-means-a-better-probiotic)
+[Read the evidence on Microbiome Friendly](https://microbiomefriendly.me/myth/more-cfu-means-a-better-probiotic#audio)
 
 ## Чем больше КОЕ, тем лучше пробиотик?
 
-[Русская озвучка, текст](../../../content/myth/more-cfu-means-a-better-probiotic/ru.speech.md)
+[Слушать по-русски](cfu-full-ru.m4a) · [Расшифровка](../../../content/myth/more-cfu-means-a-better-probiotic/ru.speech.md)
 
 Каждый участник принимал по две капсулы в день. Как при этом удалось сравнить три дозы? В одном исследовании более высокая доза смеси бактерий дала лучший результат. В другом дозы различались в сто раз, но статистически значимой разницы между ними учёные не обнаружили. В этих работах изучали разные бактерии и задавали разные вопросы.
 
-[Разбор исследований на Microbiome Friendly](https://microbiomefriendly.me/ru/myth/more-cfu-means-a-better-probiotic)
+[Разбор исследований на Microbiome Friendly](https://microbiomefriendly.me/ru/myth/more-cfu-means-a-better-probiotic#audio)
 
 ## Narration and source checks
 
@@ -24,3 +24,23 @@ Use the 16:9 documentary format. Paragraphs 1, 7, 11 and 12 are questions and co
 - [Basu et al., 2009](https://pubmed.ncbi.nlm.nih.gov/18813028/). All 559 children had acute watery diarrhea and received oral rehydration. The two intervention groups also received LGG at 10¹⁰ or 10¹² CFU per dose twice daily. Keep the comparisons with the rehydration group separate from the comparison between doses. The latter found no statistically significant difference. It did not establish equivalence.
 
 Keep the two studies separate in the edit. The numbers describe study groups and do not establish an individual dose.
+
+## Audio chapter timings
+
+These timings refer to the audio files above. Recheck them after any picture edit.
+
+### English
+
+- 00:00 Two capsules, three groups
+- 00:19 What CFU measures
+- 00:30 Who developed diarrhea?
+- 01:03 Two doses a hundredfold apart
+- 01:46 What to look for on the label
+
+### Русский
+
+- 00:00 Две капсулы и три группы
+- 00:14 Что измеряют в КОЕ
+- 00:22 У кого возникла диарея?
+- 00:58 Дозы с разницей в сто раз
+- 01:33 Что искать на этикетке

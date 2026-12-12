@@ -168,6 +168,12 @@ if (existsSync(join(DIST, 'build-manifest.json'))) {
       const audio = article?.audio;
       const path = `/media/${recording}/${lang}.mp4`;
       const text = readFileSync(join(CONTENT, articlePath, lang + '.speech.md'), 'utf8').trim();
+      const home = parseHtml(readFileSync(join(DIST, lang === 'en' ? '' : lang, 'index.html'), 'utf8'));
+      const row = home('#media li a').filter((_, el) => home(el).attr('href') === new URL(canon).pathname + '#audio');
+      const clock = $('#audio-title').text().split(' · ').pop();
+      if (row.length !== 1 || !/^\d+:\d{2}$/.test(clock)
+          || !row.find('.home-media__format').text().endsWith(' · ' + clock))
+        fail(rel, 'homepage audio link or duration mismatch');
       const master = join(ROOT, 'docs/editorial/youtube', `${recording}-full-${lang}.m4a`);
       const parts = $('#audio details p').map((_, el) => $(el).text()).get().join('\n\n');
       if (player.length !== 1 || !player.is('[controls][preload="none"]:not([autoplay])')

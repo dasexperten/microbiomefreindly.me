@@ -27,6 +27,10 @@ Sign in to the channel to review the private playlists. [English Shorts](https:/
 | What did the trial set out to measure? · [Audio summaries and transcripts](baseline-diversity.md#audio-summaries) | [English](baseline-diversity-en.mp4) · [Russian](baseline-diversity-ru.mp4) | Both masters await upload. | [English](https://microbiomefriendly.me/news/probiotic-responders-baseline-gut-diversity) · [Russian](https://microbiomefriendly.me/ru/news/probiotic-responders-baseline-gut-diversity) |
 | [Why is sourdough still a fermented food after baking? · 16:9 documentary](sourdough.md) | [English](sourdough-en.mp4) · [Russian](sourdough-ru.mp4) | Both masters await upload. | [English](https://microbiomefriendly.me/routine/fermented-foods-what-they-do) · [Russian](https://microbiomefriendly.me/ru/routine/fermented-foods-what-they-do) |
 
+## Probiotic dose audio
+
+[Production notes and study links](cfu.md) · [English audio](cfu-full-en.m4a) · [Русская запись](cfu-full-ru.m4a)
+
 ## Resuming the December upload queue
 
 On 12 December 2026 at 10:56 Yerevan time, Studio reported the daily upload limit and offered a 24-hour wait. The next attempt can start on 13 December at 10:57 Yerevan time. Before selecting a file, check Content in @MicrobiomeFriendlyMe for an existing upload or draft of that language and cut. If a previous submission is uncertain, resolve its video ID in Studio first. Record the ID for each accepted file before moving to the next language.
