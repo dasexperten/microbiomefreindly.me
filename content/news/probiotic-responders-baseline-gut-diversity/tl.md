@@ -1,6 +1,6 @@
 ---
-title: "Parehong kapsula, kabaligtarang resulta: bakit gumagana"
-meta: "120 nasa hustong gulang na sobra sa timbang, 12 linggo: walang ginawa sa average ang heat-killed L. plantarum. Ang pinakakaunti lang ang uri ng gut ang pumayat."
+title: "Ano ang kaugnayan ng mikrobyo sa bituka sa pagbawas ng timbang?"
+meta: "Walang malinaw na pagkakaiba sa nabawas na taba. Sa grupong may mas kaunting uri ng mikrobyo sa bituka, mas bumaba ang timbang sa preparasyon kaysa sa placebo."
 kicker: "Mga tumutugon sa probiotic"
 type: news
 topic: gut

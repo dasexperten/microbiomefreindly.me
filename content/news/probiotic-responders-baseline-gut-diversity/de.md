@@ -1,6 +1,6 @@
 ---
-title: "Probiotika zum Abnehmen: im Mittel änderte sich nichts"
-meta: "120 übergewichtige Erwachsene, 12 Wochen: Hitzeabgetötetes L. plantarum bewirkte im Mittel nichts. Nur die artenärmsten Därme nahmen ab. Eine Spur, kein Beweis."
+title: "Was sagt die Vielfalt der Darmflora über Gewichtsverlust aus?"
+meta: "Insgesamt kein klarer Unterschied beim Fettverlust. Bei geringerer Vielfalt der Darmflora sank das Gewicht mit dem Präparat stärker als mit Placebo."
 kicker: "Wer anspricht"
 type: news
 topic: gut

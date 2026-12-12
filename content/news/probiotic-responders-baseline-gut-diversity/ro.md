@@ -1,6 +1,6 @@
 ---
-title: "Aceeași capsulă, rezultat opus: de ce merge un probiotic"
-meta: "120 de adulți supraponderali, 12 săptămâni: L. plantarum inactivată termic nu a făcut nimic în medie. Au slăbit doar cei cu intestinul cel mai sărac."
+title: "Ce legătură a avut diversitatea microbiotei cu scăderea în greutate?"
+meta: "Per total, pierderea de grăsime nu a diferit clar. În subgrupul cu microbiotă mai puțin diversă, greutatea a scăzut mai mult cu preparatul decât cu placebo."
 kicker: "Cine răspunde la probiotice"
 type: news
 topic: gut

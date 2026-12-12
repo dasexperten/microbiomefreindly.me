@@ -1,6 +1,6 @@
 ---
-title: "Probiotiques et perte de poids : tout dépend de l'intestin"
-meta: "120 adultes en surpoids, 12 semaines : le L. plantarum tué par la chaleur n'a rien fait pour la perte de poids. Seuls les intestins les moins variés ont maigri."
+title: "Diversité du microbiote et perte de poids : quel lien ?"
+meta: "Pas de différence nette de perte de graisse au total. Si le microbiote était moins diversifié, le poids a plus baissé avec la préparation qu’avec le placebo."
 kicker: "Répondeurs aux probiotiques"
 type: news
 topic: gut

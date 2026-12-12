@@ -1,6 +1,6 @@
 ---
-title: "Kapsul sama, hasil berlawanan: apa buat probiotik berkesan"
-meta: "120 dewasa berlebihan berat badan, 12 minggu: L. plantarum mati haba tiada kesan purata. Hanya usus paling kurang pelbagai turun berat — petunjuk, bukan bukti."
+title: "Apa kaitan kepelbagaian mikrob usus dengan penurunan berat?"
+meta: "Kehilangan lemak tidak jelas berbeza secara keseluruhan. Dalam kumpulan kurang pelbagai mikrob usus, berat turun lebih banyak dengan sediaan berbanding plasebo."
 kicker: "Penyambut probiotik"
 type: news
 topic: gut

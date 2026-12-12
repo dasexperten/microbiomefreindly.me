@@ -1,6 +1,6 @@
 ---
-title: "Mesma cápsula, efeito oposto: o que faz o probiótico agir"
-meta: "120 adultos com sobrepeso, 12 semanas: L. plantarum morta pelo calor não fez nada na média. Só os intestinos menos variados emagreceram. Por que isso é pista."
+title: "Qual foi a relação entre diversidade intestinal e perda de peso?"
+meta: "No geral, não houve diferença clara na perda de gordura. No subgrupo com menor diversidade intestinal, o peso caiu mais com a preparação do que com o placebo."
 kicker: "Quem responde a um probiótico"
 type: news
 topic: gut

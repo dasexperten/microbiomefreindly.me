@@ -1,6 +1,6 @@
 ---
-title: "Probiotyki: jak działają i dlaczego nie u każdego"
-meta: "Probiotyki — jak działają i u kogo. 120 dorosłych z nadwagą, 12 tygodni: schudły tylko jelita najuboższe w gatunki. To trop, a nie dowód."
+title: "Jak różnorodność mikrobioty wiązała się ze spadkiem masy ciała?"
+meta: "Ogółem nie było wyraźnej różnicy w utracie tłuszczu. W podgrupie o mniej zróżnicowanej mikrobiocie masa ciała spadła bardziej po preparacie niż po placebo."
 kicker: "Kto odpowiada na probiotyk"
 type: news
 topic: gut

@@ -1,6 +1,6 @@
 ---
-title: "Aynı kapsül, zıt sonuç: probiyotik neden işe yarar"
-meta: "120 fazla kilolu yetişkin, 12 hafta: ısıyla öldürülmüş L. plantarum ortalamada hiçbir şey yapmadı. Yalnızca en az çeşitli bağırsaklar kilo verdi."
+title: "Bağırsak mikrobiyotasının çeşitliliği kiloyla nasıl ilişkiliydi?"
+meta: "Genelde yağ kaybında belirgin fark yoktu. Bağırsak mikrobiyotası daha az çeşitli olan alt grupta preparatı alanlar plasebo alanlardan daha çok kilo verdi."
 kicker: "Probiyotiğe yanıt verenler"
 type: news
 topic: gut

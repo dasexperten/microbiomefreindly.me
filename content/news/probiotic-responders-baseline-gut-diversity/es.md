@@ -1,6 +1,6 @@
 ---
-title: "La misma cápsula, resultado opuesto: de qué dependen los probióticos"
-meta: "120 adultos con sobrepeso, 12 semanas: un probiótico inactivado no hizo nada en promedio. Solo adelgazó el intestino menos diverso. Una pista, no una prueba."
+title: "¿Qué relación tuvo la diversidad intestinal con el peso?"
+meta: "No hubo diferencia clara en la pérdida de grasa global. En el subgrupo con menor diversidad intestinal, el peso bajó más con el preparado que con placebo."
 kicker: "Quién responde a un probiótico"
 type: news
 topic: gut

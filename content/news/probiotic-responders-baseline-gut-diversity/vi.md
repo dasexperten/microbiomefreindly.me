@@ -1,6 +1,6 @@
 ---
-title: "Cùng một gói, kết quả trái ngược: điều gì quyết định?"
-meta: "120 người thừa cân, 12 tuần: L. plantarum đun chết không làm gì tính trung bình. Chỉ ruột kém đa dạng nhất giảm cân. Vì sao đó là manh mối, chưa là bằng chứng."
+title: "Độ đa dạng của hệ vi sinh ruột liên quan thế nào đến giảm cân?"
+meta: "Nhìn chung, mức giảm mỡ không khác biệt rõ. Trong nhóm có hệ vi sinh ruột ít đa dạng lúc ban đầu, người dùng chế phẩm giảm cân nhiều hơn nhóm dùng giả dược."
 kicker: "Người đáp ứng men vi sinh"
 type: news
 topic: gut
