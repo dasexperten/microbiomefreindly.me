@@ -1,0 +1,69 @@
+1
+00:00:00,000 --> 00:00:03,280
+A headline says children taking
+a probiotic
+
+2
+00:00:03,280 --> 00:00:06,240
+saw their body mass index fall.
+
+3
+00:00:06,240 --> 00:00:08,340
+What would you want to know
+next?
+
+4
+00:00:08,500 --> 00:00:10,740
+What happened in the placebo
+group?
+
+5
+00:00:10,900 --> 00:00:13,460
+Both groups received dietary
+counseling.
+
+6
+00:00:13,620 --> 00:00:15,520
+After three months,
+
+7
+00:00:15,520 --> 00:00:18,580
+average BMI had fallen in both
+groups.
+
+8
+00:00:18,740 --> 00:00:21,780
+The drop was larger in the
+probiotic group.
+
+9
+00:00:21,940 --> 00:00:24,340
+How convincing was the
+difference?
+
+10
+00:00:24,500 --> 00:00:27,220
+The researchers compared several
+outcomes.
+
+11
+00:00:27,380 --> 00:00:29,920
+Once they accounted for those
+comparisons,
+
+12
+00:00:29,920 --> 00:00:31,560
+the BMI difference fell short
+
+13
+00:00:31,560 --> 00:00:33,300
+of their statistical threshold.
+
+14
+00:00:33,460 --> 00:00:35,740
+Whether the probiotic adds a
+benefit
+
+15
+00:00:35,740 --> 00:00:37,780
+is still an open question.
