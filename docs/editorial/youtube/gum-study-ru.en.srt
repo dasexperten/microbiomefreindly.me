@@ -9,53 +9,53 @@ your teeth. Which measurement
 changes first?
 
 3
-00:00:06,320 --> 00:00:09,647
+00:00:06,320 --> 00:00:10,107
 In one trial, young adults with
 gingivitis received either a
 
 4
-00:00:09,647 --> 00:00:13,195
+00:00:10,107 --> 00:00:14,146
 lozenge containing the probiotic
 strain M eighteen or a placebo.
 
 5
-00:00:13,195 --> 00:00:16,300
+00:00:14,146 --> 00:00:17,680
 Both groups got the same advice on
 cleaning their teeth.
 
 6
-00:00:16,480 --> 00:00:20,516
+00:00:17,860 --> 00:00:21,896
 In the probiotic group, fewer sites
 bled at the first monthly check
 
 7
-00:00:20,516 --> 00:00:21,600
+00:00:21,896 --> 00:00:22,980
 than at the start.
 
 8
-00:00:21,780 --> 00:00:25,692
+00:00:23,160 --> 00:00:27,072
 In that same group, plaque scores
 fell below their starting level at
 
 9
-00:00:25,692 --> 00:00:26,900
+00:00:27,072 --> 00:00:28,280
 months two and three.
 
 10
-00:00:27,080 --> 00:00:30,613
+00:00:28,460 --> 00:00:31,993
 A separate score for gum
 inflammation showed no clear
 
 11
-00:00:30,613 --> 00:00:31,080
+00:00:31,993 --> 00:00:32,460
 change.
 
 12
-00:00:31,260 --> 00:00:36,411
+00:00:32,640 --> 00:00:37,791
 So when you hear “healthier gums,”
 ask two questions. What did the
 
 13
-00:00:36,411 --> 00:00:39,220
+00:00:37,791 --> 00:00:40,600
 dentist measure? And at which
 visit?
