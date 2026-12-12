@@ -39,7 +39,7 @@ faq:
   - q: "Dacă diversitatea din intestinul meu e mică, înseamnă că un probiotic va funcționa la mine?"
     a: "Nu. Împărțirea după diversitate din acel studiu a fost o analiză secundară, pe subgrupuri de circa 25 de oameni, obiectivul principal privind grăsimea corporală a eșuat, iar sponsorul a dezvoltat tulpina. Este o ipoteză pe care studiile viitoare ar trebui să o stratifice, nu o regulă pe care să ți-o aplici azi."
   - q: "Cât timp să-i dau înainte să decid că n-a făcut nimic?"
-    a: "Ia durata din studiul pe care se sprijină afirmația și ține cel puțin atât. Studiul din 2026 a durat 12 săptămâni. A judeca după patru zile nu testează nimic — nu pentru că tulpinile ar lipsi, ele apar în scaun în 1–2 zile, ci pentru că niciun studiu nu a măsurat vreodată un rezultat clinic pe un asemenea răstimp."
+    a: "Cercetătorii au urmărit participanții timp de 12 săptămâni. Această perioadă arată când a fost evaluat rezultatul. Dacă iei un probiotic pentru un anumit simptom, discută cu medicul când și cum puteți evalua o eventuală ameliorare."
 sources:
   - id: s1
     name: "Lim A. et al., Gut Microbes, 2026"
@@ -133,7 +133,7 @@ Patru lucruri, și niciunul nu are nevoie de laborator.
 
 **Codul tulpinii.** Citește denumirea completă de pe ambele borcane. Aceeași specie, altă tulpină, alte dovezi.
 
-**Doza și schema.** Găsește studiul pe care se sprijină afirmația și verifică dacă ți se potrivesc cantitatea și durata. Dacă studiul a ținut 12 săptămâni, iar tu ai ținut patru zile, n-ai testat produsul; ți-ai testat răbdarea.
+**Doza și schema.** Verifică doza luată de participanți, durata administrării și momentul măsurării rezultatului. O măsurătoare din săptămâna a douăsprezecea nu arată ce s-a întâmplat în ziua a patra.
 
 **Propriul tău tranzit.** În studiul despre persistență, tranzitul intestinal total i-a împărțit pe voluntari în trei grupuri, cu medii de 28,2, 47,3 și 75,6 ore [s5]. Persistența nu a crescut pur și simplu odată cu durata tranzitului: doar una dintre cele cinci tulpini, *L. helveticus* R0175, a diferit semnificativ între grupuri și a zăbovit cel mai mult în grupul intermediar, nu în cel mai lent [s5]. Deci tranzitul este o variabilă reală, pe care o poți observa fără niciun kit — dar nu este un buton care prezice cât rămâne o tulpină.
 

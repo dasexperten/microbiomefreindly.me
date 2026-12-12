@@ -39,7 +39,7 @@ faq:
   - q: "Bağırsak çeşitliliğim düşükse bu, probiyotiğin bana yarayacağı anlamına mı gelir?"
     a: "Hayır. O çalışmadaki çeşitlilik ayrımı, yaklaşık 25 kişilik alt gruplarda yapılan ikincil bir çözümlemeydi, birincil vücut yağı hedefi tutturulamadı ve suşu destekleyen firma geliştirmişti. Bu, bugün kendinize uygulayabileceğiniz bir kural değil, gelecekteki çalışmaların katmanlandırması için bir varsayımdır."
   - q: "Hiçbir şey yapmadığına karar vermeden önce ona ne kadar süre tanımalıyım?"
-    a: "Süreyi, iddianın dayandığı çalışmadan alın ve en az o kadar sürdürün. 2026 tarihli çalışma 12 hafta sürdü. Dört gün sonra karar vermek hiçbir şeyi sınamaz — suşlar eksik olduğu için değil, onlar dışkıda 1–2 gün içinde görünüyorlar, ama hiçbir çalışma bu zaman ölçeğinde klinik bir sonucu ölçmedi."
+    a: "Araştırmacılar katılımcıları 12 hafta izledi. Bu süre sonucun ne zaman değerlendirildiğini gösterir. Belirli bir şikâyet için probiyotik kullanıyorsanız olası bir iyileşmeyi ne zaman ve nasıl değerlendireceğinizi hekiminizle görüşün."
 sources:
   - id: s1
     name: "Lim A. et al., Gut Microbes, 2026"
@@ -133,7 +133,7 @@ Dört şey ve hiçbiri laboratuvar gerektirmiyor.
 
 **Suş kodu.** Her iki kavanozdaki tam adı okuyun. Aynı tür, farklı suş, farklı kanıt.
 
-**Doz ve program.** İddianın dayandığı çalışmayı bulun ve miktarınızın da sürenizin de ona uyduğunu denetleyin. Çalışma 12 hafta sürdüyse ve siz dört gün sürdürdüyseniz, ürünü sınamadınız; sabrınızı sınadınız.
+**Doz ve program.** Katılımcıların hangi dozu ne kadar süreyle aldığını ve sonucun ne zaman ölçüldüğünü inceleyin. On ikinci haftadaki ölçüm, dördüncü günde ne olduğunu tek başına göstermez.
 
 **Kendi bağırsak geçişiniz.** Kalıcılık çalışmasında tüm bağırsak geçiş süresi gönüllüleri ortalamaları 28,2, 47,3 ve 75,6 saat olan üç gruba ayırdı [s5]. Kalıcılık geçiş süresiyle basitçe artmadı: beş suştan yalnızca biri, *L. helveticus* R0175, gruplar arasında anlamlı fark gösterdi ve en uzun süre en yavaş grupta değil, ortadaki grupta kaldı [s5]. Yani geçiş gerçek bir değişken ve kit olmadan gözleyebileceğiniz bir değişken — ama bir suşun ne kadar kalacağını öngören bir kadran değil.
 

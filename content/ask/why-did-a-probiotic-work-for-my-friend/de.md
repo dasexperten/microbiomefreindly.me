@@ -39,7 +39,7 @@ faq:
   - q: "Wenn meine Darmvielfalt gering ist, wirkt dann ein Probiotikum bei mir?"
     a: "Nein. Die Aufteilung nach Vielfalt in jener Studie war eine Nebenauswertung in Untergruppen von etwa 25 Personen, der Hauptendpunkt zum Körperfett scheiterte, und der Geldgeber hat den Stamm entwickelt. Das ist eine Vermutung, nach der künftige Studien schichten sollten, keine Regel, die Sie heute auf sich anwenden können."
   - q: "Wie lange soll ich ihm Zeit geben, bevor ich sage, es hat nichts gebracht?"
-    a: "Nehmen Sie die Dauer aus der Studie, auf der das Versprechen ruht, und bleiben Sie mindestens so lange dabei. Die Studie von 2026 lief 12 Wochen. Nach vier Tagen zu urteilen prüft nichts — nicht weil die Stämme fehlten, sie tauchen binnen 1–2 Tagen im Stuhl auf, sondern weil noch nie eine Studie auf dieser Zeitskala ein klinisches Ergebnis gemessen hat."
+    a: "Die Studie lief über 12 Wochen. Das ist der Zeitpunkt der Auswertung. Wenn Sie wegen bestimmter Beschwerden ein Probiotikum einnehmen, besprechen Sie mit Ihrer Ärztin oder Ihrem Arzt, wann und woran Sie eine Besserung erkennen können."
 sources:
   - id: s1
     name: "Lim A. et al., Gut Microbes, 2026"
@@ -133,7 +133,7 @@ Vier Dinge, und keines davon braucht ein Labor.
 
 **Der Stammcode.** Lesen Sie die vollständige Bezeichnung auf beiden Dosen. Gleiche Art, anderer Stamm, andere Belege.
 
-**Die Dosis und der Zeitplan.** Suchen Sie die Studie, auf der das Versprechen ruht, und prüfen Sie, ob Ihre Menge und Ihre Dauer dazu passen. Lief die Studie 12 Wochen und Sie vier Tage, dann haben Sie nicht das Produkt geprüft, sondern Ihre Geduld.
+**Die Dosis und der Zeitplan.** Achten Sie auf die Dosis, die Einnahmedauer und den Zeitpunkt der Messung. Ein Messwert aus Woche zwölf lässt offen, was am vierten Tag geschah.
 
 **Ihre eigene Passagezeit.** In der Studie zur Verweildauer sortierte die Passage durch den ganzen Darm die Freiwilligen in drei Gruppen mit im Mittel 28,2, 47,3 und 75,6 Stunden [s5]. Die Verweildauer stieg aber nicht einfach mit der Passagezeit: Nur einer der fünf Stämme, *L. helveticus* R0175, unterschied sich bedeutsam zwischen den Gruppen, und er hielt sich am längsten in der mittleren Gruppe, nicht in der langsamsten [s5]. Die Passagezeit ist also eine echte Größe, und eine, die Sie ohne Testkit beobachten können — aber sie ist kein Regler, der vorhersagt, wie lange ein Stamm bleibt.
 

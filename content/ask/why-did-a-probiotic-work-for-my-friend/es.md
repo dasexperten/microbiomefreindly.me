@@ -39,7 +39,7 @@ faq:
   - q: "Si mi diversidad intestinal es baja, ¿quiere decir que un probiótico me va a funcionar?"
     a: "No. La división por diversidad de ese ensayo fue un análisis secundario en subgrupos de unas 25 personas, el objetivo principal de grasa corporal falló y el patrocinador desarrolló la cepa. Es una hipótesis para que futuros ensayos la estratifiquen, no una regla que puedas aplicarte hoy."
   - q: "¿Cuánto tiempo debo darle antes de decidir que no hizo nada?"
-    a: "Toma la duración del ensayo en el que se apoya la promesa y aguanta al menos ese tiempo. El ensayo de 2026 duró 12 semanas. Juzgar a los cuatro días no prueba nada; no porque las cepas falten, que aparecen en las heces en 1 o 2 días, sino porque ningún ensayo ha medido nunca un resultado clínico en ese plazo."
+    a: "El estudio siguió a los participantes durante 12 semanas. Ese plazo indica cuándo se evaluó el resultado. Si tomas un probiótico por un síntoma concreto, consulta con tu profesional de salud cuándo y cómo valorar si has mejorado."
 sources:
   - id: s1
     name: "Lim A. et al., Gut Microbes, 2026"
@@ -133,7 +133,7 @@ Cuatro cosas, y ninguna necesita laboratorio.
 
 **El código de la cepa.** Lee la designación completa en los dos frascos. Misma especie, distinta cepa, distinta evidencia.
 
-**La dosis y el calendario.** Busca el ensayo en el que se apoya la promesa y comprueba que tu cantidad y tu duración coinciden. Si el ensayo duró 12 semanas y tú duraste cuatro días, no probaste el producto: probaste tu paciencia.
+**La dosis y el calendario.** Fíjate en la dosis que recibieron los participantes, durante cuánto tiempo la tomaron y cuándo se midió el resultado. Una medición en la semana doce deja abierta la pregunta de qué ocurrió el cuarto día.
 
 **Tu propio tránsito.** En el estudio de persistencia, el tránsito intestinal total repartió a los voluntarios en tres grupos con medias de 28,2, 47,3 y 75,6 horas [s5]. La persistencia no subió sin más con el tiempo de tránsito: solo una de las cinco cepas, *L. helveticus* R0175, difirió de forma significativa entre grupos, y aguantó más en el grupo intermedio, no en el más lento [s5]. Así que el tránsito es una variable real, y que puedes observar sin ningún kit, pero no es una perilla que prediga cuánto se queda una cepa.
 
