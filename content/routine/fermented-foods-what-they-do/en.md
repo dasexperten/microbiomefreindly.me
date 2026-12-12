@@ -108,13 +108,16 @@ This overlap compares two sets of samples. It cannot tell us how many microbes f
 
 Sourdough ferments before it is baked. Heating can inactivate the cultures while acids produced during fermentation still contribute to flavour. The trial did not compare matched portions of live and pasteurised food. [s2][s1]
 
-<figure class="article-film">
+<script type="module" src="/assets/js/film-anchor.js"></script>
+
+<figure class="article-film" id="film">
 <video controls playsinline preload="none" width="1280" height="720" aria-labelledby="sourdough-title" poster="/media/sourdough/poster.jpg">
 <source src="/media/sourdough/en.mp4" type="video/mp4">
 <track kind="captions" srclang="en" label="English" src="/media/sourdough/en.en.vtt">
 <track kind="captions" srclang="ru" label="Русский" src="/media/sourdough/en.ru.vtt">
 </video>
-<figcaption id="sourdough-title">Why is sourdough still a fermented food after baking? · 1:50</figcaption>
+<figcaption><span id="sourdough-title">Why is sourdough still a fermented food after baking? · 1:50</span>
+<a class="film-channel" href="https://www.youtube.com/@MicrobiomeFriendlyMe">Subscribe on YouTube</a></figcaption>
 </figure>
 
 <!--SOURDOUGH-TRANSCRIPT-->

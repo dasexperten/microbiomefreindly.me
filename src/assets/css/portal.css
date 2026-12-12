@@ -201,7 +201,12 @@ sup{font-size:.6em;}
 .article-card img{width:100%;height:100%;object-fit:cover;}
 .card-cover--worded img,.card:hover .card-cover--worded img{transform:none;}
 /* the two built frames sit inside the text; <figure> only — a <div> here truncates the NBSP gate */
-.prose .article-film{margin:32px 0;}
+.prose .article-film{margin:32px 0;container-type:inline-size;--film-top:150px;scroll-margin-block-start:var(--film-top);}
+@media(max-width:860px){.prose .article-film{--film-top:290px;}}
+html:has(#film:target,#sourdough-title:target){scroll-behavior:auto;}
+/* Legacy links target the caption; reserve the poster height above it when scrolling. */
+.article-film #sourdough-title{display:block;scroll-margin-block-start:calc(var(--film-top) + 56.25cqw + 10px);}
+.prose .article-film .film-channel{display:inline-block;margin-top:4px;font-size:.95rem;text-decoration:underline;text-underline-offset:.15em;}
 .article-film video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:var(--ink);border-radius:var(--r);}
 .article-film figcaption{margin-top:10px;font-weight:700;}
 .film-transcript,.film-credits{font-size:.9rem;margin-top:6px;}

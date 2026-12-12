@@ -33,6 +33,8 @@ On 12 December 2026 at 10:56 Yerevan time, Studio reported the daily upload limi
 
 The released saliva films already have public links: [English](https://www.youtube.com/shorts/6dOBZar3GPU) and [Russian](https://www.youtube.com/shorts/lonsrsTkt2A). The private ProSci draft listed above is the superseded cut. For the revised queue, use the masters linked in the table. The sourdough documentary is a regular horizontal video, with a [thumbnail and bilingual descriptions](sourdough.md).
 
+The sourdough film is available on the website in [English](https://microbiomefriendly.me/routine/fermented-foods-what-they-do#film) and [Russian](https://microbiomefriendly.me/ru/routine/fermented-foods-what-they-do#film). Both YouTube uploads are pending.
+
 ## YouTube Studio copy for the probiotic product study
 
 ### English
