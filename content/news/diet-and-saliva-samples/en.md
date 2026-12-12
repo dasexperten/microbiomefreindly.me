@@ -14,6 +14,9 @@ keyFacts: [{"fact": "Figure 3 includes eight samples from the first dietary phas
 faq: [{"q": "What does 5.2% refer to?", "a": "The share of variation in microbial composition across samples that the analysis attributed to dietary phase. [s1]"}]
 sources: [{"id":"s1","name":"Bartsch et al., Journal of Oral Microbiology, 2026","url":"https://doi.org/10.1080/20002297.2026.2765037","doi":"10.1080/20002297.2026.2765037","pmid":"43141922"},{"id":"s2","name":"Hall et al., npj Biofilms and Microbiomes, 2017","url":"https://pubmed.ncbi.nlm.nih.gov/28649403/","doi":"10.1038/s41522-016-0011-0","pmid":"28649403"}]
 images: {}
+gates:
+  factCheck: "verified 2026-12-12 by Roberta Di Maria against Bartsch and Hall"
+  register: "Accepted by Roberta Di Maria, article and narration"
 status: "review"
 ---
 
