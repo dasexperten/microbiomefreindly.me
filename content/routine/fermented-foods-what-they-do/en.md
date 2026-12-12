@@ -1,6 +1,6 @@
 ---
-title: "Fermented foods: the microbes you eat aren't the point"
-meta: "Stanford put 36 adults through a 17-week trial, half on six servings a day: gut diversity rose and 19 inflammatory proteins fell — not from the microbes."
+title: "What changed when people ate more fermented foods?"
+meta: "In a Stanford study, 18 adults ate more fermented foods. Gut microbial diversity rose and several inflammatory markers fell. The study leaves the mechanism open."
 kicker: "Fermented foods"
 type: routine
 topic: gut
@@ -10,7 +10,7 @@ date: 2026-09-04
 asOf: 2026-09-04
 author: magnus-larsen
 voice: greger
-answer: "Kefir, yoghurt, kimchi and sauerkraut carry live lactic acid bacteria, up to a hundred billion cells a serving. In a 17-week Stanford trial (Cell, 2021), six servings a day raised gut microbial diversity and lowered 19 inflammatory blood proteins. The bacteria you swallow mostly do not settle; your resident community shifts instead. Pasteurised jars contain none."
+answer: "Researchers followed 36 adults assigned to two diets. Among the 18 who increased their intake of fermented foods, gut microbial diversity rose and several inflammatory markers fell. Few of the newly detected microbes matched those found in the sampled foods. That observation leaves open which features of the diet accounted for the changes."
 keyFacts:
   - fact: "Retail yoghurt cultures range from under 10⁴ to 10⁹ CFU per gram or mL; commercial kimchi carries 7.14–9.23 log CFU/g of lactic acid bacteria, while reported sauerkraut counts run from 3.79 to 8.3 log CFU/g across studies."
     source: s3
