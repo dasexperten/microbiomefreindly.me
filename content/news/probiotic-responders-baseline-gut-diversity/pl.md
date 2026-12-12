@@ -29,7 +29,7 @@ keyFacts:
     source: s2
 faq:
   - q: "Czy to znaczy, że powinienem brać probiotyk, jeśli mam małą różnorodność jelitową?"
-    a: "Nie. Badania nie zaplanowano po to, by odpowiedzieć na to pytanie; podział według różnorodności był warstwowaną analizą wtórną, a nie głównym porównaniem badania, grupa odpowiadających liczyła tylko 24 osoby, a główny punkt końcowy dotyczący masy tłuszczowej nie został osiągnięty. Autorzy sami wzywają do badań prospektywnych, w których wyjściowa różnorodność będzie zmienną warstwującą."
+    a: "Badanie nie pozwala przewidzieć indywidualnych korzyści. W analizie dodatkowej osób z początkowo mniej zróżnicowaną mikrobiotą 24 osoby przyjmowały preparat, a 26 placebo. Liczby te obejmują wszystkich w obu grupach, niezależnie od zmiany masy ciała. W głównym wyniku badania, czyli utracie tkanki tłuszczowej, nie stwierdzono istotnej statystycznie przewagi preparatu."
   - q: "Czy to był żywy probiotyk?"
     a: "Nie. To był paraprobiotyk: Lactiplantibacillus plantarum LRCC5282 ogrzewany w 90 °C przez 30 minut, więc komórki były martwe. Cokolwiek się wydarzyło, nie było zasiedleniem przez żywe bakterie."
   - q: "Czy mogę poznać własną różnorodność jelitową?"

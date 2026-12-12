@@ -29,7 +29,7 @@ keyFacts:
     source: s2
 faq:
   - q: "Bu, bağırsak çeşitliliğim düşükse probiyotik almalıyım anlamına mı geliyor?"
-    a: "Hayır. Çalışma bu soruyu sınamak için kurulmamıştı; çeşitlilik ayrımı, çalışmanın birincil karşılaştırması değil, tabakalandırılmış ikincil bir analizdi, yanıt veren grupta yalnızca 24 kişi vardı ve birincil yağ kütlesi sonlanımı karşılanmadı. Yazarların kendisi, başlangıç çeşitliliğini bir tabakalandırma değişkeni olarak kullanan ileriye dönük çalışmalar istiyor."
+    a: "Bu çalışma, preparatın size yarar sağlayıp sağlamayacağını öngöremez. Başlangıçtaki mikrobiyota çeşitliliği daha düşük olanların ikincil analizinde 24 kişi preparat, 26 kişi plasebo aldı. Bu sayılara, kilolarının nasıl değiştiğine bakılmaksızın her iki gruptaki herkes dahildir. Birincil sonuç olan yağ kütlesi kaybında istatistiksel olarak anlamlı bir üstünlük görülmedi."
   - q: "Bu canlı bir probiyotik miydi?"
     a: "Hayır. Bir paraprobiyotikti: Lactiplantibacillus plantarum LRCC5282, 90 °C'de 30 dakika ısıtıldı, yani hücreler ölüydü. Ne olduysa, canlı bakterilerin yerleşmesiyle olmadı."
   - q: "Kendi bağırsak çeşitliliğimi öğrenebilir miyim?"

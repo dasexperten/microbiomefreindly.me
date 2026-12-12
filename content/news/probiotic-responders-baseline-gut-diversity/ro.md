@@ -29,7 +29,7 @@ keyFacts:
     source: s2
 faq:
   - q: "Înseamnă asta că ar trebui să iau un probiotic dacă diversitatea mea intestinală e mică?"
-    a: "Nu. Studiul nu și-a propus să testeze acea întrebare; împărțirea după diversitate a fost o analiză secundară stratificată, nu comparația principală a studiului, grupul care a răspuns avea doar 24 de oameni, iar obiectivul principal, masa grasă, nu a fost atins. Autorii înșiși cer studii prospective care să folosească diversitatea de pornire drept variabilă de stratificare."
+    a: "Studiul nu poate prezice un beneficiu individual. În analiza secundară a participanților cu diversitate inițială mai mică, 24 au primit preparatul și 26 au primit placebo. Aceste cifre îi includ pe toți, indiferent de schimbarea greutății fiecăruia. Pentru criteriul principal, pierderea de masă grasă, nu s-a observat un avantaj clar din punct de vedere statistic."
   - q: "A fost un probiotic viu?"
     a: "Nu. A fost un paraprobiotic: Lactiplantibacillus plantarum LRCC5282 încălzită la 90 °C timp de 30 de minute, deci celulele erau moarte. Orice s-a întâmplat nu a fost colonizare cu bacterii vii."
   - q: "Pot să îmi aflu propria diversitate intestinală?"

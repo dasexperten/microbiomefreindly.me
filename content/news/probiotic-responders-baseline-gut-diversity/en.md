@@ -24,7 +24,7 @@ keyFacts:
     source: s2
 faq:
   - q: "Does this mean I should take a probiotic if my gut diversity is low?"
-    a: "No. The trial did not set out to test that question; the diversity split was a stratified secondary analysis rather than the trial's primary comparison, the responder group had only 24 people, and the primary fat-mass endpoint was not met. The authors themselves call for prospective trials that use baseline diversity as a stratification variable."
+    a: "This trial cannot tell you whether the preparation would help you. In the secondary analysis of participants with lower initial diversity, 24 received the preparation and 26 received placebo. These numbers count everyone in each arm, regardless of individual weight change. The trial found no statistically clear benefit for its primary outcome, loss of body fat."
   - q: "Was this a live probiotic?"
     a: "No. It was a paraprobiotic: Lactiplantibacillus plantarum LRCC5282 heated at 90 °C for 30 minutes, so the cells were dead. Whatever happened was not colonisation by living bacteria."
   - q: "Can I find out my own gut diversity?"

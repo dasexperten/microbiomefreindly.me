@@ -29,7 +29,7 @@ keyFacts:
     source: s2
 faq:
   - q: "Vậy nếu ruột tôi kém đa dạng thì tôi nên uống men vi sinh?"
-    a: "Không. Thử nghiệm không được dựng ra để trả lời câu hỏi đó; việc chia theo độ đa dạng là một phân tích thứ cấp có phân tầng chứ không phải phép so sánh chính của thử nghiệm, nhóm đáp ứng chỉ có 24 người, và đích chính về khối mỡ đã không đạt. Chính các tác giả kêu gọi những thử nghiệm tiến cứu lấy độ đa dạng nền làm biến phân tầng."
+    a: "Nghiên cứu này chưa thể dự đoán chế phẩm có giúp ích cho từng người hay không. Trong phân tích phụ ở những người có độ đa dạng vi sinh thấp hơn lúc ban đầu, 24 người dùng chế phẩm và 26 người dùng giả dược. Các con số này tính tất cả người trong hai nhóm, bất kể cân nặng thay đổi thế nào. Mức giảm khối lượng mỡ, kết quả chính của thử nghiệm, không khác biệt rõ về mặt thống kê."
   - q: "Đây có phải men vi sinh sống không?"
     a: "Không. Đây là một paraprobiotic: Lactiplantibacillus plantarum LRCC5282 được đun ở 90 °C trong 30 phút, nên các tế bào đã chết. Bất cứ điều gì đã xảy ra cũng không phải do vi khuẩn sống cư trú."
   - q: "Tôi có tự biết được độ đa dạng ruột của mình không?"

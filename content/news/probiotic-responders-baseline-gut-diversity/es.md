@@ -29,7 +29,7 @@ keyFacts:
     source: s2
 faq:
   - q: "¿Significa que debo tomar un probiótico si mi diversidad intestinal es baja?"
-    a: "No. El ensayo no se planteó para responder a eso; la división por diversidad fue un análisis secundario estratificado y no la comparación principal del ensayo, el grupo que respondió tenía solo 24 personas y el objetivo principal, la masa grasa, no se alcanzó. Los propios autores piden ensayos prospectivos que usen la diversidad de partida como variable de estratificación."
+    a: "El ensayo no permite predecir si el preparado le ayudaría. En el análisis secundario de participantes con menor diversidad inicial, 24 recibieron el preparado y 26 un placebo. Se contó a todos, con independencia de cómo cambió su peso. No se observó una ventaja estadísticamente clara en la pérdida de grasa corporal, el resultado principal."
   - q: "¿Era un probiótico vivo?"
     a: "No. Era un paraprobiótico: Lactiplantibacillus plantarum LRCC5282 calentada a 90 °C durante 30 minutos, de modo que las células estaban muertas. Lo que pasara ahí no fue una colonización por bacterias vivas."
   - q: "¿Puedo saber cuál es mi diversidad intestinal?"

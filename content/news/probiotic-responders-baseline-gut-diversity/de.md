@@ -29,7 +29,7 @@ keyFacts:
     source: s2
 faq:
   - q: "Heißt das, ich sollte ein Probiotikum nehmen, wenn meine Darmvielfalt gering ist?"
-    a: "Nein. Die Studie war nicht angelegt, um diese Frage zu prüfen; die Aufteilung nach Artenvielfalt war eine geschichtete Sekundäranalyse und nicht der Hauptvergleich der Studie, die ansprechende Gruppe umfasste nur 24 Menschen, und der primäre Endpunkt zur Fettmasse wurde verfehlt. Die Autoren selbst fordern vorausschauende Studien, die die Artenvielfalt zu Beginn als Schichtungsmerkmal verwenden."
+    a: "Aus dieser Studie lässt sich keine persönliche Empfehlung ableiten. In der ergänzenden Analyse bei geringerer anfänglicher Vielfalt erhielten 24 Personen das Präparat und 26 ein Placebo. Gezählt wurden alle Personen dieser Gruppen, unabhängig von ihrer Gewichtsänderung. Beim primären Endpunkt, dem Verlust von Körperfett, zeigte sich kein statistisch klarer Vorteil."
   - q: "War das ein lebendes Probiotikum?"
     a: "Nein. Es war ein Paraprobiotikum: Lactiplantibacillus plantarum LRCC5282, 30 Minuten lang auf 90 °C erhitzt, die Zellen waren also tot. Was immer geschah, war keine Ansiedlung lebender Bakterien."
   - q: "Kann ich meine eigene Darmvielfalt bestimmen lassen?"

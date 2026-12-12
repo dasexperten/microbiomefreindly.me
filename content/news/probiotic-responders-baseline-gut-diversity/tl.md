@@ -29,7 +29,7 @@ keyFacts:
     source: s2
 faq:
   - q: "Ibig bang sabihin, dapat akong uminom ng probiotic kung kakaunti ang uri ng gut ko?"
-    a: "Hindi. Hindi nilayon ng trial na subukan ang tanong na iyon; ang paghahati sa pagkakaiba-iba ay pangalawang pagsusuring hinati-hati at hindi ang pangunahing paghahambing ng trial, 24 katao lang ang grupong tumugon, at hindi naabot ang pangunahing endpoint sa taba. Ang mga may-akda mismo ang humihingi ng pasulong na trial na gumagamit ng panimulang pagkakaiba-iba bilang pamantayan ng paghahati."
+    a: "Hindi mahuhulaan ng pag-aaral kung makatutulong sa iyo ang preparasyon. Sa karagdagang pagsusuri sa mga kalahok na may mas mababang pagkakaiba-iba ng mikrobyo sa simula, 24 ang tumanggap ng preparasyon at 26 ang tumanggap ng placebo. Kasama sa bilang ang lahat sa dalawang grupo, anuman ang pagbabago sa timbang. Walang malinaw na bentahe ayon sa estadistika sa pangunahing sukatan, ang pagkawala ng taba sa katawan."
   - q: "Buhay bang probiotic ito?"
     a: "Hindi. Paraprobiotic ito: Lactiplantibacillus plantarum LRCC5282 na iniinit sa 90 °C sa loob ng 30 minuto, kaya patay ang mga selula. Anuman ang nangyari, hindi ito kolonisasyon ng buhay na bacteria."
   - q: "Malalaman ko ba ang sariling pagkakaiba-iba ng gut ko?"

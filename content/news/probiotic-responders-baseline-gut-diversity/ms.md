@@ -29,7 +29,7 @@ keyFacts:
     source: s2
 faq:
   - q: "Adakah ini bermakna saya patut mengambil probiotik jika kepelbagaian usus saya rendah?"
-    a: "Tidak. Ujian itu tidak dibina untuk menguji soalan tersebut; pembahagian kepelbagaian itu ialah analisis sekunder berstrata dan bukan perbandingan utama ujian tersebut, kumpulan penyambut itu hanya 24 orang, dan titik akhir jisim lemak yang utama tidak dicapai. Para penulis sendiri menyeru ujian prospektif yang menggunakan kepelbagaian asas sebagai pemboleh ubah strata."
+    a: "Kajian ini tidak dapat meramalkan manfaat untuk seseorang. Dalam analisis sekunder peserta dengan kepelbagaian mikrob yang lebih rendah pada awal kajian, 24 orang menerima sediaan itu dan 26 orang menerima plasebo. Angka ini merangkumi semua peserta dalam kedua-dua kumpulan tanpa mengira perubahan berat badan masing-masing. Tiada kelebihan yang jelas secara statistik bagi hasil utama, iaitu pengurangan jisim lemak."
   - q: "Adakah ini probiotik hidup?"
     a: "Tidak. Ia paraprobiotik: Lactiplantibacillus plantarum LRCC5282 yang dipanaskan pada 90 °C selama 30 minit, jadi selnya mati. Apa pun yang berlaku, ia bukan pengkolonian oleh bakteria hidup."
   - q: "Bolehkah saya mengetahui kepelbagaian usus saya sendiri?"

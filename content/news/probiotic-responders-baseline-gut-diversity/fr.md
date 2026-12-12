@@ -29,7 +29,7 @@ keyFacts:
     source: s2
 faq:
   - q: "Cela veut-il dire que je dois prendre un probiotique si ma diversité intestinale est faible ?"
-    a: "Non. L'essai n'a pas été conçu pour tester cette question ; la séparation par diversité était une analyse secondaire stratifiée et non la comparaison principale de l'essai, le groupe répondeur ne comptait que 24 personnes, et le critère principal de masse grasse n'a pas été atteint. Les auteurs réclament eux-mêmes des essais prospectifs qui utilisent la diversité de départ comme variable de stratification."
+    a: "Cet essai ne permet pas de prévoir un bénéfice individuel. Dans l’analyse secondaire des participants dont la diversité initiale était plus faible, 24 ont reçu la préparation et 26 le placebo. Ces effectifs incluent chacun, quelle que soit son évolution de poids. L’essai n’a montré aucun avantage statistiquement clair sur le critère principal, la perte de masse grasse."
   - q: "S'agissait-il d'un probiotique vivant ?"
     a: "Non. C'était un paraprobiotique : Lactiplantibacillus plantarum LRCC5282 chauffé à 90 °C pendant 30 minutes, donc des cellules mortes. Quoi qu'il soit arrivé, ce n'était pas une colonisation par des bactéries vivantes."
   - q: "Puis-je connaître ma propre diversité intestinale ?"
