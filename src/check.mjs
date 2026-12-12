@@ -293,7 +293,10 @@ if (existsSync(join(DIST, 'build-manifest.json'))) {
       const captions = player.find('track[kind="captions"]');
       const codes = captions.map((_, el) => $(el).attr('srclang')).get();
       const locale = $('html').attr('lang');
-      const expectedCodes = film === 'cfu-film' && lang === 'en' ? ['en', 'ru', 'es', 'vi'] : { en: ['en', 'ru', 'es', 'vi'], vi: ['en', 'ru', 'es', 'vi'], es: ['en', 'ru', 'es'], ru: ['en', 'ru'] }[locale];
+      const expectedCodes = lang === 'en' ? ['en', 'ru', 'es', 'vi'] : ['en', 'ru'];
+      if (poster !== `/media/${film}/${locale}.jpg` || !existsSync(join(DIST, poster))) {
+        fail(rel, 'missing or incorrect localized poster');
+      }
       if (codes.join(' ') !== expectedCodes.join(' ') || v?.subtitleLanguage?.join(' ') !== codes.join(' ')
           || src !== `/media/${film}/${lang}.mp4`) fail(rel, 'incorrect film audio or subtitle languages');
       if (film === 'cfu-film') {
@@ -301,8 +304,7 @@ if (existsSync(join(DIST, 'build-manifest.json'))) {
         const dest = (locale === 'en' ? '' : '/' + locale) + '/watch/probiotic-dose';
         if (home('#media a').filter((_, el) => home(el).attr('href') === dest).length !== 1
             || !player.is('[controls][playsinline][preload="none"]:not([autoplay])')
-            || (lang === locale && (!$('#film a[href="#audio-transcript"]').length || !$('#audio details#audio-transcript').length))
-            || poster !== `/media/cfu-film/${locale}.jpg` || !existsSync(join(DIST, poster))) fail(rel, 'CFU film navigation, player or poster mismatch');
+            || (lang === locale && (!$('#film a[href="#audio-transcript"]').length || !$('#audio details#audio-transcript').length))) fail(rel, 'CFU film navigation or player mismatch');
         for (const el of captions.toArray()) {
           const path = $(el).attr('src');
           if (path !== `/media/cfu-film/${lang}.${$(el).attr('srclang')}.vtt` || !existsSync(join(DIST, path))

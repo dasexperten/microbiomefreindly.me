@@ -2,14 +2,14 @@
 
 ## Documentary masters
 
-| Audio | Film | English captions | Russian captions |
+| Page | Audio and 16:9 master | Thumbnail | Captions |
 | --- | --- | --- | --- |
-| English | [1:49.79 · 16:9](sourdough-en.mp4) | [SRT](sourdough-en.en.srt) | [SRT](sourdough-en.ru.srt) |
-| Русский | [1:35.96 · 16:9](sourdough-ru.mp4) | [SRT](sourdough-ru.en.srt) | [SRT](sourdough-ru.ru.srt) |
+| [English](https://microbiomefriendly.me/watch/sourdough) | [English · 1:50](sourdough-en.mp4) | [English JPG](sourdough-poster-en.jpg) | [English](sourdough-en.en.srt) · [Russian](sourdough-en.ru.srt) |
+| [Русский](https://microbiomefriendly.me/ru/watch/sourdough) | [Русский · 1:36](sourdough-ru.mp4) | [Русский JPG](sourdough-poster-ru.jpg) | [Русский](sourdough-ru.ru.srt) · [Английский](sourdough-ru.en.srt) |
+| [Español](https://microbiomefriendly.me/es/watch/sourdough) | [Inglés · 1:50](sourdough-en.mp4) | [Español JPG](sourdough-poster-es.jpg) | [Español](sourdough-en.es.srt) |
+| [Tiếng Việt](https://microbiomefriendly.me/vi/watch/sourdough) | [Tiếng Anh · 1:50](sourdough-en.mp4) | [Tiếng Việt JPG](sourdough-poster-vi.jpg) | [Tiếng Việt](sourdough-en.vi.srt) |
 
-Spanish subtitles for the English master · [SRT](sourdough-en.es.srt)
-
-Vietnamese subtitles for the English master · [SRT](sourdough-en.vi.srt)
+Use the English and Russian masters for the two uploads. Attach Spanish and Vietnamese subtitles to the English master. Match the chapter list to the soundtrack and the language of the description.
 
 ## English description
 
@@ -74,6 +74,10 @@ https://pubmed.ncbi.nlm.nih.gov/33398112/
 Tư liệu của LVR-Institut für Landeskunde und Regionalgeschichte, «Vom Korn zum Brot». Các trích đoạn đã được biên tập và bỏ âm thanh gốc. https://commons.wikimedia.org/wiki/File:Vom_Korn_zum_Brot.webm · CC BY 3.0 https://creativecommons.org/licenses/by/3.0/
 
 Cảnh bánh mì trong lò được trích và biên tập từ «Close-up Footage of a Breads Inside an Oven» của 8 K. Giấy phép Pexels. https://www.pexels.com/video/7405932/
+
+## Cover artwork
+
+Otto Zuckerman designed the four covers with art direction by Marika Nowicka. The bread is from the CC0 sliced loaf photograph credited below. The layout source is [sourdough-covers.py](../../../tools/sourdough-covers.py). It reads the original [film still](sourdough-thumbnail.jpg) and uses Georgia and Arial Bold on macOS with Pillow.
 
 ## Production photographs
 

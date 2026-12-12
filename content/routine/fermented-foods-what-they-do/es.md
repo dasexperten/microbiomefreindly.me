@@ -111,11 +111,12 @@ Esa coincidencia no permite saber cuántos microbios de la comida sobrevivieron 
 El chucrut pasteurizado sigue siendo un alimento fermentado. El calor puede inactivar los cultivos vivos. En Stanford no se comparó el chucrut antes y después de la pasteurización. [s2][s1]
 
 <figure class="article-film" id="film">
-<video controls playsinline preload="none" width="1280" height="720" aria-labelledby="sourdough-title" poster="/media/sourdough/poster.jpg">
+<video controls playsinline preload="none" width="1280" height="720" aria-labelledby="sourdough-title" poster="/media/sourdough/es.jpg">
 <source src="/media/sourdough/en.mp4" type="video/mp4">
 <track kind="captions" srclang="en" label="English" src="/media/sourdough/en.en.vtt">
 <track kind="captions" srclang="ru" label="Русский" src="/media/sourdough/en.ru.vtt">
 <track kind="captions" srclang="es" label="Español" src="/media/sourdough/en.es.vtt" default>
+<track kind="captions" srclang="vi" label="Tiếng Việt" src="/media/sourdough/en.vi.vtt">
 </video>
 <figcaption><span id="sourdough-title">¿Por qué el pan de masa madre sigue siendo un alimento fermentado después de hornearlo? · 1:50</span>
 <span>Audio en inglés · Subtítulos en español</span><br>

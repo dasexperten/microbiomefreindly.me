@@ -111,7 +111,7 @@ Tỷ lệ trùng khớp này không cho biết bao nhiêu vi sinh vật từ th�
 Bắp cải muối chua đã thanh trùng vẫn là thực phẩm lên men. Nhiệt có thể làm mất hoạt tính của vi sinh vật. Nghiên cứu ở Stanford không so sánh bắp cải muối trước và sau khi thanh trùng. [s2][s1]
 
 <figure class="article-film" id="film">
-<video controls playsinline preload="none" width="1280" height="720" aria-labelledby="sourdough-title" poster="/media/sourdough/poster.jpg">
+<video controls playsinline preload="none" width="1280" height="720" aria-labelledby="sourdough-title" poster="/media/sourdough/vi.jpg">
 <source src="/media/sourdough/en.mp4" type="video/mp4">
 <track kind="captions" srclang="en" label="English" src="/media/sourdough/en.en.vtt">
 <track kind="captions" srclang="ru" label="Русский" src="/media/sourdough/en.ru.vtt">
