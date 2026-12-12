@@ -28,7 +28,7 @@ faq:
   - q: "Do I really need six servings a day?"
     a: "The study set a target of six servings a day. Participants averaged 6.3 servings at the end of the maintenance phase. The trial did not determine a minimum effective amount."
   - q: "Is pasteurised sauerkraut pointless?"
-    a: "Sourdough ferments before it is baked. Heating can inactivate the cultures while acids produced during fermentation still contribute to flavour. The trial did not compare matched portions of live and pasteurised food."
+    a: "Pasteurised sauerkraut is still fermented. Heating can inactivate its live cultures. The Stanford trial did not compare live and pasteurised sauerkraut."
   - q: "Is a fermented food the same as a probiotic?"
     a: "No, and the ISAPP panel says so plainly: probiotic applies only to well-defined, characterised live microorganisms with a demonstrated health benefit, so the two terms cannot be used interchangeably. Most fermented foods have never had their communities characterised to that standard."
   - q: "Does kombucha count?"

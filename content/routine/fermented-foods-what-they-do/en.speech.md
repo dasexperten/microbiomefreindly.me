@@ -1,6 +1,6 @@
 Let's talk about fermented foods, and let's start with what is actually in the jar.
 
-Kefir, yoghurt, kimchi and sauerkraut are all made by microbes eating your food before you do. When those microbes are still alive at the moment you eat, the numbers are big. A survey of shop-bought fermented foods from the University of Nebraska found live yoghurt cultures ranging anywhere from under ten thousand to a billion per gram. Kimchi and sauerkraut came in a bit lower, in the tens of millions to hundreds of millions per gram. And an expert panel on probiotics puts the ceiling at up to a hundred billion lactic acid bacteria in one serving of a live yoghurt or kefir.
+Kefir, yoghurt, kimchi and sauerkraut are all made by microbes eating your food before you do. When those microbes are still alive at the moment you eat, the numbers are big. A survey of shop-bought fermented foods from the University of Nebraska found live yoghurt cultures ranging anywhere from under ten thousand to a billion per gram. And an expert panel on probiotics puts the ceiling at up to a hundred billion lactic acid bacteria in one serving of a live yoghurt or kefir.
 
 In the Stanford trial, thirty-six healthy adults took part, eighteen in each group. One group ate more fibre. The other gradually increased its fermented food intake.
 
