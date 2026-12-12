@@ -53,16 +53,9 @@ sources:
     doi: "10.1016/j.cell.2018.08.041"
     pmid: "30193112"
 images:
-  card: "/assets/img/mbf/articles/probiotic-responders-baseline-gut-diversity/probiotic-responders-baseline-gut-diversity-card-pl.webp"
-  cardLine: "U kogo to w ogóle działa?"
-  cardAlt: "U kogo to w ogóle działa? — mężczyzna czeka na ławce w pralni samoobsługowej w płaskim świetle przedpołudnia"
-  og: "/assets/img/mbf/articles/probiotic-responders-baseline-gut-diversity/probiotic-responders-baseline-gut-diversity-og-pl.jpg"
+  og: "/assets/img/mbf/articles/probiotic-responders-baseline-gut-diversity/probiotic-responders-baseline-gut-diversity-og.jpg"
   preview: "/assets/img/mbf/articles/probiotic-responders-baseline-gut-diversity/probiotic-responders-baseline-gut-diversity-preview.webp"
-  previewAlt: "Ilustracja: kilka nieruchomych, zabitych ciepłem komórek pałeczek leży w wolnych lukach ubogiej społeczności jelitowej wśród strzępów błonnika"
-  plate: "/assets/img/mbf/articles/probiotic-responders-baseline-gut-diversity/probiotic-responders-baseline-gut-diversity-plate-pl.webp"
-  plateLines: "Najpierw — te same martwe komórki, dwa jelita · Potem — w zatłoczonym jelicie nie ma już miejsca · Efekt — zmieniło się tylko jelito ubogie"
-  hero: "/assets/img/mbf/articles/probiotic-responders-baseline-gut-diversity/probiotic-responders-baseline-gut-diversity-hero.webp"
-  heroAlt: "Ilustracja: te same martwe komórki pałeczek leżą niewykorzystane na gęstej społeczności jelitowej, ale osiadają w wolnych lukach ubogiej, gdzie pojawiają się nowi mieszkańcy i drobne kropelki"
+  previewAlt: "Ilustracja pałeczkowatych i zaokrąglonych form drobnoustrojów wśród włókien na jasnym tle."
 referral:
   product: ""
   mayaLog: ""

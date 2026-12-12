@@ -207,6 +207,10 @@ html:has(#film:target,#sourdough-title:target){scroll-behavior:auto;}
 /* Legacy links target the caption; reserve the poster height above it when scrolling. */
 .article-film #sourdough-title{display:block;scroll-margin-block-start:calc(var(--film-top) + 56.25cqw + 10px);}
 .prose .article-film .film-channel{display:inline-block;margin-top:4px;font-size:.95rem;text-decoration:underline;text-underline-offset:.15em;}
+.article-audio{margin:20px 0 28px;scroll-margin-block-start:var(--film-top,290px);}
+.article-audio audio{display:block;width:100%;margin:8px 0;}
+.article-audio p{line-height:1.55;}
+html:has(#audio:target){scroll-behavior:auto;}
 .article-film video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:var(--ink);border-radius:var(--r);}
 .article-film figcaption{margin-top:10px;font-weight:700;}
 .film-transcript,.film-credits{font-size:.9rem;margin-top:6px;}

@@ -53,16 +53,9 @@ sources:
     doi: "10.1016/j.cell.2018.08.041"
     pmid: "30193112"
 images:
-  card: "/assets/img/mbf/articles/probiotic-responders-baseline-gut-diversity/probiotic-responders-baseline-gut-diversity-card-uk.webp"
-  cardLine: "Чому їй, а не вам?"
-  cardAlt: "Чому їй, а не вам? — чоловік чекає на лаві в пральні у рівному пізньоранковому світлі"
-  og: "/assets/img/mbf/articles/probiotic-responders-baseline-gut-diversity/probiotic-responders-baseline-gut-diversity-og-uk.jpg"
+  og: "/assets/img/mbf/articles/probiotic-responders-baseline-gut-diversity/probiotic-responders-baseline-gut-diversity-og.jpg"
   preview: "/assets/img/mbf/articles/probiotic-responders-baseline-gut-diversity/probiotic-responders-baseline-gut-diversity-preview.webp"
-  previewAlt: "Ілюстрація: кілька нерухомих, убитих нагріванням паличкоподібних клітин лежать у вільних проміжках рідкої кишкової спільноти серед уламків клітковини"
-  plate: "/assets/img/mbf/articles/probiotic-responders-baseline-gut-diversity/probiotic-responders-baseline-gut-diversity-plate-uk.webp"
-  plateLines: "Спершу — ті самі мертві клітини, два кишківники · Потім — у густому кишківнику місця немає · Підсумок — змінився лише рідкий"
-  hero: "/assets/img/mbf/articles/probiotic-responders-baseline-gut-diversity/probiotic-responders-baseline-gut-diversity-hero.webp"
-  heroAlt: "Ілюстрація: ті самі мертві палички лежать без діла на густій кишковій спільноті, але осідають у вільних проміжках рідкої, де зʼявляються нові мешканці й дрібні краплі"
+  previewAlt: "Ілюстрація: паличкоподібні й округлі форми мікроорганізмів серед волокон на світлому тлі."
 referral:
   product: ""
   mayaLog: ""

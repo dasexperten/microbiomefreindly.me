@@ -159,6 +159,13 @@ function sourdoughTranscript(lang) {
   return `<details class="film-transcript"><summary>${label}</summary>${paragraphs.join('')}</details>`;
 }
 
+function mediaSeconds(file) {
+  const seconds = Number(execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration',
+    '-of', 'default=nw=1:nk=1', file], { encoding: 'utf8' }));
+  if (!(seconds > 0)) throw new Error(`Missing media duration for ${file}`);
+  return seconds;
+}
+
 // Use the packaged film and rendered caption/transcript as the source of the metadata.
 function sourdoughVideo(body, lang, url) {
   if (!body.includes('<video')) return;
@@ -171,9 +178,7 @@ function sourdoughVideo(body, lang, url) {
   const poster = video.attr('poster');
   const paragraphs = $('.film-transcript p').map((_, el) => $(el).text()).get();
   if (!name || !poster || !paragraphs.length) throw new Error(`Incomplete sourdough film on ${url}`);
-  const seconds = Number(execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration',
-    '-of', 'default=nw=1:nk=1', join(DIST, path)], { encoding: 'utf8' }));
-  if (!(seconds > 0)) throw new Error(`Missing film duration on ${url}`);
+  const seconds = mediaSeconds(join(DIST, path));
   return {
     '@type': 'VideoObject', '@id': abs(url) + '#film', name, description: paragraphs[0],
     transcript: paragraphs.join('\n\n'), inLanguage: lang, uploadDate: '2026-12-12',
@@ -327,6 +332,30 @@ function card(lang, c, doc) {
 }
 
 /* ---------- article page ---------- */
+function baselineAudio(lang, c, doc, url) {
+  if (c.type !== 'news' || c.slug !== 'probiotic-responders-baseline-gut-diversity' || !['en', 'ru'].includes(lang)) return;
+  const path = `/media/baseline-diversity/${lang}.m4a`;
+  const target = join(DIST, path);
+  mkdirSync(dirname(target), { recursive: true });
+  cpSync(join(ROOT, 'docs/editorial/youtube', `baseline-diversity-full-${lang}.m4a`), target);
+  const seconds = mediaSeconds(target);
+  const rounded = Math.round(seconds);
+  const time = `${Math.floor(rounded / 60)}:${String(rounded % 60).padStart(2, '0')}`;
+  const paragraphs = readFileSync(join(dirname(doc.path), `${lang}.speech.md`), 'utf8').trim().split(/\r?\n\s*\r?\n/);
+  const label = lang === 'en' ? 'Listen to the audio summary' : 'Послушать аудиопересказ';
+  const summary = lang === 'en' ? 'Read transcript' : 'Прочитать расшифровку';
+  const html = `<section class="article-audio" id="audio" aria-labelledby="audio-title">
+    <p id="audio-title"><strong>${label}</strong> · ${time}</p>
+    <audio controls preload="none" aria-labelledby="audio-title"><source src="${path}" type="audio/mp4"></audio>
+    <details class="film-transcript"><summary>${summary}</summary>${paragraphs.map(p => `<p>${esc(p)}</p>`).join('')}</details>
+  </section><script type="module" src="/assets/js/film-anchor.js"></script>`;
+  return { html, schema: {
+    '@type': 'AudioObject', '@id': abs(url) + '#audio', name: doc.fm.title, inLanguage: lang,
+    contentUrl: abs(path), encodingFormat: 'audio/mp4', duration: `PT${Number(seconds.toFixed(3))}S`,
+    transcript: paragraphs.join('\n\n'), publisher: PUBLISHER,
+  } };
+}
+
 function articlePage(lang, c, doc, alternates, clusters) {
   const t = UI[lang]; const fm = doc.fm; const url = pageUrl(lang, c.type, c.slug);
   const sources = fm.sources || [];
@@ -342,6 +371,7 @@ function articlePage(lang, c, doc, alternates, clusters) {
     world: worldSrc ? `<figure class="figfig figworld"><img src="${attr(worldSrc)}"${srcsetFor(worldSrc, 720, 1440)} sizes="(max-width: 860px) 100vw, 700px" alt="${attr(fm.images.previewAlt || fm.title)}" width="720" height="480" loading="lazy" decoding="async"></figure>` : '',
     plate: plateSrc ? `<figure class="figfig figplate figplate--${fm.images?.plate ? 'band' : 'frame'}"><img src="${attr(plateSrc)}"${srcsetFor(plateSrc, 1200, 2400)} sizes="(max-width: 860px) 100vw, 700px" alt="${attr(fm.images.heroAlt || fm.title)}" width="1200" height="${fm.images?.plate ? 900 : 675}" loading="lazy" decoding="async">${fm.images?.plate ? '' : `<figcaption>${esc(fm.images.heroAlt || '')}</figcaption>`}</figure>` : '',
   };
+  const audio = baselineAudio(lang, c, doc, url);
   const body = renderBody(doc.body, sources, lang, figs);
   const facts = (fm.keyFacts || []).length
     ? `<section class="facts"><h2>${esc(t.keyFacts)}</h2><ul>${fm.keyFacts.map((k) => `<li>${nbspNumbers(esc(k.fact))}${k.source ? `<sup><a href="#${k.source}">${sources.findIndex((s) => s.id === k.source) + 1}</a></sup>` : ''}</li>`).join('')}</ul></section>` : '';
@@ -373,6 +403,7 @@ function articlePage(lang, c, doc, alternates, clusters) {
   const bodyHtml = `<article class="article"><div class="wrap">
   <header>${breadcrumb}<div class="kicker">${esc(kicker)}</div><h1 class="h1">${nbspNumbers(esc(fm.title))}</h1>
   ${fm.answer ? `<p class="answer">${nbspNumbers(esc(fm.answer))}</p>` : ''}
+  ${audio?.html || ''}
   <div class="byline"><img src="${AUTHOR.avatar}" alt="" width="40" height="40"><span><strong>${esc(t.author)}: ${AUTHOR.name}</strong> · ${esc(t.authorRole)}</span><span>${esc(t.published)}: <time datetime="${fm.date}">${fm.date}</time></span>${fm.asOf ? `<span>${esc(t.asOf)}: <time datetime="${fm.asOf}">${fm.asOf}</time></span>` : ''}</div></header>
   ${lead}
   ${entity}
@@ -388,7 +419,7 @@ function articlePage(lang, c, doc, alternates, clusters) {
     datePublished: fm.date, dateModified: fm.asOf || fm.date, image: images,
     mainEntityOfPage: abs(url),
     author: { '@type': 'Person', name: AUTHOR.name, jobTitle: AUTHOR.role, url: AUTHOR.url, image: AUTHOR.avatar },
-    publisher: PUBLISHER, video: sourdoughVideo(body, lang, url),
+    publisher: PUBLISHER, audio: audio?.schema, video: sourdoughVideo(body, lang, url),
     citation: sources.map((s) => ({ '@type': 'ScholarlyArticle', name: s.name, url: s.url, ...(s.doi ? { sameAs: `https://doi.org/${s.doi}` } : {}) })),
     ...(fm.entity?.latin ? { about: { '@type': 'Thing', name: fm.entity.latin, sameAs: [fm.entity.ncbiTaxId ? `https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=${fm.entity.ncbiTaxId}` : null, fm.entity.wikidata ? `https://www.wikidata.org/wiki/${fm.entity.wikidata}` : null].filter(Boolean) } } : {}),
   }, {
@@ -578,7 +609,7 @@ function build() {
     mkdirSync(dirname(p), { recursive: true }); writeFileSync(p, lines.join('\n'));
   }
   // Cloudflare Pages headers / redirects
-  writeFileSync(join(DIST, '_headers'), `/*\n  X-Content-Type-Options: nosniff\n  X-Frame-Options: SAMEORIGIN\n  Referrer-Policy: strict-origin-when-cross-origin\n  Permissions-Policy: geolocation=(), microphone=(), camera=()\n\n/assets/img/*\n  Cache-Control: public, max-age=31536000, immutable\n\n/assets/flags/*\n  Cache-Control: public, max-age=31536000, immutable\n\n/assets/css/*\n  Cache-Control: public, max-age=0, must-revalidate\n`);
+  writeFileSync(join(DIST, '_headers'), `/*\n  X-Content-Type-Options: nosniff\n  X-Frame-Options: SAMEORIGIN\n  Referrer-Policy: strict-origin-when-cross-origin\n  Permissions-Policy: geolocation=(), microphone=(), camera=()\n\n/media/baseline-diversity/*\n  Content-Type: audio/mp4\n\n/assets/img/*\n  Cache-Control: public, max-age=31536000, immutable\n\n/assets/flags/*\n  Cache-Control: public, max-age=31536000, immutable\n\n/assets/css/*\n  Cache-Control: public, max-age=0, must-revalidate\n`);
   /* the product site's own pages, moved to formulas. on 2026-09-03 — never a path the portal serves */
   const BRAND_PATHS = ['products', 'quiz', 'science', 'journal', 'standard', 'strains', 'akkermagic', 'akkermansia', 'glp1', 'faq', 'terms', 'privacy'];
   const brandRedirects = BRAND_PATHS.flatMap((x) => [

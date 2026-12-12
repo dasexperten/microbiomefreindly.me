@@ -53,16 +53,9 @@ sources:
     doi: "10.1016/j.cell.2018.08.041"
     pmid: "30193112"
 images:
-  card: "/assets/img/mbf/articles/probiotic-responders-baseline-gut-diversity/probiotic-responders-baseline-gut-diversity-card-tl.webp"
-  cardLine: "Bakit siya at hindi ikaw?"
-  cardAlt: "Bakit siya at hindi ikaw? — isang lalaking naghihintay sa bangko ng labahan sa patag na liwanag ng huling umaga"
-  og: "/assets/img/mbf/articles/probiotic-responders-baseline-gut-diversity/probiotic-responders-baseline-gut-diversity-og-tl.jpg"
+  og: "/assets/img/mbf/articles/probiotic-responders-baseline-gut-diversity/probiotic-responders-baseline-gut-diversity-og.jpg"
   preview: "/assets/img/mbf/articles/probiotic-responders-baseline-gut-diversity/probiotic-responders-baseline-gut-diversity-preview.webp"
-  previewAlt: "Ilustrasyon: iilang tahimik at pinatay-sa-init na selulang baras na nakahiga sa bukas na puwang ng isang kakaunting komunidad sa gut sa gitna ng mga piraso ng fiber"
-  plate: "/assets/img/mbf/articles/probiotic-responders-baseline-gut-diversity/probiotic-responders-baseline-gut-diversity-plate-tl.webp"
-  plateLines: "Una — parehong patay na selula, dalawang gut · Tapos — wala nang puwang ang siksikang gut · Kaya — ang kakaunting gut lang ang nagbago"
-  hero: "/assets/img/mbf/articles/probiotic-responders-baseline-gut-diversity/probiotic-responders-baseline-gut-diversity-hero.webp"
-  heroAlt: "Ilustrasyon: nakahiga nang walang silbi ang parehong patay na selulang baras sa siksikang komunidad sa gut, pero pumupwesto sila sa bukas na puwang ng isang kakaunti, kung saan lumilitaw ang mga bagong residente at maliliit na patak"
+  previewAlt: "Guhit ng mga mikrobyong hugis-patpat at bilugan sa pagitan ng mga hibla sa mapusyaw na likuran."
 referral:
   product: ""
   mayaLog: ""

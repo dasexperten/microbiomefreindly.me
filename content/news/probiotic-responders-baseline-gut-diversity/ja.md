@@ -53,16 +53,9 @@ sources:
     doi: "10.1016/j.cell.2018.08.041"
     pmid: "30193112"
 images:
-  card: "/assets/img/mbf/articles/probiotic-responders-baseline-gut-diversity/probiotic-responders-baseline-gut-diversity-card-ja.webp"
-  cardLine: "なぜあの人だけ効くの？"
-  cardAlt: "なぜあの人だけ効くの？ — 遅い午前の平らな光の中、男性がコインランドリーのベンチで待っている"
-  og: "/assets/img/mbf/articles/probiotic-responders-baseline-gut-diversity/probiotic-responders-baseline-gut-diversity-og-ja.jpg"
+  og: "/assets/img/mbf/articles/probiotic-responders-baseline-gut-diversity/probiotic-responders-baseline-gut-diversity-og.jpg"
   preview: "/assets/img/mbf/articles/probiotic-responders-baseline-gut-diversity/probiotic-responders-baseline-gut-diversity-preview.webp"
-  previewAlt: "イラスト：まばらな腸の集団の空いた隙間に、加熱して殺された桿菌の細胞がいくつか静かに横たわり、まわりに繊維の断片がある"
-  plate: "/assets/img/mbf/articles/probiotic-responders-baseline-gut-diversity/probiotic-responders-baseline-gut-diversity-plate-ja.webp"
-  plateLines: "まず — 同じ死んだ細胞、二つの腸 · 次に — 混み合った腸には空きがない · 結果 — 変わったのはまばらな腸だけ"
-  hero: "/assets/img/mbf/articles/probiotic-responders-baseline-gut-diversity/probiotic-responders-baseline-gut-diversity-hero.webp"
-  heroAlt: "イラスト：同じ死んだ桿菌の細胞が、混み合った腸の集団の上では使われずに横たわり、まばらな集団の空いた隙間には落ち着く。そこでは新しい住人と小さな滴が現れる"
+  previewAlt: "淡い背景に、繊維の間にある棒状や丸みのある微生物の形を描いたイラスト。"
 referral:
   product: ""
   mayaLog: ""

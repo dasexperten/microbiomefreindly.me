@@ -53,16 +53,9 @@ sources:
     doi: "10.1016/j.cell.2018.08.041"
     pmid: "30193112"
 images:
-  card: "/assets/img/mbf/articles/probiotic-responders-baseline-gut-diversity/probiotic-responders-baseline-gut-diversity-card-ar.webp"
-  cardLine: "لماذا نجحت معها لا معك؟"
-  cardAlt: "لماذا نجحت معها لا معك؟ — رجل ينتظر على مقعد مغسلة ملابس في ضوء مسطّح قبيل الظهر"
-  og: "/assets/img/mbf/articles/probiotic-responders-baseline-gut-diversity/probiotic-responders-baseline-gut-diversity-og-ar.jpg"
+  og: "/assets/img/mbf/articles/probiotic-responders-baseline-gut-diversity/probiotic-responders-baseline-gut-diversity-og.jpg"
   preview: "/assets/img/mbf/articles/probiotic-responders-baseline-gut-diversity/probiotic-responders-baseline-gut-diversity-preview.webp"
-  previewAlt: "رسم توضيحي: بضع خلايا عصوية ساكنة مقتولة بالحرارة ترقد في فجوات مفتوحة من مجتمع أمعاء متناثر بين شظايا ألياف"
-  plate: "/assets/img/mbf/articles/probiotic-responders-baseline-gut-diversity/probiotic-responders-baseline-gut-diversity-plate-ar.webp"
-  plateLines: "أولاً — الخلايا الميتة نفسها، وأمعاء اثنتان · ثم — الأمعاء المزدحمة لا مكان فيها · النتيجة — وحدها الأمعاء المتناثرة تغيّرت"
-  hero: "/assets/img/mbf/articles/probiotic-responders-baseline-gut-diversity/probiotic-responders-baseline-gut-diversity-hero.webp"
-  heroAlt: "رسم توضيحي: الخلايا العصوية الميتة نفسها ترقد بلا استعمال فوق مجتمع أمعاء مزدحم، لكنها تستقر في فجوات مفتوحة من مجتمع متناثر، حيث يظهر سكان جدد وقطيرات صغيرة"
+  previewAlt: "رسم توضيحي لأشكال ميكروبية عصوية ومستديرة بين ألياف على خلفية فاتحة."
 referral:
   product: ""
   mayaLog: ""

@@ -53,16 +53,9 @@ sources:
     doi: "10.1016/j.cell.2018.08.041"
     pmid: "30193112"
 images:
-  card: "/assets/img/mbf/articles/probiotic-responders-baseline-gut-diversity/probiotic-responders-baseline-gut-diversity-card-th.webp"
-  cardLine: "ทำไมได้ผลกับเธอ แต่ไม่ได้ผลกับคุณ?"
-  cardAlt: "ทำไมได้ผลกับเธอ แต่ไม่ได้ผลกับคุณ? — ชายคนหนึ่งนั่งรออยู่บนม้านั่งในร้านซักผ้าในแสงสายที่เรียบแบน"
-  og: "/assets/img/mbf/articles/probiotic-responders-baseline-gut-diversity/probiotic-responders-baseline-gut-diversity-og-th.jpg"
+  og: "/assets/img/mbf/articles/probiotic-responders-baseline-gut-diversity/probiotic-responders-baseline-gut-diversity-og.jpg"
   preview: "/assets/img/mbf/articles/probiotic-responders-baseline-gut-diversity/probiotic-responders-baseline-gut-diversity-preview.webp"
-  previewAlt: "ภาพประกอบ: เซลล์รูปแท่งที่ถูกฆ่าด้วยความร้อนไม่กี่ตัวนอนนิ่งอยู่ในช่องว่างของชุมชนจุลินทรีย์ลำไส้ที่เบาบาง ท่ามกลางเศษใยอาหาร"
-  plate: "/assets/img/mbf/articles/probiotic-responders-baseline-gut-diversity/probiotic-responders-baseline-gut-diversity-plate-th.webp"
-  plateLines: "ก่อนอื่น — เซลล์ที่ตายแล้วชุดเดียวกัน สองลำไส้ · จากนั้น — ลำไส้ที่แน่นขนัดไม่เหลือที่ว่าง · ผลลัพธ์ — มีเพียงลำไส้ที่เบาบางที่เปลี่ยนไป"
-  hero: "/assets/img/mbf/articles/probiotic-responders-baseline-gut-diversity/probiotic-responders-baseline-gut-diversity-hero.webp"
-  heroAlt: "ภาพประกอบ: เซลล์รูปแท่งที่ตายแล้วชุดเดียวกันนอนอยู่เฉย ๆ บนชุมชนจุลินทรีย์ลำไส้ที่แน่นขนัด แต่กลับลงหลักในช่องว่างของชุมชนที่เบาบาง ซึ่งมีผู้อาศัยใหม่และหยดเล็ก ๆ ปรากฏขึ้น"
+  previewAlt: "ภาพวาดแสดงจุลินทรีย์รูปแท่งและรูปกลมท่ามกลางเส้นใยบนพื้นหลังสีอ่อน"
 referral:
   product: ""
   mayaLog: ""

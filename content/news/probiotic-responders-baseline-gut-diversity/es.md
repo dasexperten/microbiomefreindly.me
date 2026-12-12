@@ -53,16 +53,9 @@ sources:
     doi: "10.1016/j.cell.2018.08.041"
     pmid: "30193112"
 images:
-  card: "/assets/img/mbf/articles/probiotic-responders-baseline-gut-diversity/probiotic-responders-baseline-gut-diversity-card-es.webp"
-  cardLine: "¿Por qué a ella sí?"
-  cardAlt: "¿Por qué a ella sí? — un hombre espera en la banca de una lavandería con la luz plana de media mañana"
-  og: "/assets/img/mbf/articles/probiotic-responders-baseline-gut-diversity/probiotic-responders-baseline-gut-diversity-og-es.jpg"
+  og: "/assets/img/mbf/articles/probiotic-responders-baseline-gut-diversity/probiotic-responders-baseline-gut-diversity-og.jpg"
   preview: "/assets/img/mbf/articles/probiotic-responders-baseline-gut-diversity/probiotic-responders-baseline-gut-diversity-preview.webp"
-  previewAlt: "Ilustración: unas pocas células en bastón, muertas por calor y quietas, en los huecos abiertos de una comunidad intestinal pobre, entre restos de fibra"
-  plate: "/assets/img/mbf/articles/probiotic-responders-baseline-gut-diversity/probiotic-responders-baseline-gut-diversity-plate-es.webp"
-  plateLines: "Primero — las mismas células muertas, dos intestinos · Luego — en el intestino lleno no queda lugar · Resultado — solo cambió el intestino pobre"
-  hero: "/assets/img/mbf/articles/probiotic-responders-baseline-gut-diversity/probiotic-responders-baseline-gut-diversity-hero.webp"
-  heroAlt: "Ilustración: las mismas células muertas quedan sin uso sobre una comunidad intestinal densa, pero se acomodan en los huecos de una pobre, donde aparecen nuevos habitantes y gotitas"
+  previewAlt: "Ilustración de formas microbianas alargadas y redondeadas entre fibras sobre un fondo claro."
 referral:
   product: ""
   mayaLog: ""

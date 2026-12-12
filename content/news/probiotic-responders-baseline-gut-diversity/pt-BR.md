@@ -53,16 +53,9 @@ sources:
     doi: "10.1016/j.cell.2018.08.041"
     pmid: "30193112"
 images:
-  card: "/assets/img/mbf/articles/probiotic-responders-baseline-gut-diversity/probiotic-responders-baseline-gut-diversity-card-pt-br.webp"
-  cardLine: "Por que só nela funcionou?"
-  cardAlt: "Por que só nela funcionou? — um homem espera no banco de uma lavanderia na luz chapada do fim da manhã"
-  og: "/assets/img/mbf/articles/probiotic-responders-baseline-gut-diversity/probiotic-responders-baseline-gut-diversity-og-pt-br.jpg"
+  og: "/assets/img/mbf/articles/probiotic-responders-baseline-gut-diversity/probiotic-responders-baseline-gut-diversity-og.jpg"
   preview: "/assets/img/mbf/articles/probiotic-responders-baseline-gut-diversity/probiotic-responders-baseline-gut-diversity-preview.webp"
-  previewAlt: "Ilustração: algumas células em bastonete, paradas e mortas pelo calor, deitadas nos vãos abertos de uma comunidade intestinal rala, entre fragmentos de fibra"
-  plate: "/assets/img/mbf/articles/probiotic-responders-baseline-gut-diversity/probiotic-responders-baseline-gut-diversity-plate-pt-br.webp"
-  plateLines: "Primeiro — as mesmas células mortas, dois intestinos · Depois — o intestino lotado não tem mais lugar · Resultado — só o intestino ralo mudou"
-  hero: "/assets/img/mbf/articles/probiotic-responders-baseline-gut-diversity/probiotic-responders-baseline-gut-diversity-hero.webp"
-  heroAlt: "Ilustração: as mesmas células mortas em bastonete ficam sem uso numa comunidade intestinal lotada, mas se acomodam nos vãos abertos de uma rala, onde surgem novos moradores e gotículas pequenas"
+  previewAlt: "Ilustração de formas microbianas alongadas e arredondadas entre fibras sobre um fundo claro."
 referral:
   product: ""
   mayaLog: ""

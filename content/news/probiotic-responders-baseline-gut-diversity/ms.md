@@ -53,16 +53,9 @@ sources:
     doi: "10.1016/j.cell.2018.08.041"
     pmid: "30193112"
 images:
-  card: "/assets/img/mbf/articles/probiotic-responders-baseline-gut-diversity/probiotic-responders-baseline-gut-diversity-card-ms.webp"
-  cardLine: "Kenapa dia, bukan anda?"
-  cardAlt: "Kenapa dia, bukan anda? — seorang lelaki menunggu di bangku kedai dobi dalam cahaya rata hujung pagi"
-  og: "/assets/img/mbf/articles/probiotic-responders-baseline-gut-diversity/probiotic-responders-baseline-gut-diversity-og-ms.jpg"
+  og: "/assets/img/mbf/articles/probiotic-responders-baseline-gut-diversity/probiotic-responders-baseline-gut-diversity-og.jpg"
   preview: "/assets/img/mbf/articles/probiotic-responders-baseline-gut-diversity/probiotic-responders-baseline-gut-diversity-preview.webp"
-  previewAlt: "Ilustrasi: beberapa sel rod yang diam dan mati haba terbaring dalam ruang lapang satu komuniti usus yang jarang, antara serpihan serat"
-  plate: "/assets/img/mbf/articles/probiotic-responders-baseline-gut-diversity/probiotic-responders-baseline-gut-diversity-plate-ms.webp"
-  plateLines: "Mula-mula — sel mati yang sama, dua usus · Kemudian — usus yang padat tiada ruang lagi · Hasilnya — hanya usus yang jarang berubah"
-  hero: "/assets/img/mbf/articles/probiotic-responders-baseline-gut-diversity/probiotic-responders-baseline-gut-diversity-hero.webp"
-  heroAlt: "Ilustrasi: sel rod mati yang sama terbaring tanpa guna pada komuniti usus yang padat, tetapi menetap dalam ruang lapang komuniti yang jarang, tempat penghuni baharu dan titisan kecil muncul"
+  previewAlt: "Ilustrasi bentuk mikrob seperti batang dan bulatan di antara serat pada latar berwarna cerah."
 referral:
   product: ""
   mayaLog: ""

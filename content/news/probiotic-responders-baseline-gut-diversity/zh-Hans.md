@@ -53,16 +53,9 @@ sources:
     doi: "10.1016/j.cell.2018.08.041"
     pmid: "30193112"
 images:
-  card: "/assets/img/mbf/articles/probiotic-responders-baseline-gut-diversity/probiotic-responders-baseline-gut-diversity-card-zh-hans.webp"
-  cardLine: "为什么是她，不是你？"
-  cardAlt: "为什么是她，不是你？ — 一个男人在上午平淡的光线里坐在自助洗衣店的长椅上等着"
-  og: "/assets/img/mbf/articles/probiotic-responders-baseline-gut-diversity/probiotic-responders-baseline-gut-diversity-og-zh-hans.jpg"
+  og: "/assets/img/mbf/articles/probiotic-responders-baseline-gut-diversity/probiotic-responders-baseline-gut-diversity-og.jpg"
   preview: "/assets/img/mbf/articles/probiotic-responders-baseline-gut-diversity/probiotic-responders-baseline-gut-diversity-preview.webp"
-  previewAlt: "插画：几个静止的热灭活杆状细胞躺在一个稀疏肠道群落的空隙里，周围散着纤维碎片"
-  plate: "/assets/img/mbf/articles/probiotic-responders-baseline-gut-diversity/probiotic-responders-baseline-gut-diversity-plate-zh-hans.webp"
-  plateLines: "首先 — 同样的死细胞，两副肠道 · 接着 — 拥挤的那副已经没有位置 · 结果 — 只有稀疏的那副变了"
-  hero: "/assets/img/mbf/articles/probiotic-responders-baseline-gut-diversity/probiotic-responders-baseline-gut-diversity-hero.webp"
-  heroAlt: "插画：同样的死杆菌细胞在拥挤的肠道群落上无人理会，却在稀疏的那个群落里落进空隙，那里冒出新的住户和细小的液滴"
+  previewAlt: "插画：浅色背景上，纤维之间可见杆状和圆形的微生物形态。"
 referral:
   product: ""
   mayaLog: ""

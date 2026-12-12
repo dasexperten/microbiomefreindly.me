@@ -1,5 +1,8 @@
 # Image brief — probiotic-responders-baseline-gut-diversity
 
+<!-- curated-image-block -->
+Use the existing neutral macro preview once in each article and on listing cards, with its shared text-free OG crop. The trial did not establish a mechanism of colonisation or predict individual response. This decision supersedes the historical production brief below.
+
 As of: 2026-09-02
 From: Magnus Larsen → Marika Nowicka (slot and focus) → Otto (hero) · Lisa (preview)
 Slots: card preview (3:2) + article hero (16:9), per Marika's BRAND_SLOT_BRIEF. Two masters, two worlds — the hero is never a wider crop of the preview.

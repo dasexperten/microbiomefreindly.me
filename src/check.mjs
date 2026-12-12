@@ -112,6 +112,11 @@ if (existsSync(join(DIST, 'build-manifest.json'))) {
     ['routine/fermented-foods-what-they-do.html', ['en', 110]],
     ['ru/routine/fermented-foods-what-they-do.html', ['ru', 96]],
   ]);
+  const audioPages = new Map([
+    ['news/probiotic-responders-baseline-gut-diversity.html', 'en'],
+    ['ru/news/probiotic-responders-baseline-gut-diversity.html', 'ru'],
+  ]);
+  for (const file of audioPages.keys()) if (!existsSync(join(DIST, file))) fail(file, 'audio page missing');
   for (const file of filmPages.keys()) if (!existsSync(join(DIST, file))) fail(file, 'film page missing');
   for (const p of walk(DIST)) {
     const html = readFileSync(p, 'utf8'); const rel = p.slice(DIST.length + 1).replace(/\\/g, '/');
@@ -121,9 +126,11 @@ if (existsSync(join(DIST, 'build-manifest.json'))) {
     if (canon && og && canon !== og) fail(rel, 'canonical != og:url');
     const nodes = [];
     const videos = [];
+    let audioCount = 0;
     for (const j of html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)) {
       try {
         nodes.push(JSON.parse(j[1], (_, value) => {
+          if (value?.['@type'] === 'AudioObject') audioCount++;
           if (value?.['@type'] === 'VideoObject') videos.push(value);
           return value;
         }));
@@ -139,6 +146,23 @@ if (existsSync(join(DIST, 'build-manifest.json'))) {
       if (publisher?.['@type'] !== 'Organization' || publisher['@id'] !== 'https://microbiomefriendly.me/#organization'
           || publisher.url !== 'https://formulas.microbiomefriendly.me'
           || !publisher.sameAs?.includes('https://www.youtube.com/@MicrobiomeFriendlyMe')) fail(rel, 'publisher identity missing or inconsistent');
+    }
+    const audioLang = audioPages.get(rel);
+    if (audioCount !== Number(Boolean(audioLang)) || /<audio\b/.test(html) !== Boolean(audioLang)) fail(rel, 'unexpected audio coverage');
+    if (audioLang) {
+      const $ = parseHtml(html);
+      const player = $('#audio audio');
+      const audio = article?.audio;
+      const path = `/media/baseline-diversity/${audioLang}.m4a`;
+      const text = readFileSync(join(CONTENT, 'news/probiotic-responders-baseline-gut-diversity', audioLang + '.speech.md'), 'utf8').trim();
+      const parts = $('#audio details p').map((_, el) => $(el).text()).get().join('\n\n');
+      if (player.length !== 1 || !player.is('[controls][preload="none"]:not([autoplay])')
+          || !$('#audio-title').text() || player.attr('aria-labelledby') !== 'audio-title'
+          || player.find('source[type="audio/mp4"]').attr('src') !== path || !existsSync(join(DIST, path))
+          || audio?.['@type'] !== 'AudioObject' || audio.inLanguage !== audioLang
+          || audio.contentUrl !== new URL(path, canon).href || audio['@id'] !== canon + '#audio'
+          || audio.encodingFormat !== 'audio/mp4' || !/^PT[\d.]+S$/.test(audio.duration)
+          || audio.transcript !== text || parts !== text) fail(rel, 'audio player, transcript or metadata mismatch');
     }
     if (videos.length !== Number(filmPages.has(rel))) fail(rel, 'unexpected number of VideoObject entries');
     if (filmPages.has(rel)) {

@@ -53,16 +53,9 @@ sources:
     doi: "10.1016/j.cell.2018.08.041"
     pmid: "30193112"
 images:
-  card: "/assets/img/mbf/articles/probiotic-responders-baseline-gut-diversity/probiotic-responders-baseline-gut-diversity-card-tr.webp"
-  cardLine: "Neden onda oldu, sizde olmadı?"
-  cardAlt: "Neden onda oldu, sizde olmadı? — bir adam öğleye doğru düz ışıkta çamaşırhanenin sırasında bekliyor"
-  og: "/assets/img/mbf/articles/probiotic-responders-baseline-gut-diversity/probiotic-responders-baseline-gut-diversity-og-tr.jpg"
+  og: "/assets/img/mbf/articles/probiotic-responders-baseline-gut-diversity/probiotic-responders-baseline-gut-diversity-og.jpg"
   preview: "/assets/img/mbf/articles/probiotic-responders-baseline-gut-diversity/probiotic-responders-baseline-gut-diversity-preview.webp"
-  previewAlt: "Çizim: seyrek bir bağırsak topluluğunun açık boşluklarında, lif parçaları arasında yatan birkaç hareketsiz, ısıyla öldürülmüş çubuk hücre"
-  plate: "/assets/img/mbf/articles/probiotic-responders-baseline-gut-diversity/probiotic-responders-baseline-gut-diversity-plate-tr.webp"
-  plateLines: "Önce — aynı ölü hücreler, iki bağırsak · Sonra — kalabalık bağırsakta yer kalmamıştır · Sonuç — yalnızca seyrek bağırsak değişti"
-  hero: "/assets/img/mbf/articles/probiotic-responders-baseline-gut-diversity/probiotic-responders-baseline-gut-diversity-hero.webp"
-  heroAlt: "Çizim: aynı ölü çubuk hücreler kalabalık bir bağırsak topluluğunda kullanılmadan duruyor, seyrek olanın açık boşluklarına ise yerleşiyor; orada yeni sakinler ve küçük damlacıklar beliriyor"
+  previewAlt: "Açık renkli bir zemin üzerinde lifler arasında çubuk biçimli ve yuvarlak mikrobiyal şekillerin çizimi."
 referral:
   product: ""
   mayaLog: ""

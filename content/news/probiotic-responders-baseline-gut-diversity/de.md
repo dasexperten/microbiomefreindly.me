@@ -53,16 +53,9 @@ sources:
     doi: "10.1016/j.cell.2018.08.041"
     pmid: "30193112"
 images:
-  card: "/assets/img/mbf/articles/probiotic-responders-baseline-gut-diversity/probiotic-responders-baseline-gut-diversity-card-de.webp"
-  cardLine: "Bei wem wirkt es überhaupt?"
-  cardAlt: "Bei wem wirkt es überhaupt? — ein Mann wartet auf der Bank eines Waschsalons im flachen Licht des späten Vormittags"
-  og: "/assets/img/mbf/articles/probiotic-responders-baseline-gut-diversity/probiotic-responders-baseline-gut-diversity-og-de.jpg"
+  og: "/assets/img/mbf/articles/probiotic-responders-baseline-gut-diversity/probiotic-responders-baseline-gut-diversity-og.jpg"
   preview: "/assets/img/mbf/articles/probiotic-responders-baseline-gut-diversity/probiotic-responders-baseline-gut-diversity-preview.webp"
-  previewAlt: "Illustration: einige reglose, hitzeabgetötete Stäbchenzellen liegen in freien Lücken einer artenarmen Darmgemeinschaft zwischen Faserresten"
-  plate: "/assets/img/mbf/articles/probiotic-responders-baseline-gut-diversity/probiotic-responders-baseline-gut-diversity-plate-de.webp"
-  plateLines: "Zuerst — dieselben toten Zellen, zwei Därme · Dann — im dichten Darm ist kein Platz · Ergebnis — nur der artenarme Darm bewegte sich"
-  hero: "/assets/img/mbf/articles/probiotic-responders-baseline-gut-diversity/probiotic-responders-baseline-gut-diversity-hero.webp"
-  heroAlt: "Illustration: dieselben toten Stäbchenzellen liegen ungenutzt auf einer dichten Darmgemeinschaft, setzen sich aber in die freien Lücken einer artenarmen, wo neue Bewohner und kleine Tröpfchen erscheinen"
+  previewAlt: "Illustration stäbchenförmiger und rundlicher Mikroben zwischen Fasern vor hellem Hintergrund."
 referral:
   product: ""
   mayaLog: ""

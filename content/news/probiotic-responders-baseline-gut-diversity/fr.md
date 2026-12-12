@@ -53,16 +53,9 @@ sources:
     doi: "10.1016/j.cell.2018.08.041"
     pmid: "30193112"
 images:
-  card: "/assets/img/mbf/articles/probiotic-responders-baseline-gut-diversity/probiotic-responders-baseline-gut-diversity-card-fr.webp"
-  cardLine: "Pourquoi elle et pas vous ?"
-  cardAlt: "Pourquoi elle et pas vous ? — un homme attend sur le banc d'une laverie dans la lumière plate de la matinée"
-  og: "/assets/img/mbf/articles/probiotic-responders-baseline-gut-diversity/probiotic-responders-baseline-gut-diversity-og-fr.jpg"
+  og: "/assets/img/mbf/articles/probiotic-responders-baseline-gut-diversity/probiotic-responders-baseline-gut-diversity-og.jpg"
   preview: "/assets/img/mbf/articles/probiotic-responders-baseline-gut-diversity/probiotic-responders-baseline-gut-diversity-preview.webp"
-  previewAlt: "Illustration : quelques cellules en bâtonnets, immobiles et tuées par la chaleur, dans les vides d'une communauté intestinale clairsemée, parmi des fragments de fibres"
-  plate: "/assets/img/mbf/articles/probiotic-responders-baseline-gut-diversity/probiotic-responders-baseline-gut-diversity-plate-fr.webp"
-  plateLines: "D'abord — les mêmes cellules mortes, deux intestins · Ensuite — un intestin dense n'a plus de place · Résultat — seul l'intestin clairsemé a changé"
-  hero: "/assets/img/mbf/articles/probiotic-responders-baseline-gut-diversity/probiotic-responders-baseline-gut-diversity-hero.webp"
-  heroAlt: "Illustration : les mêmes cellules mortes restent inutilisées sur une communauté intestinale dense, mais se logent dans les vides d'une communauté clairsemée, où apparaissent de nouveaux habitants et de petites gouttelettes"
+  previewAlt: "Illustration de formes microbiennes en bâtonnets ou arrondies parmi des fibres sur fond clair."
 referral:
   product: ""
   mayaLog: ""

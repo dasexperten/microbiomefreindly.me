@@ -53,16 +53,9 @@ sources:
     doi: "10.1016/j.cell.2018.08.041"
     pmid: "30193112"
 images:
-  card: "/assets/img/mbf/articles/probiotic-responders-baseline-gut-diversity/probiotic-responders-baseline-gut-diversity-card-vi.webp"
-  cardLine: "Sao cô ấy được, bạn không?"
-  cardAlt: "Sao cô ấy được, bạn không? — một người đàn ông ngồi đợi trên ghế tiệm giặt trong ánh sáng phẳng giữa buổi sáng"
-  og: "/assets/img/mbf/articles/probiotic-responders-baseline-gut-diversity/probiotic-responders-baseline-gut-diversity-og-vi.jpg"
+  og: "/assets/img/mbf/articles/probiotic-responders-baseline-gut-diversity/probiotic-responders-baseline-gut-diversity-og.jpg"
   preview: "/assets/img/mbf/articles/probiotic-responders-baseline-gut-diversity/probiotic-responders-baseline-gut-diversity-preview.webp"
-  previewAlt: "Minh họa: vài tế bào hình que đã đun chết nằm bất động trong những khoảng trống của một cộng đồng ruột thưa thớt, giữa các mảnh chất xơ"
-  plate: "/assets/img/mbf/articles/probiotic-responders-baseline-gut-diversity/probiotic-responders-baseline-gut-diversity-plate-vi.webp"
-  plateLines: "Đầu tiên — cùng những tế bào chết, hai cái ruột · Sau đó — ruột đông đúc không còn chỗ · Kết quả — chỉ cái ruột thưa mới đổi"
-  hero: "/assets/img/mbf/articles/probiotic-responders-baseline-gut-diversity/probiotic-responders-baseline-gut-diversity-hero.webp"
-  heroAlt: "Minh họa: cũng những tế bào que đã chết ấy nằm vô dụng trên một cộng đồng ruột đông đúc, nhưng lại lọt vào các khoảng trống của một cộng đồng thưa, nơi xuất hiện những cư dân mới và những giọt nhỏ"
+  previewAlt: "Hình minh họa các dạng vi sinh vật hình que và hình tròn xen giữa những sợi mảnh trên nền sáng."
 referral:
   product: ""
   mayaLog: ""
