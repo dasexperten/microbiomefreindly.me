@@ -295,6 +295,7 @@ function layout({ lang, title, desc, url, alternates, bodyHtml, jsonld, ogImage,
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&family=Jost:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/css/portal.css?v=${CSS_V}">${type === 'home' && HOME_MEDIA[lang] ? '<link rel="stylesheet" href="/assets/css/home-media.css">' : ''}
+  <script defer src="/assets/js/sticky-header.js"></script>
   ${jsonld.map((j) => `<script type="application/ld+json">${JSON.stringify(j).replaceAll('<', '\\u003c')}</script>`).join('\n  ')}
 </head>
 <body>

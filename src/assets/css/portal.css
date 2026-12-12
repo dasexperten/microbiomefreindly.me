@@ -65,6 +65,9 @@ sup{font-size:.6em;}
 /* 175 % of the original 60 px mark (Owner 2026-09-03), its centre sitting on the header/hero line */
 .hdr__logo{position:relative;display:block;width:130px;height:56px;flex:none;}
 .hdr__logo img{position:absolute;inset-inline-start:0;top:calc(50% - 52.5px + 42px);height:105px;width:auto;max-width:none;filter:drop-shadow(0 5px 14px rgba(31,42,62,.10));}
+@media(min-width:861px){
+  .hdr--scrolled .hdr__logo img{height:72px;top:calc(50% - 36px);filter:none;}
+}
 /* menu titles +30 % (Owner 2026-09-03): 12 px → 15.6 px */
 .hdr__nav{display:flex;gap:30px;font-family:var(--sub);font-weight:600;font-size:15.6px;text-transform:uppercase;letter-spacing:0;}
 :lang(ja) .hdr__nav,:lang(ko) .hdr__nav,:lang(zh-Hans) .hdr__nav,:lang(ar) .hdr__nav,:lang(th) .hdr__nav{text-transform:none;font-size:18px;gap:20px;}
