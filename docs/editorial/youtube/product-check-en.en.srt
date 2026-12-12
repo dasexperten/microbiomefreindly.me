@@ -17,11 +17,11 @@ product
 match the names on its label?
 
 5
-00:00:10,420 --> 00:00:12,140
+00:00:10,400 --> 00:00:12,170
 And did the number of live microbes
 
 6
-00:00:12,140 --> 00:00:13,780
+00:00:12,170 --> 00:00:13,780
 match the amount on the label?
 
 7
