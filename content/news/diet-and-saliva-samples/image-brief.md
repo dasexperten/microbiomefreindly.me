@@ -11,9 +11,9 @@ Lisa selected Keana.jpg from the portal’s [character reference library](https:
 ## Localized wording and alt text
 
 - en card question: Did diet change saliva bacteria?
-- ru card question: Что изменилось в слюне?
+- ru card question: Меняет ли рацион микробиоту слюны?
 - en card alt: Did diet change saliva bacteria? A woman writes in a food diary at breakfast.
-- ru card alt: Что изменилось в слюне? Женщина записывает свой завтрак в дневник питания.
+- ru card alt: Меняет ли рацион микробиоту слюны? Женщина записывает свой завтрак в дневник питания.
 
 ## Inside the article
 
