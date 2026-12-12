@@ -216,8 +216,13 @@ html:has(#film:target,#sourdough-title:target){scroll-behavior:auto;}
 html:has(#audio:target){scroll-behavior:auto;}
 .article-film video{display:block;width:100%;height:auto;aspect-ratio:16/9;background:var(--ink);border-radius:var(--r);}
 .article-film figcaption{margin-top:10px;font-weight:700;}
-.film-transcript,.film-credits{font-size:.9rem;margin-top:6px;}
-.film-transcript summary,.film-credits summary{cursor:pointer;color:var(--teal);}
+.film-chapters{scroll-margin-block-start:var(--film-top,200px);}
+.film-chapters ol{list-style:none;padding:0;}
+.film-chapters a{display:block;padding:8px 0;}
+.film-chapters a[aria-current="time"]{font-weight:700;}
+.film-chapters time{font-variant-numeric:tabular-nums;margin-inline-end:.5em;}
+.film-chapters,.film-transcript,.film-credits{font-size:.9rem;margin-top:6px;}
+.film-chapters summary,.film-transcript summary,.film-credits summary{cursor:pointer;color:var(--teal);}
 .prose .figfig{margin:34px 0;}
 .prose .figworld{aspect-ratio:3/2;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;background:var(--ground-2);}
 .prose .figworld img{width:100%;height:100%;object-fit:cover;}

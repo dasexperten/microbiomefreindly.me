@@ -15,12 +15,6 @@
 
 Todos tomaban dos cápsulas al día. ¿Cómo se compararon tres dosis? La clave estaba en lo que contenía cada cápsula. En un hospital, los investigadores registraron quién tuvo diarrea al tomar antibióticos. En otro ensayo, los niños ya tenían diarrea y el equipo midió cuánto duró.
 
-- 00:00 Dos cápsulas y tres grupos
-- 00:19 Qué miden las UFC
-- 00:30 ¿Quién tuvo diarrea?
-- 01:08 ¿Qué pasó al multiplicar la dosis por cien?
-- 01:46 Dos preguntas sobre la cepa
-
 ## Tiếng Việt
 
 [Phụ đề tiếng Việt](cfu-film-en.vi.srt) · [Ảnh bìa](cfu-poster-vi.jpg) · [Phim có lời thuyết minh tiếng Anh](https://microbiomefriendly.me/vi/myth/more-cfu-means-a-better-probiotic#film)
@@ -28,12 +22,6 @@ Todos tomaban dos cápsulas al día. ¿Cómo se compararon tres dosis? La clave 
 **Men vi sinh có nhiều CFU hơn thì hiệu quả hơn không?**
 
 Mỗi người đều uống hai viên nang mỗi ngày. Vậy làm sao các nhà khoa học so sánh được ba mức liều? Câu trả lời nằm bên trong từng viên nang. Một nghiên cứu theo dõi xem ai bị tiêu chảy khi dùng kháng sinh. Trong nghiên cứu khác, trẻ đã bị tiêu chảy nên nhóm nghiên cứu đo xem tình trạng này kéo dài bao lâu.
-
-- 00:00 Hai viên nang và ba nhóm
-- 00:19 CFU cho biết điều gì?
-- 00:30 Ai bị tiêu chảy?
-- 01:08 Điều gì xảy ra khi tăng liều lên 100 lần?
-- 01:46 Hai câu hỏi về chủng vi khuẩn
 
 ## English narration
 
@@ -60,26 +48,6 @@ Use the 16:9 documentary format. Paragraphs 1, 7, 11 and 12 are questions and co
 
 Keep the two studies separate in the edit. The numbers describe study groups and do not establish an individual dose.
 
-## Chapters for the films and audio
-
-The two edits use the original audio without cuts. The transition starts when the narrator asks about a hundredfold difference.
-
-### English
-
-- 00:00 Two capsules, three groups
-- 00:19 What CFU measures
-- 00:30 Who developed diarrhea?
-- 01:08 Two doses a hundredfold apart
-- 01:46 Two questions to ask about a probiotic
-
-### Русский
-
-- 00:00 Две капсулы и три группы
-- 00:14 Что измеряют в КОЕ
-- 00:22 У кого возникла диарея?
-- 01:02 Дозы с разницей в сто раз
-- 01:33 Два вопроса о пробиотике
-
 ## Footage credits
 
 Illustrative footage under the [Pexels license](https://www.pexels.com/license/). The stock footage does not depict the trials, their products or the laboratory methods used by the investigators.
@@ -87,3 +55,50 @@ Illustrative footage under the [Pexels license](https://www.pexels.com/license/)
 - [Yegor, falling capsules](https://www.pexels.com/video/capsules-dropping-from-above-7507342/)
 - Pavel Danilyuk, [laboratory glassware](https://www.pexels.com/video/test-tubes-with-chemicals-in-a-science-laboratory-8381254/) and [sample mixer](https://www.pexels.com/video/test-tubes-spinning-on-a-machine-8381314/)
 - [Silviu Din, pouring water](https://www.pexels.com/video/water-pouring-in-a-clear-glass-4037575/)
+
+## YouTube chapters
+
+Use the chapter list for the language of the description. The Spanish and Vietnamese lists follow the English soundtrack.
+
+### [English](https://microbiomefriendly.me/watch/probiotic-dose)
+
+```text
+00:00 Two capsules, three groups
+00:19 What CFU measures
+00:30 Who took part in the hospital trial?
+00:41 How many people developed diarrhea?
+01:08 What if the dose increases a hundredfold?
+01:46 Two questions to ask about a probiotic
+```
+
+### [Русский](https://microbiomefriendly.me/ru/watch/probiotic-dose)
+
+```text
+00:00 Две капсулы и три группы
+00:14 Что измеряют в КОЕ
+00:33 У кого возникла диарея
+01:02 Что изменилось при разнице доз в сто раз
+01:33 Два вопроса о пробиотике
+```
+
+### [Español](https://microbiomefriendly.me/es/watch/probiotic-dose)
+
+```text
+00:00 Dos cápsulas y tres grupos
+00:19 Qué miden las UFC
+00:30 ¿Quién participó en el ensayo del hospital?
+00:41 ¿Cuántas personas tuvieron diarrea?
+01:08 ¿Qué pasó al multiplicar la dosis por cien?
+01:46 Dos preguntas sobre la cepa
+```
+
+### [Tiếng Việt](https://microbiomefriendly.me/vi/watch/probiotic-dose)
+
+```text
+00:00 Hai viên nang và ba nhóm
+00:19 CFU cho biết điều gì?
+00:30 Ai tham gia thử nghiệm tại bệnh viện?
+00:41 Bao nhiêu người bị tiêu chảy?
+01:08 Điều gì xảy ra khi tăng liều lên 100 lần?
+01:46 Hai câu hỏi về chủng vi khuẩn
+```
