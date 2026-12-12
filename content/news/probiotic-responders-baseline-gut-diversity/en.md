@@ -1,5 +1,5 @@
 ---
-title: "Same capsule, opposite result: what makes a probiotic work"
+title: "What did gut diversity tell us about weight loss?"
 meta: "Body fat loss did not differ significantly from placebo overall. The group with lower gut diversity at baseline lost more weight with treatment than placebo."
 kicker: "Probiotic responders"
 type: news

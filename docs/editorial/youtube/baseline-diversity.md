@@ -22,6 +22,26 @@
 
 **Левитан:** Теперь это можно проверить в новом исследовании. Позволяет ли разнообразие бактерий заранее понять, кому поможет препарат?
 
+## YouTube Studio
+
+**English title** — Did participants lose more weight or more body fat?
+
+**English description** — In a 12-week trial of a preparation made from heat-killed bacteria, researchers measured both weight and body fat. The trial found no clear difference in fat loss overall. Among participants who started with less diverse gut bacteria, those on the preparation lost more weight than those on placebo. A new trial would need to test whether that finding holds.
+
+Open the website link on @MicrobiomeFriendlyMe. In News, look for “What did gut diversity tell us about weight loss?”
+https://microbiomefriendly.me/news/probiotic-responders-baseline-gut-diversity
+
+Study by Lim and colleagues. https://pubmed.ncbi.nlm.nih.gov/42640624/
+
+**Название** — Что снизилось в исследовании: вес или масса жира?
+
+**Описание** — За 12 недель исследователи не обнаружили убедительной разницы в потере жира между участниками, которые принимали препарат из инактивированных бактерий, и теми, кто получал плацебо. Но в подгруппе с меньшим исходным разнообразием кишечных бактерий вес на препарате снизился сильнее. Этот результат ещё предстоит проверить в новом исследовании.
+
+В профиле @MicrobiomeFriendlyMe откройте «Сайт на русском». В разделе «Новости» найдите статью «Что показало исследование микробиоты и снижения веса?».
+https://microbiomefriendly.me/ru/news/probiotic-responders-baseline-gut-diversity
+
+Исследование Lim и соавторов. https://pubmed.ncbi.nlm.nih.gov/42640624/
+
 ## References
 
 [Lim and colleagues, full study](https://pmc.ncbi.nlm.nih.gov/articles/PMC13523931/) · [English article](https://microbiomefriendly.me/news/probiotic-responders-baseline-gut-diversity) · [Русская статья](https://microbiomefriendly.me/ru/news/probiotic-responders-baseline-gut-diversity)
