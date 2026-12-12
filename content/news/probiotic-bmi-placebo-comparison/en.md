@@ -27,7 +27,7 @@ sources:
     url: "https://doi.org/10.1038/s41522-026-01090-9"
     doi: "10.1038/s41522-026-01090-9"
     pmid: "43149631"
-images: {}
+images: {"card": "/assets/img/mbf/articles/probiotic-bmi-placebo-comparison/probiotic-bmi-placebo-comparison-card-en.webp", "cardLine": "What happened with placebo?", "cardAlt": "A woman reads a page at the kitchen table. What happened with placebo?", "og": "/assets/img/mbf/articles/probiotic-bmi-placebo-comparison/probiotic-bmi-placebo-comparison-og-en.jpg", "preview": "/assets/img/mbf/articles/probiotic-bmi-placebo-comparison/probiotic-bmi-placebo-comparison-preview.webp", "previewAlt": "Close-up of the marked scale of a height-measuring instrument.", "hero": "/assets/img/mbf/articles/probiotic-bmi-placebo-comparison/probiotic-bmi-placebo-comparison-hero.webp", "heroAlt": "A marked visit on one calendar stands beside three visits linked by a cord.", "plate": "/assets/img/mbf/articles/probiotic-bmi-placebo-comparison/probiotic-bmi-placebo-comparison-plate-en.webp", "plateLines": "Month-three comparison · Repeated visits · Multiple comparisons"}
 referral:
   product: ""
   mayaLog: ""
@@ -36,8 +36,8 @@ gates:
   marketolog: "Editorial comparison of three hooks. Chosen for precision: Why one probiotic trial reports two numbers for BMI (5/5). What happened in the placebo group? (4/5, too broad). Can a probiotic change a child’s BMI? (2/5, suggests a treatment answer)."
   segmentCheck: "PASS, 7/8 on first reading in an editorial simulation using the eight fixed profiles, with no respondents recruited. Anna, Sergei, Dima, Svetlana, Mikhail, Larisa and Volodya distinguished the last-visit comparison from the model using all visits. Tamara Ivanovna needed a second pass at the adjusted q value. No superficial or failed retellings. The spoken version reinforces the distinction in its closing lines."
   factCheck: "verified 2026-12-12 against Supplementary Figure 1a, Figure 2b and participant flow"
-  register: "English editorial review complete for article, FAQ and speech. Group-level results are explicit, the two analyses are described separately, and the narration closes in everyday language. Roberta’s EN publication sign-off is pending."
-status: draft
+  register: "Accepted by Roberta Di Maria for publication, article and narration."
+status: published
 ---
 
 Imagine reading that children who took a probiotic saw their body mass index fall. Before you credit the probiotic, you might ask what else happened during those months. In a trial published in August 2026, children in both groups received personalized dietary guidance. Random assignment determined who also received the probiotic and who received a placebo. That made the placebo group the relevant comparison. [s1]

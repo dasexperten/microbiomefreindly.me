@@ -23,12 +23,12 @@ sources:
     name: "Исследование ProSci-246, npj Biofilms and Microbiomes, 2026"
     doi: "10.1038/s41522-026-01090-9"
     url: "https://doi.org/10.1038/s41522-026-01090-9"
-images: {}
+images: {"card": "/assets/img/mbf/articles/probiotic-bmi-placebo-comparison/probiotic-bmi-placebo-comparison-card-ru.webp", "cardLine": "Что показала группа плацебо?", "cardAlt": "Женщина читает лист за кухонным столом. Что показала группа плацебо?", "og": "/assets/img/mbf/articles/probiotic-bmi-placebo-comparison/probiotic-bmi-placebo-comparison-og-ru.jpg", "preview": "/assets/img/mbf/articles/probiotic-bmi-placebo-comparison/probiotic-bmi-placebo-comparison-preview.webp", "previewAlt": "Деления на шкале ростомера крупным планом.", "hero": "/assets/img/mbf/articles/probiotic-bmi-placebo-comparison/probiotic-bmi-placebo-comparison-hero.webp", "heroAlt": "Один отмеченный визит на календаре и три визита, соединённые шнуром.", "plate": "/assets/img/mbf/articles/probiotic-bmi-placebo-comparison/probiotic-bmi-placebo-comparison-plate-ru.webp", "plateLines": "Сравнение через три месяца · Повторные визиты · Множественные сравнения"}
 gates:
   factCheck: "verified 2026-12-12 against Supplementary Figure 1a, Figure 2b and participant flow"
-  register: "Александра Файбе приняла русский текст и версию для озвучки. Заголовок раздела соответствует содержанию, в речи обозначены два разных статистических показателя."
+  register: "Русская статья и озвучка прошли редакторскую приёмку Александры."
   segmentCheck: "PASS с оговоркой. Редакционная симуляция без участия читателей. Для родителя проверено, что обе группы получали советы по питанию. Для слушателя проверено, к какому расчёту относится каждое число. Для читателя, сверяющего источник, указаны обе иллюстрации. По значениям p и q нельзя судить о величине снижения ИМТ; это поясняет FAQ."
-status: draft
+status: published
 ---
 
 В августе 2026 года вышло исследование о детях с ожирением. Все семьи получали индивидуальные рекомендации по питанию. Одной группе детей дополнительно давали пробиотик ProSci-246, другой — плацебо. В анализ трёхмесячного испытания вошли 95 детей. Такое сравнение позволяло проверить, давал ли пробиотик дополнительный эффект при одинаковом подходе к питанию. [s1]
