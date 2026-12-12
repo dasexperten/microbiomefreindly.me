@@ -1,60 +1,60 @@
 1
-00:00:00,000 --> 00:00:04,013
-When researchers say gut bacteria
-recovered after antibiotics,
+00:00:00,000 --> 00:00:03,909
+Researchers say gut bacteria
+recovered after antibiotics.
 
 2
-00:00:04,013 --> 00:00:05,760
-what did they actually see?
+00:00:03,909 --> 00:00:05,760
+What did they actually see?
 
 3
-00:00:05,920 --> 00:00:09,160
-Twelve healthy men gave stool samples
+00:00:05,920 --> 00:00:08,514
+Twelve healthy men gave stool
+samples,
 
 4
-00:00:09,160 --> 00:00:11,380
-before taking three antibiotics for
-four days.
+00:00:08,514 --> 00:00:11,380
+then took three antibiotics for four
+days.
 
 5
-00:00:11,540 --> 00:00:15,160
-The researchers then followed them
-for six months,
+00:00:11,540 --> 00:00:13,863
+For six months, each man’s new
+samples
 
 6
-00:00:15,160 --> 00:00:16,980
-comparing later samples with each
-man's own starting point.
+00:00:13,863 --> 00:00:16,980
+were compared with his own sample
+before treatment.
 
 7
 00:00:17,140 --> 00:00:19,540
-How close did they get?
+How close were the results?
 
 8
-00:00:19,700 --> 00:00:21,220
-After about six weeks,
+00:00:19,700 --> 00:00:21,871
+After about six weeks, the overall
+mix
 
 9
-00:00:21,220 --> 00:00:23,700
-the overall mix of bacteria looked
-much like it had before treatment.
+00:00:21,871 --> 00:00:23,700
+was close to its starting point.
 
 10
-00:00:23,860 --> 00:00:27,420
-But nine species found in all twelve
-men at the start
+00:00:23,860 --> 00:00:27,342
+Nine species were found in all twelve
+men before treatment.
 
 11
-00:00:27,420 --> 00:00:31,060
-were still undetectable in most of
-them at six months.
+00:00:27,342 --> 00:00:31,060
+At six months, they were still
+undetectable in most of the men.
 
 12
-00:00:31,220 --> 00:00:34,580
-So a sample could look familiar
+00:00:31,220 --> 00:00:33,777
+The overall mix could look familiar
 
 13
-00:00:34,580 --> 00:00:37,940
-even while some of its original
-inhabitants were still missing from
-the test.
+00:00:33,777 --> 00:00:37,940
+while some of the original species
+still went undetected.

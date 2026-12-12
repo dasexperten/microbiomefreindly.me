@@ -1,73 +1,54 @@
 1
-00:00:00,000 --> 00:00:01,700
-A headline says children taking
-a probiotic
+00:00:00,000 --> 00:00:02,432
+A headline says children taking a
+probiotic
 
 2
-00:00:01,700 --> 00:00:03,860
-saw their body mass index fall.
+00:00:02,432 --> 00:00:05,600
+saw their body mass index fall. What
+would you ask next?
 
 3
-00:00:03,860 --> 00:00:05,600
-What would you want to know
-next?
+00:00:05,760 --> 00:00:08,480
+What happened in the placebo group?
 
 4
-00:00:05,760 --> 00:00:08,480
-What happened in the placebo
-group?
+00:00:08,640 --> 00:00:11,200
+Both groups got dietary advice.
 
 5
-00:00:08,640 --> 00:00:11,200
-Both groups received dietary
-counseling.
+00:00:11,360 --> 00:00:14,560
+After three months, average BMI had
+fallen in both groups.
 
 6
-00:00:11,360 --> 00:00:13,600
-After three months,
+00:00:14,720 --> 00:00:17,120
+BMI fell more in the probiotic group.
 
 7
-00:00:13,600 --> 00:00:14,560
-average BMI had fallen in both
-groups.
+00:00:17,280 --> 00:00:19,520
+How convincing was the difference?
 
 8
-00:00:14,720 --> 00:00:17,120
-The drop was larger in the
-probiotic group.
+00:00:19,680 --> 00:00:23,663
+A separate model accounted for repeat
+visits by the same children
 
 9
-00:00:17,280 --> 00:00:19,520
-How convincing was the
-difference?
-
-10
-00:00:19,680 --> 00:00:20,880
-A separate model accounted for
-
-11
-00:00:20,880 --> 00:00:22,980
-repeat visits by the same children
-
-12
-00:00:22,980 --> 00:00:25,440
+00:00:23,663 --> 00:00:25,440
 and for multiple comparisons.
 
-13
-00:00:25,600 --> 00:00:28,030
-In that model, the month-three
-difference
+10
+00:00:25,600 --> 00:00:28,290
+In that model, the group difference
+at three months
 
-14
-00:00:28,030 --> 00:00:30,400
+11
+00:00:28,290 --> 00:00:30,400
 fell short of the statistical
 threshold.
 
-15
-00:00:30,560 --> 00:00:32,340
-Whether the probiotic adds a
-benefit
-
-16
-00:00:32,340 --> 00:00:34,080
+12
+00:00:30,560 --> 00:00:34,080
+Whether the probiotic adds a benefit
 is still an open question.
