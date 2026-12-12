@@ -273,8 +273,9 @@ if (existsSync(join(DIST, 'build-manifest.json'))) {
       }
       const route = slug === 'sourdough' ? '/routine/fermented-foods-what-they-do' : '/myth/more-cfu-means-a-better-probiotic';
       const articlePage = parseHtml(readFileSync(join(DIST, prefix + route + '.html'), 'utf8'));
-      const sourceVideo = articlePage('script[type="application/ld+json"]').toArray()
-        .map(el => JSON.parse(articlePage(el).text())).find(obj => obj.video).video;
+      const sourceArticle = articlePage('script[type="application/ld+json"]').toArray()
+        .map(el => JSON.parse(articlePage(el).text())).find(obj => obj.video);
+      const sourceVideo = sourceArticle.video;
       const player = $('main video');
       const chapters = JSON.parse(readFileSync(join(ROOT, 'src/film-chapters.json'), 'utf8'))[slug][lang];
       const links = $('#chapters li a');
@@ -291,6 +292,14 @@ if (existsSync(join(DIST, 'build-manifest.json'))) {
             || clip.url !== canon + '?t=' + start) fail(rel, 'incorrect chapter ' + i);
       }
       const expectedPmids = slug === 'sourdough' ? ['33398112'] : ['20145608', '18813028'];
+      if (v.isBasedOn?.['@id'] !== new URL(prefix + route, man.origin).href ||
+          v.citation?.length !== expectedPmids.length) fail(rel, 'incorrect film source metadata');
+      for (const [i, pmid] of expectedPmids.entries()) {
+        const url = `https://pubmed.ncbi.nlm.nih.gov/${pmid}/`;
+        const ref = sourceArticle.citation.find(item => item.url === url || item.sameAs?.includes(url));
+        if (!ref || JSON.stringify(v.citation?.[i]) !== JSON.stringify(ref))
+          fail(rel, 'film citation differs from article for PMID ' + pmid);
+      }
       const sourceRows = $('main .sources li');
       if (sourceRows.length !== expectedPmids.length || expectedPmids.some(pmid =>
         !sourceRows.has(`a[href="https://pubmed.ncbi.nlm.nih.gov/${pmid}/"]`).length)) fail(rel, 'incorrect film sources');
