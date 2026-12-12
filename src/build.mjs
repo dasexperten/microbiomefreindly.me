@@ -706,7 +706,7 @@ function build() {
   const audioHeaders = ['en', 'ru'].map(lang => `/media/baseline-diversity/${lang}.mp4\n  Content-Type: audio/mp4\n  Cache-Control: public, max-age=3600, must-revalidate`).join('\n\n');
   writeFileSync(join(DIST, '_headers'), `/*\n  X-Content-Type-Options: nosniff\n  X-Frame-Options: SAMEORIGIN\n  Referrer-Policy: strict-origin-when-cross-origin\n  Permissions-Policy: geolocation=(), microphone=(), camera=()\n\n${audioHeaders}\n\n/assets/img/*\n  Cache-Control: public, max-age=31536000, immutable\n\n/assets/flags/*\n  Cache-Control: public, max-age=31536000, immutable\n\n/assets/css/*\n  Cache-Control: public, max-age=0, must-revalidate\n`);
   /* the product site's own pages, moved to formulas. on 2026-09-03 — never a path the portal serves */
-  const BRAND_PATHS = ['products', 'quiz', 'science', 'journal', 'standard', 'strains', 'akkermagic', 'akkermansia', 'glp1', 'faq', 'terms', 'privacy'];
+  const BRAND_PATHS = ['products', 'quiz', 'science', 'journal', 'standard', 'strains', 'akkermagic', 'akkermansia', 'neurobiome', 'glp1', 'faq', 'terms', 'privacy'];
   const brandRedirects = BRAND_PATHS.flatMap(slug => ['', '/ru'].flatMap(prefix => {
     const path = `${prefix}/${slug}`;
     // The formulas site has no Russian GLP-1 article yet.

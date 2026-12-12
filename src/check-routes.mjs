@@ -11,7 +11,7 @@ export function checkRoutes(dist, manifest, locales, files, fail) {
     if (redirects.has(source)) fail('_redirects', 'duplicate source ' + source);
     redirects.set(source, { target, status });
   }
-  const legacySlugs = ['products', 'quiz', 'science', 'journal', 'standard', 'strains', 'akkermagic', 'akkermansia', 'glp1', 'faq', 'terms', 'privacy'];
+  const legacySlugs = ['products', 'quiz', 'science', 'journal', 'standard', 'strains', 'akkermagic', 'akkermansia', 'neurobiome', 'glp1', 'faq', 'terms', 'privacy'];
   for (const slug of legacySlugs) {
     for (const prefix of ['', '/ru']) {
       const path = `${prefix}/${slug}`;
