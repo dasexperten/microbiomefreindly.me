@@ -2,7 +2,7 @@
 
 ## English description
 
-Over three months, average body mass index fell in both groups of a childhood obesity trial. The researchers compared the change in children receiving a probiotic with the change in children receiving a placebo. How much confidence can we place in the difference?
+Children in both groups received dietary counseling, and average BMI fell in both groups over three months. The drop was larger in the probiotic group (p = 0.049). A separate model that tracked the same children across visits and accounted for multiple comparisons put the month-three difference outside the study’s significance threshold (q = 0.058). The added benefit of the probiotic remains uncertain.
 
 Tap @MicrobiomeFriendlyMe, then the website link on our channel. In News, look for “Why one probiotic trial reports two numbers for BMI”.
 
@@ -10,7 +10,7 @@ Tap @MicrobiomeFriendlyMe, then the website link on our channel. In News, look f
 
 ## Что произошло в группе плацебо?
 
-За три месяца средний индекс массы тела снизился в обеих группах. В обеих группах детям давали индивидуальные рекомендации по питанию, а исследователи сравнивали пробиотик с плацебо. Насколько убедительной оказалась разница между группами?
+Дети в обеих группах получили рекомендации по питанию. За три месяца средний ИМТ снизился в обеих группах, причём в группе пробиотика снижение было больше (p = 0,049). Когда исследователи учли повторные измерения у каждого ребёнка и внесли поправку на множественные сравнения, разница между группами на третьем месяце оказалась за порогом статистической значимости (q = 0,058). Дополнительная польза пробиотика остаётся под вопросом.
 
 Нажмите @MicrobiomeFriendlyMe, затем ссылку на сайт в профиле канала. На сайте выберите RU. В разделе «Новости» найдите статью «Пробиотик и плацебо: как сравнивали ИМТ у детей?».
 
