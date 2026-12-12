@@ -106,4 +106,4 @@ And the money: the sponsor was LOTTE Chilsung Beverage, the strain was developed
 
 ## What to take from it
 
-Do not judge a probiotic by your friend. A null average, no difference once everyone is counted together, can hide a minority who responded, and a glowing anecdote can hide a majority who felt nothing. The Seoul trial suggests the dividing line may be how diverse your gut was before you started, how many kinds of bacteria you carried, and points the field toward sorting people by that line before counting rather than averaging over it. What it does not tell you is which half you are in, or that any product on a shelf will do for you what a dead *L. plantarum* did for 24 overweight adults in Korea [s1]. The question is now well posed. The answer is still being collected.
+People in both arms of the lower-diversity subgroup lost weight on average. The difference between those averages tells us little about what will happen to any one person. A further trial could group participants by gut diversity before assigning treatment and test whether the treatment effect differs between those groups. [s1]
