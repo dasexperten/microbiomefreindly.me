@@ -1,6 +1,6 @@
 ---
 title: "Yes, but not all of it: your gut after antibiotics"
-meta: "Twelve healthy men, three last-resort antibiotics, six months of samples: the community came back near baseline in 1.5 months. Nine species did not."
+meta: "After antibiotics, gut bacteria in 12 men neared their starting mix in six weeks. At six months, nine original species were still undetectable in most men."
 kicker: "Ask Magnus"
 type: ask
 topic: gut
