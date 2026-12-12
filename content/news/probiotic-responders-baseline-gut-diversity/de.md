@@ -1,7 +1,7 @@
 ---
 title: "Was sagt die Vielfalt der Darmflora über Gewichtsverlust aus?"
 meta: "Insgesamt kein klarer Unterschied beim Fettverlust. Bei geringerer Vielfalt der Darmflora sank das Gewicht mit dem Präparat stärker als mit Placebo."
-kicker: "Wer anspricht"
+kicker: "Vielfalt der Darmmikrobiota"
 type: news
 topic: gut
 lang: de
@@ -15,13 +15,13 @@ seo:
   pulled: "2026-09-16"
 author: magnus-larsen
 voice: greger
-answer: "An der Artenvielfalt Ihres Darms zu Beginn, legt eine Studie nahe. In einer zwölfwöchigen randomisierten Doppelblindstudie mit 120 übergewichtigen Erwachsenen (Gut Microbes, 2026) veränderte hitzeabgetötetes Lactiplantibacillus plantarum LRCC5282 im Mittel nichts. Nur die Menschen mit der geringsten Artenvielfalt im Darm zu Beginn verloren mehr Gewicht, BMI und Leptin als unter Placebo, ein Befund in einer Untergruppe, keine belegte Wirkung."
+answer: "Von 120 Erwachsenen gingen 101 in die Auswertung ein: 49 erhielten das Präparat, 52 Placebo. Beim Körperfettverlust gab es keinen signifikanten Unterschied. In der Untergruppe mit geringerer Anfangsvielfalt sank das Gewicht mit dem Präparat im Mittel stärker. Individuelle Gewichtsänderungen lassen sich daraus nicht vorhersagen."
 keyFacts:
-  - fact: "Ergebnis der Gesamtgruppe: Das Gewicht fiel unter dem Paraprobiotikum um 1,33 kg gegenüber 0,94 kg unter Placebo, kein bedeutsamer Unterschied, und der per DXA gemessene Körperfettanteil unterschied sich nicht."
+  - fact: "Das Gewicht sank im Mittel um 1,33 kg mit dem Präparat und um 0,94 kg mit Placebo. Weder bei der Gewichtsänderung noch beim primären Endpunkt, der mittels DXA gemessenen Änderung der Körperfettmasse, war der Gruppenunterschied statistisch signifikant."
     source: s1
   - fact: "Untergruppe mit geringer Artenvielfalt: Das Gewicht fiel um 1,98 kg gegenüber 0,95 kg unter Placebo, der BMI um 0,74 gegenüber 0,31 Punkten, das Leptin im Blut um 2,07 gegenüber 0,24 ng/mL."
     source: s1
-  - fact: "Wer bei geringer Artenvielfalt ansprach, hatte in Woche 12 mehr Acetat und Butyrat im Stuhl als beide Placebo-Untergruppen, dazu mehr Christensenellaceae, Faecalibacterium und Alistipes."
+  - fact: "In Woche zwölf waren die Konzentrationen von Acetat und Butyrat im Stuhl in der Präparat-Untergruppe mit geringerer Vielfalt höher als in beiden Placebo-Untergruppen."
     source: s1
   - fact: "Der primäre Endpunkt, das per DXA gemessene Gesamtkörperfett, wurde weder in der Gesamtgruppe noch in einer der beiden Vielfalts-Untergruppen erreicht."
     source: s1
@@ -68,13 +68,13 @@ gates:
 status: published
 ---
 
-Zwei Menschen kaufen dasselbe Probiotikum. Der eine nimmt ein paar Pfund ab und schwört darauf; der andere spürt nichts und legt die ganze Warengruppe unter Kurpfuscherei ab. Beide sagen die Wahrheit, und eine 2026 in *Gut Microbes* erschienene Studie [s1] zeigt, wie das zusammengeht. Es ist die klarste veröffentlichte Antwort, die ich auf die Frage „Warum hat es bei meiner Freundin gewirkt und bei mir nicht?“ gesehen habe.
+Von 120 aufgenommenen Erwachsenen schlossen 101 die Studie wie vorgesehen ab. Davon erhielten 49 das Präparat mit hitzeinaktivierten Bakterien und 52 ein Placebo. [s1]
 
 ## Die Studie, beim Namen genannt
 
 Lim und Kollegen am LOTTE-Forschungszentrum in Seoul nahmen 120 übergewichtige Erwachsene auf [s1], festgelegt als Body-Mass-Index zwischen 25 und 30 [s1], an drei koreanischen Kliniken [s1]. Sie wurden randomisiert und doppelblind über 12 Wochen [s1] auf je einen täglichen Beutel verteilt, der entweder Placebo oder eine hitzeabgetötete Zubereitung von *Lactiplantibacillus plantarum* LRCC5282 enthielt [s1] — eine Art, die früher unter [*Lactobacillus*](/bacteria/lactobacillus/) geführt wurde. Hitzeabgetötet ist das wichtige Wort. Die Zellen wurden 30 Minuten lang bei 90 °C abgetötet [s1], es handelt sich also um ein „Paraprobiotikum“: Nichts daran hängt davon ab, dass lebende Bakterien sich in Ihrem Darm ansiedeln. Der primäre Endpunkt, vor Beginn der Studie festgelegt, war die Veränderung des Gesamtkörperfetts in einer DXA-Messung, einer Röntgenmessung der Körperzusammensetzung [s1].
 
-Über die Gesamtgruppe hinweg lautete die Antwort: nichts. Der Körperfettanteil unterschied sich zwischen den Armen nicht [s1]. Das Gewicht fiel unter dem Paraprobiotikum um 1,33 kg und unter Placebo um 0,94 kg [s1], ein Abstand gut innerhalb des Zufalls. Kein anderes klinisches Maß trennte die Gruppen [s1].
+Das Gewicht sank im Mittel um 1,33 kg mit dem Präparat und um 0,94 kg mit Placebo. Weder bei der Gewichtsänderung noch beim primären Endpunkt, der mittels DXA gemessenen Änderung der Körperfettmasse, war der Gruppenunterschied statistisch signifikant. [s1]
 
 ## Dann teilten sie den Raum
 
@@ -84,11 +84,11 @@ In der Hälfte mit geringer Vielfalt änderte sich das Bild. Das Gewicht fiel un
 
 In der Hälfte mit hoher Vielfalt traten unter demselben Beutel nur vereinzelte Unterschiede ohne erkennbares Muster auf [s1].
 
-## Warum ein voller Darm einen Neuankömmling übergeht
+## Was untersuchten andere Forschungsgruppen?
 
-Der Mechanismus ist eher Ökologie als Biochemie. In einer artenreichen Darmgemeinschaft ist jede Nische besetzt: Die Ballaststoffe sind vergeben, die Schleimschicht ist vergeben, die Gallensäuren werden bereits verarbeitet. Ein Signal von außen, selbst tote bakterielle Zellwände, findet kaum einen freien Platz. Eine ausgedünnte Gemeinschaft hat Raum zum Handeln.
+Bei 292 dänischen Erwachsenen trugen Menschen mit geringem bakteriellem Genreichtum im Darm mehr Körperfett, mehr Insulinresistenz und mehr Entzündung als Menschen mit hohem Genreichtum. [s2]
 
-Das ist kein neuer Gedanke, nur eine neue Prüfung davon. Im Jahr 2013 sequenzierten Le Chatelier und Kollegen die Darmbakterien von 292 dänischen Erwachsenen [s2] und fanden, dass etwa jeder Vierte mit geringem bakteriellem Genreichtum [s2] mehr Körperfett, mehr Insulinresistenz und mehr Entzündung trug als die übrigen und dass die Adipösen unter ihnen über die Zeit stärker zunahmen [s2]. Im Jahr 2018 gaben Zmora und Kollegen gesunden Freiwilligen dasselbe Probiotikum aus 11 Stämmen [s3] und fanden, dass es von Mensch zu Mensch verschieden war, ob es sich in der Darmschleimhaut festsetzte — und dass sich das aus den Merkmalen von Wirt und Mikrobiom vorhersagen ließ, mit denen jeder gestartet war [s3]. Die Studie aus Seoul fügt das fehlende Stück hinzu: ein placebokontrolliertes Ergebnis, aufgeteilt nach diesem Ausgangspunkt.
+Zmora und sein Team untersuchten elf lebende Stämme. Wie sie die Darmschleimhaut besiedelten, war von Mensch zu Mensch verschieden. Lim und das Team verwendeten inaktivierte Zellen. Keine der beiden Studien bestätigte eine Methode zur Vorhersage individueller Gewichtsänderungen. [s3][s1]
 
 ## Was nicht gezeigt wurde
 

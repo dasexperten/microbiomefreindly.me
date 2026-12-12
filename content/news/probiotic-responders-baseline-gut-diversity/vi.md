@@ -1,7 +1,7 @@
 ---
 title: "Độ đa dạng của hệ vi sinh ruột liên quan thế nào đến giảm cân?"
 meta: "Nhìn chung, mức giảm mỡ không khác biệt rõ. Trong nhóm có hệ vi sinh ruột ít đa dạng lúc ban đầu, người dùng chế phẩm giảm cân nhiều hơn nhóm dùng giả dược."
-kicker: "Người đáp ứng men vi sinh"
+kicker: "Độ đa dạng của hệ vi sinh ruột"
 type: news
 topic: gut
 lang: vi
@@ -15,13 +15,13 @@ seo:
   pulled: "2026-09-17 — not reached within the report budget"
 author: magnus-larsen
 voice: greger
-answer: "Là độ đa dạng ruột lúc bạn bắt đầu, theo một nghiên cứu. Trong thử nghiệm ngẫu nhiên mù đôi 12 tuần trên 120 người thừa cân (Gut Microbes, 2026), Lactiplantibacillus plantarum LRCC5282 đun chết không đổi gì tính trung bình. Chỉ người có ruột kém đa dạng nhất mới giảm cân, BMI và leptin nhiều hơn giả dược."
+answer: "Trong 120 người, 101 được phân tích: 49 dùng chế phẩm, 52 dùng giả dược. Mức giảm mỡ không khác biệt có ý nghĩa thống kê. Trong nhóm có độ đa dạng thấp ban đầu, cân nặng trung bình giảm nhiều hơn với chế phẩm. Kết quả chưa dự đoán được cân nặng từng người."
 keyFacts:
-  - fact: "Kết quả cả nhóm: cân nặng giảm 1,33 kg ở nhóm dùng chế phẩm đun chết so với 0,94 kg ở giả dược, không phải khác biệt có ý nghĩa, và mỡ cơ thể đo bằng DXA cũng không khác."
+  - fact: "Cân nặng giảm trung bình 1,33 kg ở nhóm dùng chế phẩm và 0,94 kg ở nhóm giả dược. Hai nhóm không khác biệt có ý nghĩa thống kê về mức thay đổi cân nặng hay về tiêu chí chính là mức thay đổi tổng khối lượng mỡ cơ thể đo bằng DXA."
     source: s1
   - fact: "Nhóm nhỏ ít đa dạng: cân nặng giảm 1,98 kg so với 0,95 kg ở giả dược, BMI giảm 0,74 so với 0,31 điểm, leptin máu giảm 2,07 so với 0,24 ng/mL."
     source: s1
-  - fact: "Những người đáp ứng trong nhóm ít đa dạng có axetat và butyrat trong phân ở tuần 12 cao hơn cả hai nhóm giả dược, cùng với nhiều Christensenellaceae, Faecalibacterium và Alistipes hơn."
+  - fact: "Ở tuần thứ 12, nồng độ axetat và butyrat trong phân ở phân nhóm có độ đa dạng thấp dùng chế phẩm cao hơn cả hai phân nhóm dùng giả dược."
     source: s1
   - fact: "Đích chính, tổng mỡ cơ thể đo bằng DXA, không đạt được ở cả nhóm chung lẫn ở hai nhóm nhỏ chia theo độ đa dạng."
     source: s1
@@ -68,13 +68,13 @@ gates:
 status: published
 ---
 
-Hai người mua cùng một loại men vi sinh. Một người sụt vài cân và thề rằng nó hiệu nghiệm; người kia chẳng thấy gì và xếp cả nhóm sản phẩm ấy vào loại lừa đảo. Cả hai đều đang nói thật, và một thử nghiệm công bố trên *Gut Microbes* năm 2026 [s1] cho thấy vì sao. Đó là câu trả lời rõ ràng nhất tôi từng thấy được công bố cho câu hỏi “vì sao nó hiệu nghiệm với bạn tôi mà không với tôi”.
+Trong 120 người lớn tham gia, 101 người hoàn thành thử nghiệm đúng đề cương. Trong số đó, 49 người dùng chế phẩm chứa vi khuẩn bất hoạt bằng nhiệt, 52 người dùng giả dược. [s1]
 
 ## Thử nghiệm, gọi đúng tên
 
 Lim và cộng sự tại Trung tâm R&D của LOTTE ở Seoul tuyển 120 người lớn thừa cân [s1], định nghĩa là chỉ số khối cơ thể từ 25 đến 30 [s1], tại ba bệnh viện Hàn Quốc [s1]. Họ được phân ngẫu nhiên, mù đôi, dùng 12 tuần [s1] mỗi ngày một gói chứa hoặc giả dược, hoặc một chế phẩm đun chết của *Lactiplantibacillus plantarum* LRCC5282 [s1], một loài trước đây được xếp dưới [*Lactobacillus*](/bacteria/lactobacillus/). “Đun chết” là chữ quan trọng. Các tế bào bị bất hoạt ở 90 °C trong 30 phút [s1], nên đây là một “paraprobiotic”: không gì ở đây phụ thuộc vào việc vi khuẩn sống định cư trong ruột bạn. Đích chính, ấn định trước khi thử nghiệm bắt đầu, là thay đổi tổng mỡ cơ thể trên phim chụp DXA [s1].
 
-Trên cả nhóm, câu trả lời là không có gì. Mỡ cơ thể không khác nhau giữa hai nhánh [s1]. Cân nặng giảm 1,33 kg ở nhóm dùng chế phẩm đun chết và 0,94 kg ở nhóm giả dược [s1], một khoảng cách nằm gọn trong ngẫu nhiên. Không chỉ số lâm sàng nào khác tách được hai nhóm ra [s1].
+Cân nặng giảm trung bình 1,33 kg ở nhóm dùng chế phẩm và 0,94 kg ở nhóm giả dược. Hai nhóm không khác biệt có ý nghĩa thống kê về mức thay đổi cân nặng hay về tiêu chí chính là mức thay đổi tổng khối lượng mỡ cơ thể đo bằng DXA. [s1]
 
 ## Rồi họ chia căn phòng
 
@@ -84,11 +84,11 @@ Sau đó các tác giả quay lại những mẫu phân lấy trước gói đ�
 
 Ở nửa nhiều đa dạng, vẫn gói ấy, chỉ xuất hiện vài khác biệt lẻ tẻ, không thành một khuôn mẫu mạch lạc nào [s1].
 
-## Vì sao một cái ruột đông đúc phớt lờ kẻ mới đến
+## Các nghiên cứu khác tìm hiểu điều gì?
 
-Cơ chế ở đây là sinh thái trước khi là hóa sinh. Một cộng đồng ruột đa dạng thì mọi ngách đều đã có chủ: chất xơ đã có người nhận, lớp chất nhầy đã có người nhận, các axit mật đã đang được xử lý. Một tín hiệu từ bên ngoài, kể cả vách tế bào vi khuẩn đã chết, tìm được rất ít ghế trống. Một cộng đồng đã thưa đi thì còn chỗ để xoay xở.
+Ở 292 người lớn Đan Mạch, những người có độ giàu gen vi khuẩn ruột thấp mang nhiều mỡ hơn, đề kháng insulin nhiều hơn và viêm nhiều hơn so với người có độ giàu gen cao. [s2]
 
-Đây không phải ý tưởng mới, chỉ là một phép thử mới cho nó. Năm 2013, Le Chatelier và cộng sự giải trình tự vi khuẩn ruột của 292 người lớn Đan Mạch [s2] và thấy rằng chừng một phần tư trong số họ, những người có độ giàu gen vi khuẩn thấp [s2], mang nhiều mỡ hơn, đề kháng insulin nhiều hơn và viêm nhiều hơn phần còn lại, và những người béo phì trong số đó tăng cân nhiều hơn theo thời gian [s2]. Năm 2018, Zmora và cộng sự cho các tình nguyện viên khỏe mạnh dùng cùng một loại men vi sinh 11 chủng [s3] và thấy rằng việc nó có bám được vào niêm mạc ruột hay không là chuyện riêng của từng người và dự đoán được từ các đặc điểm của vật chủ cùng hệ vi sinh mà mỗi người khởi đầu [s3]. Thử nghiệm ở Seoul thêm vào mảnh còn thiếu: một kết cục có đối chứng giả dược, được chia theo đúng cái điểm khởi đầu ấy.
+Zmora và cộng sự nghiên cứu 11 chủng vi khuẩn sống. Khả năng các chủng này định cư trên niêm mạc ruột khác nhau giữa các cá nhân. Lim và cộng sự dùng tế bào đã bất hoạt. Cả hai nghiên cứu đều chưa xác lập cách dự đoán thay đổi cân nặng của từng người. [s3][s1]
 
 ## Những gì đã không được chứng minh
 

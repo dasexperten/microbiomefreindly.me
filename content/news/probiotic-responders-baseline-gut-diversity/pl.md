@@ -1,7 +1,7 @@
 ---
 title: "Jak różnorodność mikrobioty wiązała się ze spadkiem masy ciała?"
 meta: "Ogółem nie było wyraźnej różnicy w utracie tłuszczu. W podgrupie o mniej zróżnicowanej mikrobiocie masa ciała spadła bardziej po preparacie niż po placebo."
-kicker: "Kto odpowiada na probiotyk"
+kicker: "Różnorodność mikrobioty"
 type: news
 topic: gut
 lang: pl
@@ -15,13 +15,13 @@ seo:
   pulled: "2026-09-17"
 author: magnus-larsen
 voice: greger
-answer: "Od wyjściowej różnorodności twoich jelit, sugeruje badanie. W 12-tygodniowym badaniu z randomizacją i podwójnie ślepą próbą u 120 dorosłych z nadwagą (Gut Microbes, 2026) zabite ciepłem Lactiplantibacillus plantarum LRCC5282, martwe komórki zamiast żywego probiotyku, średnio nic nie zmieniło. Tylko osoby o najuboższych jelitach straciły więcej masy ciała, BMI i leptyny niż na placebo, wynik w podgrupie, nie dowiedziony efekt."
+answer: "Spośród 120 uczestników analizą objęto 101 osób: 49 otrzymało preparat, a 52 placebo. Spadek masy tkanki tłuszczowej nie różnił się istotnie między grupami. W podgrupie o początkowo mniejszej różnorodności średni spadek masy ciała był większy po preparacie. Nie pozwala to przewidzieć zmiany masy ciała konkretnej osoby."
 keyFacts:
-  - fact: "Wynik całej grupy: masa ciała spadła o 1,33 kg na paraprobiotyku wobec 0,94 kg na placebo, różnica nieistotna, a tkanka tłuszczowa mierzona metodą DXA nie różniła się."
+  - fact: "Masa ciała spadła średnio o 1,33 kg w grupie preparatu i o 0,94 kg w grupie placebo. Różnice między grupami dotyczące zmiany masy ciała oraz głównego punktu końcowego, czyli zmiany całkowitej masy tkanki tłuszczowej mierzonej metodą DXA, nie były istotne statystycznie."
     source: s1
   - fact: "Podgrupa o niskiej różnorodności: masa ciała spadła o 1,98 kg wobec 0,95 kg na placebo, BMI o 0,74 wobec 0,31 punktu, leptyna we krwi o 2,07 wobec 0,24 ng/mL."
     source: s1
-  - fact: "Odpowiadający z niskiej różnorodności mieli w 12. tygodniu więcej octanu i maślanu w kale niż obie podgrupy placebo, a do tego więcej Christensenellaceae, Faecalibacterium i Alistipes."
+  - fact: "W 12. tygodniu stężenia octanu i maślanu w kale były wyższe w podgrupie o mniejszej różnorodności otrzymującej preparat niż w obu podgrupach otrzymujących placebo."
     source: s1
   - fact: "Główny punkt końcowy, całkowita zawartość tkanki tłuszczowej mierzona metodą DXA, nie został osiągnięty ani w całej grupie, ani w żadnej z podgrup różnorodności."
     source: s1
@@ -68,13 +68,13 @@ gates:
 status: published
 ---
 
-Dwie osoby kupują ten sam probiotyk. Jedna zrzuca kilka kilogramów i przysięga na niego; druga nie czuje nic i odkłada całą kategorię do szuflady z oszustwem. Obie mówią prawdę, a badanie opublikowane w *Gut Microbes* w 2026 roku [s1] pokazuje, jak to możliwe. To najprostsza opublikowana odpowiedź, jaką widziałem, na pytanie „dlaczego zadziałało u mojej koleżanki, a u mnie nie”.
+Do badania włączono 120 dorosłych, z których 101 ukończyło je zgodnie z protokołem. Wśród nich 49 osób otrzymywało preparat z bakteriami inaktywowanymi termicznie, a 52 placebo. [s1]
 
 ## Badanie, z nazwy
 
 Lim i współpracownicy z centrum badawczo-rozwojowego LOTTE w Seulu zrekrutowali 120 dorosłych z nadwagą [s1], określoną jako wskaźnik masy ciała między 25 a 30 [s1], w trzech koreańskich szpitalach [s1]. Przydzielono ich losowo, podwójnie ślepo, na 12 tygodni [s1] do jednej saszetki dziennie zawierającej albo placebo, albo zabity ciepłem preparat *Lactiplantibacillus plantarum* LRCC5282 [s1] — gatunku dawniej zaliczanego do [*Lactobacillus*](/bacteria/lactobacillus/). „Zabity ciepłem” to ważne słowo. Komórki unieczynniono w 90 °C przez 30 minut [s1], więc mowa o „paraprobiotyku”: nic tu nie zależy od żywych bakterii zasiedlających twoje jelita. Główny punkt końcowy, ustalony przed rozpoczęciem badania, to zmiana całkowitej zawartości tkanki tłuszczowej w badaniu DXA, rentgenowskim pomiarze składu ciała [s1].
 
-W całej grupie odpowiedź brzmiała: nic. Zawartość tkanki tłuszczowej nie różniła się między ramionami [s1]. Masa ciała spadła o 1,33 kg na paraprobiotyku i o 0,94 kg na placebo [s1] — odstęp mieszczący się spokojnie w przypadku. Żaden inny wskaźnik kliniczny nie rozdzielił grup [s1].
+Masa ciała spadła średnio o 1,33 kg w grupie preparatu i o 0,94 kg w grupie placebo. Różnice między grupami dotyczące zmiany masy ciała oraz głównego punktu końcowego, czyli zmiany całkowitej masy tkanki tłuszczowej mierzonej metodą DXA, nie były istotne statystycznie. [s1]
 
 ## Potem podzielili salę
 
@@ -84,11 +84,11 @@ W połowie o niskiej różnorodności obraz się zmienił. Masa ciała spadła
 
 W połowie o wysokiej różnorodności, na tej samej saszetce, pojawiły się tylko rozproszone różnice, bez spójnego wzorca [s1].
 
-## Dlaczego zatłoczone jelito nie zauważa przybysza
+## Co sprawdzano w innych badaniach?
 
-Mechanizm jest najpierw ekologią, a dopiero potem biochemią. Zróżnicowana społeczność jelitowa ma każdą niszę zajętą: błonnik jest już zamówiony, warstwa śluzu jest zamówiona, kwasy żółciowe są już przetwarzane. Sygnał z zewnątrz, nawet martwe ściany komórek bakteryjnych, znajduje niewiele wolnych miejsc. Przerzedzona społeczność ma miejsce na ruch.
+Wśród 292 dorosłych Duńczyków osoby o niskim bogactwie genów bakteryjnych w jelicie miały więcej tkanki tłuszczowej, więcej insulinooporności i więcej stanu zapalnego niż osoby o wysokim bogactwie. [s2]
 
-To nie jest nowy pomysł, tylko nowy jego test. W 2013 roku Le Chatelier i współpracownicy zsekwencjonowali bakterie jelitowe 292 dorosłych Duńczyków [s2] i stwierdzili, że mniej więcej co czwarty, ten o niskim bogactwie genów bakteryjnych [s2], nosił więcej tkanki tłuszczowej, więcej insulinooporności i więcej stanu zapalnego niż reszta, a otyli spośród nich przybierali z czasem więcej na wadze [s2]. W 2018 roku Zmora i współpracownicy podali zdrowym ochotnikom ten sam probiotyk z 11 szczepów [s3] i stwierdzili, że to, czy przyjmie się on w wyściółce jelita, jest sprawą osobniczą i daje się przewidzieć z cech gospodarza i mikrobioty, z którymi każdy zaczynał [s3]. Badanie z Seulu dokłada brakujący element: wynik kontrolowany placebo, rozdzielony według tego punktu wyjścia.
+Zmora i współpracownicy badali 11 żywych szczepów. Kolonizacja błony śluzowej jelita różniła się między uczestnikami. Lim i współpracownicy użyli inaktywowanych komórek. Żadne z tych badań nie wykazało, jak przewidzieć zmianę masy ciała konkretnej osoby. [s3][s1]
 
 ## Czego nie wykazano
 
