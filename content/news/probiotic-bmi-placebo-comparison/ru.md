@@ -22,6 +22,7 @@ sources:
   - id: s1
     name: "Исследование ProSci-246, npj Biofilms and Microbiomes, 2026"
     doi: "10.1038/s41522-026-01090-9"
+    pmid: "43149631"
     url: "https://doi.org/10.1038/s41522-026-01090-9"
 images: {"card": "/assets/img/mbf/articles/probiotic-bmi-placebo-comparison/probiotic-bmi-placebo-comparison-card-ru.webp", "cardLine": "Что показала группа плацебо?", "cardAlt": "Женщина читает лист за кухонным столом. Что показала группа плацебо?", "og": "/assets/img/mbf/articles/probiotic-bmi-placebo-comparison/probiotic-bmi-placebo-comparison-og-ru.jpg", "preview": "/assets/img/mbf/articles/probiotic-bmi-placebo-comparison/probiotic-bmi-placebo-comparison-preview.webp", "previewAlt": "Деления на шкале ростомера крупным планом.", "hero": "/assets/img/mbf/articles/probiotic-bmi-placebo-comparison/probiotic-bmi-placebo-comparison-hero.webp", "heroAlt": "Один отмеченный визит на календаре и три визита, соединённые шнуром.", "plate": "/assets/img/mbf/articles/probiotic-bmi-placebo-comparison/probiotic-bmi-placebo-comparison-plate-ru.webp", "plateLines": "Сравнение через три месяца · Повторные визиты · Множественные сравнения"}
 gates:

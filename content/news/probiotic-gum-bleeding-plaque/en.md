@@ -24,6 +24,7 @@ sources:
     name: "Babina K. et al., Dentistry Journal, 2024"
     url: "https://doi.org/10.3390/dj12070222"
     doi: "10.3390/dj12070222"
+    pmid: "39057009"
   - id: s2
     name: "Zhang J., Mi N. and Guo M., Folia Microbiologica, 2026"
     url: "https://pubmed.ncbi.nlm.nih.gov/43123234/"
