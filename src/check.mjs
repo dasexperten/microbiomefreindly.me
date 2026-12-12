@@ -180,6 +180,23 @@ if (existsSync(join(DIST, 'build-manifest.json'))) {
       } catch { fail(rel, 'JSON-LD does not parse'); }
     }
     const article = nodes.find(n => ['Article', 'NewsArticle'].includes(n['@type']));
+    const head = parseHtml(html.slice(0, html.indexOf('</head>')));
+    const field = name => head(`meta[property="${name}"],meta[name="${name}"]`).attr('content');
+    for (const key of ['title', 'description', 'image', 'image:alt']) {
+      if (!field('og:' + key) || field('og:' + key) !== field('twitter:' + key))
+        fail(rel, 'missing or inconsistent sharing metadata for ' + key);
+    }
+    const image = field('og:image');
+    if (!image?.startsWith(man.origin + '/') || !existsSync(join(DIST, new URL(image).pathname)))
+      fail(rel, 'missing local share image');
+    const locales = head('meta[property="og:locale"],meta[property="og:locale:alternate"]')
+      .map((_, el) => head(el).attr('content')).get();
+    if (locales.length !== head('link[hreflang]:not([hreflang="x-default"])').length ||
+        new Set(locales).size !== locales.length || locales.some(l => !/^[a-z]{2,3}_[A-Z]{2}$/.test(l)))
+      fail(rel, 'incorrect social locales');
+    if (article && (field('og:type') !== 'article' || !field('article:section') ||
+        field('article:published_time') !== article.datePublished || field('article:modified_time') !== article.dateModified))
+      fail(rel, 'incorrect article sharing metadata');
     const pageType = html.includes('<article class="article">') ? 'article'
       : /^([^/]+\/)?index\.html$/.test(rel) && (rel === 'index.html' || man.liveLangs.includes(rel.split('/')[0])) ? 'WebSite'
       : /^(?:[^/]+\/)?about\.html$/.test(rel) ? 'Person' : null;
