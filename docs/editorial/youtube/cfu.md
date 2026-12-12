@@ -1,5 +1,12 @@
 # Does a higher CFU count mean a better probiotic?
 
+## Documentary masters
+
+| Language | Film, 16:9 | Thumbnail | English captions | Russian captions |
+| --- | --- | --- | --- | --- |
+| English | [2:09](cfu-film-en.mp4) | [Two capsules. Three doses?](cfu-poster-en.jpg) | [SRT](cfu-film-en.en.srt) | [SRT](cfu-film-en.ru.srt) |
+| Русский | [1:55](cfu-film-ru.mp4) | [Две капсулы. Три дозы?](cfu-poster-ru.jpg) | [SRT](cfu-film-ru.en.srt) | [SRT](cfu-film-ru.ru.srt) |
+
 ## English narration
 
 [Listen to the English recording](cfu-full-en.m4a) · [Transcript](../../../content/myth/more-cfu-means-a-better-probiotic/en.speech.md)
@@ -25,22 +32,30 @@ Use the 16:9 documentary format. Paragraphs 1, 7, 11 and 12 are questions and co
 
 Keep the two studies separate in the edit. The numbers describe study groups and do not establish an individual dose.
 
-## Audio chapter timings
+## Chapters for the films and audio
 
-These timings refer to the audio files above. Recheck them after any picture edit.
+The two edits use the original audio without cuts. The transition starts when the narrator asks about a hundredfold difference.
 
 ### English
 
 - 00:00 Two capsules, three groups
 - 00:19 What CFU measures
 - 00:30 Who developed diarrhea?
-- 01:03 Two doses a hundredfold apart
-- 01:46 What to look for on the label
+- 01:08 Two doses a hundredfold apart
+- 01:46 Two questions to ask about a probiotic
 
 ### Русский
 
 - 00:00 Две капсулы и три группы
 - 00:14 Что измеряют в КОЕ
 - 00:22 У кого возникла диарея?
-- 00:58 Дозы с разницей в сто раз
-- 01:33 Что искать на этикетке
+- 01:02 Дозы с разницей в сто раз
+- 01:33 Два вопроса о пробиотике
+
+## Footage credits
+
+Illustrative footage under the [Pexels license](https://www.pexels.com/license/). The stock footage does not depict the trials, their products or the laboratory methods used by the investigators.
+
+- [Yegor, falling capsules](https://www.pexels.com/video/capsules-dropping-from-above-7507342/)
+- Pavel Danilyuk, [laboratory glassware](https://www.pexels.com/video/test-tubes-with-chemicals-in-a-science-laboratory-8381254/) and [sample mixer](https://www.pexels.com/video/test-tubes-spinning-on-a-machine-8381314/)
+- [Silviu Din, pouring water](https://www.pexels.com/video/water-pouring-in-a-clear-glass-4037575/)

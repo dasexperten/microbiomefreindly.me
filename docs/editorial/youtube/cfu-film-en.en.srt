@@ -1,0 +1,163 @@
+1
+00:00:00,300 --> 00:00:03,180
+Two capsules a day.
+
+2
+00:00:03,180 --> 00:00:07,160
+That was the routine for everyone
+in one hospital study.
+
+3
+00:00:07,160 --> 00:00:10,800
+So how did the researchers test
+three different doses?
+
+4
+00:00:11,230 --> 00:00:13,330
+The answer was inside the capsules.
+
+5
+00:00:13,330 --> 00:00:17,430
+Each active capsule contained
+a blend of two bacterial strains.
+
+6
+00:00:17,430 --> 00:00:19,330
+The others were placebos.
+
+7
+00:00:19,510 --> 00:00:25,050
+The researchers measured the dose
+in colony-forming units, or CFU.
+
+8
+00:00:25,050 --> 00:00:27,050
+That count tells us how many colonies
+
+9
+00:00:27,050 --> 00:00:29,990
+can grow under the conditions
+of a lab test.
+
+10
+00:00:30,420 --> 00:00:34,820
+255 adults were taking antibiotics.
+
+11
+00:00:34,820 --> 00:00:37,780
+Researchers randomly assigned them
+to three groups
+
+12
+00:00:37,780 --> 00:00:41,540
+and tracked who developed
+antibiotic-associated diarrhea.
+
+13
+00:00:41,720 --> 00:00:46,760
+With two placebo capsules,
+44.1% developed diarrhea.
+
+14
+00:00:46,760 --> 00:00:49,620
+With one active capsule and one placebo,
+
+15
+00:00:49,620 --> 00:00:52,200
+that figure was 28.2%.
+
+16
+00:00:52,380 --> 00:00:54,820
+With two active capsules,
+
+17
+00:00:54,820 --> 00:01:00,051
+the daily count doubled
+from 50 billion to 100 billion.
+
+18
+00:01:00,051 --> 00:01:03,340
+15.5% developed diarrhea.
+
+19
+00:01:03,770 --> 00:01:08,850
+For that blend, in those patients,
+the higher dose did better.
+
+20
+00:01:08,850 --> 00:01:11,850
+What if the dose went up 100 times?
+
+21
+00:01:12,280 --> 00:01:14,611
+In a different trial in India,
+
+22
+00:01:14,611 --> 00:01:19,080
+559 children already had
+acute watery diarrhea.
+
+23
+00:01:19,080 --> 00:01:22,600
+This time, the question was
+how long it would last.
+
+24
+00:01:22,780 --> 00:01:28,880
+All three groups received a solution
+to replace lost water and salts.
+
+25
+00:01:28,880 --> 00:01:32,460
+Two groups also received
+the same probiotic strain,
+
+26
+00:01:32,460 --> 00:01:35,340
+at doses 100 times apart.
+
+27
+00:01:35,520 --> 00:01:38,300
+Diarrhea ended sooner
+in both probiotic groups
+
+28
+00:01:38,300 --> 00:01:40,980
+than in the group that received
+the solution alone.
+
+29
+00:01:40,980 --> 00:01:42,300
+The researchers found
+
+30
+00:01:42,300 --> 00:01:46,160
+no statistically significant difference
+between the two doses.
+
+31
+00:01:46,590 --> 00:01:50,410
+One study asked who would get diarrhea.
+
+32
+00:01:50,410 --> 00:01:53,790
+The other asked how long it would last.
+
+33
+00:01:53,790 --> 00:01:56,930
+The patients and the bacteria
+were different, too.
+
+34
+00:01:57,360 --> 00:02:01,180
+Next time you see a big number
+on a probiotic label,
+
+35
+00:02:01,180 --> 00:02:03,540
+look for the strain name beside it.
+
+36
+00:02:03,540 --> 00:02:08,190
+Who took that strain in a study,
+and what did the researchers measure?
