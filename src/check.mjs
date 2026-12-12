@@ -9,6 +9,7 @@ import { readFileSync, existsSync, readdirSync, statSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import yaml from 'js-yaml';
+import { load as parseHtml } from 'cheerio/slim';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const CONTENT = join(ROOT, 'content'); const DIST = join(ROOT, 'dist');
@@ -107,13 +108,55 @@ for (const type of ['news', 'bacteria', 'hubs', 'ask', 'myth', 'routine']) {
 if (existsSync(join(DIST, 'build-manifest.json'))) {
   const man = JSON.parse(readFileSync(join(DIST, 'build-manifest.json'), 'utf8'));
   const walk = (d) => readdirSync(d).flatMap((f) => { const p = join(d, f); return statSync(p).isDirectory() ? walk(p) : p.endsWith('.html') ? [p] : []; });
+  const filmPages = new Map([
+    ['routine/fermented-foods-what-they-do.html', ['en', 110]],
+    ['ru/routine/fermented-foods-what-they-do.html', ['ru', 96]],
+  ]);
+  for (const file of filmPages.keys()) if (!existsSync(join(DIST, file))) fail(file, 'film page missing');
   for (const p of walk(DIST)) {
     const html = readFileSync(p, 'utf8'); const rel = p.slice(DIST.length + 1).replace(/\\/g, '/');
     const h1 = (html.match(/<h1\b/g) || []).length; if (h1 !== 1) fail(rel, `${h1} <h1>`);
     if (!/<link rel="canonical" href="[^"]+">/.test(html)) fail(rel, 'no canonical');
     const canon = html.match(/<link rel="canonical" href="([^"]+)">/)?.[1]; const og = html.match(/<meta property="og:url" content="([^"]+)">/)?.[1];
     if (canon && og && canon !== og) fail(rel, 'canonical != og:url');
-    for (const j of html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)) { try { JSON.parse(j[1]); } catch { fail(rel, 'JSON-LD does not parse'); } }
+    const nodes = [];
+    const videos = [];
+    for (const j of html.matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)) {
+      try {
+        nodes.push(JSON.parse(j[1], (_, value) => {
+          if (value?.['@type'] === 'VideoObject') videos.push(value);
+          return value;
+        }));
+      } catch { fail(rel, 'JSON-LD does not parse'); }
+    }
+    const article = nodes.find(n => ['Article', 'NewsArticle'].includes(n['@type']));
+    const pageType = html.includes('<article class="article">') ? 'article'
+      : /^([^/]+\/)?index\.html$/.test(rel) && (rel === 'index.html' || man.liveLangs.includes(rel.split('/')[0])) ? 'WebSite'
+      : /^(?:[^/]+\/)?about\.html$/.test(rel) ? 'Person' : null;
+    if (pageType) {
+      const entity = pageType === 'article' ? article : nodes.find(n => n['@type'] === pageType);
+      const publisher = pageType === 'Person' ? entity?.worksFor : entity?.publisher;
+      if (publisher?.['@type'] !== 'Organization' || publisher['@id'] !== 'https://microbiomefriendly.me/#organization'
+          || publisher.url !== 'https://formulas.microbiomefriendly.me'
+          || !publisher.sameAs?.includes('https://www.youtube.com/@MicrobiomeFriendlyMe')) fail(rel, 'publisher identity missing or inconsistent');
+    }
+    if (videos.length !== Number(filmPages.has(rel))) fail(rel, 'unexpected number of VideoObject entries');
+    if (filmPages.has(rel)) {
+      const [lang, seconds] = filmPages.get(rel);
+      const $ = parseHtml(html);
+      const player = $('#film video');
+      const v = article?.video;
+      const title = $('#sourdough-title').text().split(' · ')[0];
+      const parts = $('.film-transcript p').map((_, el) => $(el).text()).get();
+      const src = player.find('source[type="video/mp4"]').attr('src');
+      const poster = player.attr('poster');
+      if (player.length !== 1 || !src || !poster || !title || !parts.length || v?.['@type'] !== 'VideoObject'
+          || v.name !== title || v.transcript !== parts.join('\n\n') || v.description !== parts[0]
+          || v.contentUrl !== new URL(src, canon).href || v.thumbnailUrl !== new URL(poster, canon).href
+          || v['@id'] !== canon + '#film' || v.inLanguage !== lang || v.uploadDate !== '2026-12-12'
+          || Math.round(Number(/^PT([\d.]+)S$/.exec(v.duration)?.[1])) !== seconds
+          || JSON.stringify(v.publisher) !== JSON.stringify(article.publisher)) fail(rel, 'video metadata does not match the embedded film');
+    }
     const hl = html.match(/hreflang="([^"]+)"/g) || []; const xd = hl.filter((h) => h.includes('x-default')).length;
     if (hl.length && xd !== 1) fail(rel, `x-default count ${xd}`);
     if (/hreflang="(vn|zh)"/.test(html)) fail(rel, 'forbidden hreflang code vn/zh');

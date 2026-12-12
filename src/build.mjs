@@ -20,6 +20,7 @@ import { createHash } from 'node:crypto';
 import { execFileSync } from 'node:child_process';
 import yaml from 'js-yaml';
 import { marked } from 'marked';
+import { load as parseHtml } from 'cheerio/slim';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const CONTENT = join(ROOT, 'content');
@@ -34,6 +35,12 @@ const AUTHOR = {
 };
 /* the product site, moved off the apex when the portal took it (Owner 2026-09-03) */
 const BRAND_SITE = 'https://formulas.microbiomefriendly.me';
+const CHANNEL_URL = 'https://www.youtube.com/@MicrobiomeFriendlyMe';
+const PUBLISHER = {
+  '@type': 'Organization', '@id': 'https://microbiomefriendly.me/#organization',
+  name: BRAND, url: BRAND_SITE, sameAs: [CHANNEL_URL],
+  logo: { '@type': 'ImageObject', url: `${ORIGIN}/assets/img/logo-navy.png` },
+};
 /* the stylesheet's own fingerprint — changes whenever the file changes, never otherwise */
 const CSS_V = createHash('sha1').update(readFileSync(join(ROOT, 'src/assets/css/portal.css'))).digest('hex').slice(0, 10);
 const LOCALES = JSON.parse(readFileSync(join(ROOT, 'src/i18n/locales.json'), 'utf8'));
@@ -152,6 +159,28 @@ function sourdoughTranscript(lang) {
   return `<details class="film-transcript"><summary>${label}</summary>${paragraphs.join('')}</details>`;
 }
 
+// Use the packaged film and rendered caption/transcript as the source of the metadata.
+function sourdoughVideo(body, lang, url) {
+  if (!body.includes('<video')) return;
+  const $ = parseHtml(body);
+  const path = `/media/sourdough/${lang}.mp4`;
+  const source = $('#film video source[type="video/mp4"]').filter((_, el) => $(el).attr('src') === path);
+  if (!source.length) return;
+  const video = source.parent();
+  const name = $(`#${video.attr('aria-labelledby')}`).text().replace(/ · \d+:\d+$/, '');
+  const poster = video.attr('poster');
+  const paragraphs = $('.film-transcript p').map((_, el) => $(el).text()).get();
+  if (!name || !poster || !paragraphs.length) throw new Error(`Incomplete sourdough film on ${url}`);
+  const seconds = Number(execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration',
+    '-of', 'default=nw=1:nk=1', join(DIST, path)], { encoding: 'utf8' }));
+  if (!(seconds > 0)) throw new Error(`Missing film duration on ${url}`);
+  return {
+    '@type': 'VideoObject', '@id': abs(url) + '#film', name, description: paragraphs[0],
+    transcript: paragraphs.join('\n\n'), inLanguage: lang, uploadDate: '2026-12-12',
+    duration: `PT${Number(seconds.toFixed(3))}S`, contentUrl: abs(path), thumbnailUrl: abs(poster), publisher: PUBLISHER,
+  };
+}
+
 function renderBody(md, sources, lang, figs) {
   const ids = (sources || []).map((s) => s.id);
   let html = marked.parse(placeFigures(md, figs));
@@ -253,7 +282,7 @@ function layout({ lang, title, desc, url, alternates, bodyHtml, jsonld, ogImage,
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&family=Jost:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/assets/css/portal.css?v=${CSS_V}">
-  ${jsonld.map((j) => `<script type="application/ld+json">${JSON.stringify(j)}</script>`).join('\n  ')}
+  ${jsonld.map((j) => `<script type="application/ld+json">${JSON.stringify(j).replaceAll('<', '\\u003c')}</script>`).join('\n  ')}
 </head>
 <body>
 <header class="hdr">
@@ -268,7 +297,7 @@ ${bodyHtml}
 </main>
 <footer class="ftr"><div class="wrap">
   <div class="ftr__top">
-    <div><img class="ftr__mark" src="/assets/img/logo-mark@2x.png" alt="${attr(t.siteName)}" width="144" height="120"><p class="brandline">${esc(t.tagline)}.</p><a href="https://www.youtube.com/@MicrobiomeFriendlyMe">Microbiome Friendly · YouTube</a></div>
+    <div><img class="ftr__mark" src="/assets/img/logo-mark@2x.png" alt="${attr(t.siteName)}" width="144" height="120"><p class="brandline">${esc(t.tagline)}.</p><a href="${CHANNEL_URL}">Microbiome Friendly · YouTube</a></div>
     <div><h4>${esc(t.nav.news)}</h4><a href="${typeUrl(lang, 'news')}">${esc(t.allNews)}</a><a href="${typeUrl(lang, 'hubs')}">${esc(t.nav.topics)}</a></div>
     <div><h4>${esc(t.nav.bacteria)}</h4><a href="${typeUrl(lang, 'bacteria')}">${esc(t.allBacteria)}</a><a href="${aboutUrl(lang)}">${esc(t.nav.about)}</a></div>
     <div><h4>${esc(t.brandSite)}</h4><a href="${BRAND_SITE}${lang === 'ru' ? '/ru/' : '/'}" rel="noopener">formulas.microbiomefriendly.me</a><a href="mailto:biome@dasexperten.com">biome@dasexperten.com</a></div>
@@ -359,7 +388,7 @@ function articlePage(lang, c, doc, alternates, clusters) {
     datePublished: fm.date, dateModified: fm.asOf || fm.date, image: images,
     mainEntityOfPage: abs(url),
     author: { '@type': 'Person', name: AUTHOR.name, jobTitle: AUTHOR.role, url: AUTHOR.url, image: AUTHOR.avatar },
-    publisher: { '@type': 'Organization', name: BRAND, url: BRAND_SITE, logo: { '@type': 'ImageObject', url: abs('/assets/img/logo-navy.png') } },
+    publisher: PUBLISHER, video: sourdoughVideo(body, lang, url),
     citation: sources.map((s) => ({ '@type': 'ScholarlyArticle', name: s.name, url: s.url, ...(s.doi ? { sameAs: `https://doi.org/${s.doi}` } : {}) })),
     ...(fm.entity?.latin ? { about: { '@type': 'Thing', name: fm.entity.latin, sameAs: [fm.entity.ncbiTaxId ? `https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=${fm.entity.ncbiTaxId}` : null, fm.entity.wikidata ? `https://www.wikidata.org/wiki/${fm.entity.wikidata}` : null].filter(Boolean) } } : {}),
   }, {
@@ -416,14 +445,14 @@ ${empty && lang !== 'en' ? `<section class="section"><div class="wrap"><p class=
 ${news.length ? `<section class="section"><div class="wrap"><div class="kicker">${esc(t.nav.news)}</div><h2 class="h1">${esc(t.latestNews)}</h2><div class="grid g3" style="margin-top:30px">${news.map((c) => card(lang, c, c.langs[lang])).join('')}</div><p style="margin-top:22px"><a class="more" href="${typeUrl(lang, 'news')}">${esc(t.allNews)} →</a></p></div></section>` : ''}
 ${bact.length ? `<section class="section ivory2"><div class="wrap"><div class="kicker">${esc(t.nav.bacteria)}</div><h2 class="h1">${esc(t.encyclopedia)}</h2><div class="grid g3" style="margin-top:30px">${bact.map((c) => card(lang, c, c.langs[lang])).join('')}</div><p style="margin-top:22px"><a class="more" href="${typeUrl(lang, 'bacteria')}">${esc(t.allBacteria)} →</a></p></div></section>` : ''}
 ${hubs.length ? `<section class="section"><div class="wrap"><div class="kicker">${esc(t.nav.topics)}</div><ul class="topic-list">${hubs.map((tp) => `<li><a href="${pageUrl(lang, 'hubs', tp)}">${esc(t.topicNames[tp])}</a></li>`).join('')}</ul></div></section>` : ''}`;
-  const ld = [{ '@context': 'https://schema.org', '@type': 'WebSite', name: BRAND, url: abs(homeUrl(lang)), inLanguage: LOCALES.meta[lang].html, publisher: { '@type': 'Organization', name: BRAND, url: BRAND_SITE } }];
+  const ld = [{ '@context': 'https://schema.org', '@type': 'WebSite', name: BRAND, url: abs(homeUrl(lang)), inLanguage: LOCALES.meta[lang].html, publisher: PUBLISHER }];
   return layout({ lang, title: `${t.siteName} — ${t.tagline}`, desc: t.aboutText, url: homeUrl(lang), alternates, bodyHtml, jsonld: ld, current: 'home', type: 'home' });
 }
 
 function aboutPage(lang, alternates) {
   const t = UI[lang];
   const bodyHtml = `<section class="section"><div class="wrap wrap--narrow"><div class="kicker">${esc(t.siteName)}</div><h1 class="h1">${esc(t.aboutTitle)}</h1><div class="prose" style="margin-top:22px"><p class="lead">${esc(t.aboutText)}</p><div class="byline" style="margin-top:22px"><img src="${AUTHOR.avatar}" alt="${AUTHOR.name}" width="40" height="40"><span><strong>${AUTHOR.name}</strong> · ${esc(t.authorRole)}</span><a href="mailto:biome@dasexperten.com">biome@dasexperten.com</a></div><p>${esc(t.disclaimer)}</p><p><a href="${BRAND_SITE}" rel="noopener">${esc(t.brandSite)} →</a></p></div></div></section>`;
-  const ld = [{ '@context': 'https://schema.org', '@type': 'Person', name: AUTHOR.name, jobTitle: AUTHOR.role, url: abs(aboutUrl(lang)), image: AUTHOR.avatar, email: 'biome@dasexperten.com', worksFor: { '@type': 'Organization', name: BRAND, url: BRAND_SITE } }];
+  const ld = [{ '@context': 'https://schema.org', '@type': 'Person', name: AUTHOR.name, jobTitle: AUTHOR.role, url: abs(aboutUrl(lang)), image: AUTHOR.avatar, email: 'biome@dasexperten.com', worksFor: PUBLISHER }];
   return layout({ lang, title: `${t.aboutTitle} · ${BRAND}`, desc: t.aboutText, url: aboutUrl(lang), alternates, bodyHtml, jsonld: ld, current: 'about', type: 'about' });
 }
 
