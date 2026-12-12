@@ -10,7 +10,7 @@ date: 2026-09-02
 asOf: 2026-09-02
 author: magnus-larsen
 voice: greger
-answer: "Your starting gut diversity, one study suggests. In a 12-week randomized, double-blind trial of 120 overweight adults (Gut Microbes, 2026), heat-killed Lactiplantibacillus plantarum LRCC5282, dead cells rather than a live probiotic, changed nothing on average. Only people with the least diverse guts at baseline lost more weight, BMI and leptin than placebo, a subgroup finding, not a proven effect."
+answer: "Of 120 adults enrolled, 101 completed the trial per protocol: 49 took the preparation made from heat-killed bacteria and 52 took placebo. The groups did not differ significantly in body fat loss. Among participants with lower gut microbial diversity at the start, the preparation group lost more weight. Whether diversity predicts who benefits needs testing in a new trial."
 keyFacts:
   - fact: "Whole-group result: weight fell 1.33 kg on the paraprobiotic versus 0.94 kg on placebo, not a significant difference, and body fat by DXA did not differ."
     source: s1
