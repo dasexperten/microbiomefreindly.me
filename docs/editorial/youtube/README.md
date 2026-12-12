@@ -22,3 +22,4 @@ Sign in to the channel to review the private playlists. [English Shorts](https:/
 | Gum bleeding and plaque | [English](gum-study-en.mp4) · [Russian](gum-study-ru.mp4) | [English](https://studio.youtube.com/video/uVzTB8n4g9s/edit) · [Russian](https://studio.youtube.com/video/Gl6mSLUMQ-g/edit) |
 | Tongue coating and breath | [English](tongue-coating-en.mp4) · [Russian](tongue-coating-ru.mp4) | [English](https://studio.youtube.com/video/z-5bB9FGl9g/edit) · [Russian](https://studio.youtube.com/video/AEf3sHiO3vw/edit) |
 | What happened in the placebo group? | [English](prosci-en.mp4) · [Russian](prosci-ru.mp4) | Both revised masters await upload after the daily limit resets. [Superseded private English cut](https://studio.youtube.com/video/dNCvbFmaFU0/edit). |
+| Gut recovery after antibiotics | [English](gut-recovery-en.mp4) · [Russian](gut-recovery-ru.mp4) | Both masters await upload. |
