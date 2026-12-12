@@ -334,7 +334,7 @@ function card(lang, c, doc) {
 /* ---------- article page ---------- */
 function baselineAudio(lang, c, doc, url) {
   if (c.type !== 'news' || c.slug !== 'probiotic-responders-baseline-gut-diversity' || !['en', 'ru'].includes(lang)) return;
-  const path = `/media/baseline-diversity/${lang}.m4a`;
+  const path = `/media/baseline-diversity/${lang}.mp4`;
   const target = join(DIST, path);
   mkdirSync(dirname(target), { recursive: true });
   cpSync(join(ROOT, 'docs/editorial/youtube', `baseline-diversity-full-${lang}.m4a`), target);
@@ -609,7 +609,7 @@ function build() {
     mkdirSync(dirname(p), { recursive: true }); writeFileSync(p, lines.join('\n'));
   }
   // Cloudflare Pages headers / redirects
-  writeFileSync(join(DIST, '_headers'), `/*\n  X-Content-Type-Options: nosniff\n  X-Frame-Options: SAMEORIGIN\n  Referrer-Policy: strict-origin-when-cross-origin\n  Permissions-Policy: geolocation=(), microphone=(), camera=()\n\n/media/baseline-diversity/*\n  Content-Type: audio/mp4\n\n/assets/img/*\n  Cache-Control: public, max-age=31536000, immutable\n\n/assets/flags/*\n  Cache-Control: public, max-age=31536000, immutable\n\n/assets/css/*\n  Cache-Control: public, max-age=0, must-revalidate\n`);
+  writeFileSync(join(DIST, '_headers'), `/*\n  X-Content-Type-Options: nosniff\n  X-Frame-Options: SAMEORIGIN\n  Referrer-Policy: strict-origin-when-cross-origin\n  Permissions-Policy: geolocation=(), microphone=(), camera=()\n\n/media/baseline-diversity/*\n  Content-Type: audio/mp4\n  Cache-Control: public, max-age=3600, must-revalidate\n\n/assets/img/*\n  Cache-Control: public, max-age=31536000, immutable\n\n/assets/flags/*\n  Cache-Control: public, max-age=31536000, immutable\n\n/assets/css/*\n  Cache-Control: public, max-age=0, must-revalidate\n`);
   /* the product site's own pages, moved to formulas. on 2026-09-03 — never a path the portal serves */
   const BRAND_PATHS = ['products', 'quiz', 'science', 'journal', 'standard', 'strains', 'akkermagic', 'akkermansia', 'glp1', 'faq', 'terms', 'privacy'];
   const brandRedirects = BRAND_PATHS.flatMap((x) => [

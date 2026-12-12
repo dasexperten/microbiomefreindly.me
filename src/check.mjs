@@ -153,7 +153,7 @@ if (existsSync(join(DIST, 'build-manifest.json'))) {
       const $ = parseHtml(html);
       const player = $('#audio audio');
       const audio = article?.audio;
-      const path = `/media/baseline-diversity/${audioLang}.m4a`;
+      const path = `/media/baseline-diversity/${audioLang}.mp4`;
       const text = readFileSync(join(CONTENT, 'news/probiotic-responders-baseline-gut-diversity', audioLang + '.speech.md'), 'utf8').trim();
       const parts = $('#audio details p').map((_, el) => $(el).text()).get().join('\n\n');
       if (player.length !== 1 || !player.is('[controls][preload="none"]:not([autoplay])')
