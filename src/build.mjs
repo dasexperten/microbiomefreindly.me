@@ -297,8 +297,22 @@ function iconNav(lang, current) {
     .join('')}</nav>`;
 }
 
-function layout({ lang, title, desc, url, alternates, bodyHtml, jsonld, ogImage, ogImageAlt, ogWidth = 1200, ogHeight = 630, current, type, dateMod }) {
+function layout({ lang, title, desc, url, alternates, bodyHtml, jsonld, ogImage, ogImageAlt, ogWidth = 1200, ogHeight = 630, current, type, articleSection }) {
   const t = UI[lang]; const meta = LOCALES.meta[lang];
+  const article = jsonld.find(node => ['Article', 'NewsArticle'].includes(node['@type']));
+  // Open Graph requires language_TERRITORY. Keep hreflang and HTML language-neutral where applicable.
+  const locale = code => {
+    const tag = LOCALES.meta[code].html;
+    return tag.split('-')[0] + '_' + new Intl.Locale(tag).maximize().region;
+  };
+  const brandCard = !ogImage;
+  if (brandCard) {
+    const logo = '/assets/img/mf-logo-square.png';
+    ogImage = abs(logo) + '?v=' + imgV(logo);
+    ogImageAlt = BRAND;
+    ogWidth = 921;
+    ogHeight = 906;
+  }
   const hrefl = alternates.map((a) => `<link rel="alternate" hreflang="${LOCALES.meta[a.lang].html}" href="${abs(a.url)}">`).join('\n  ');
   const xdef = alternates.find((a) => a.lang === LOCALES.default);
   const nav = [['news', typeUrl(lang, 'news')], ['bacteria', typeUrl(lang, 'bacteria')], ['ask', typeUrl(lang, 'ask')], ['myth', typeUrl(lang, 'myth')], ['routine', typeUrl(lang, 'routine')], ['evidence', evidenceUrl(lang)], ['topics', typeUrl(lang, 'hubs')], ['about', aboutUrl(lang)]]
@@ -316,17 +330,25 @@ function layout({ lang, title, desc, url, alternates, bodyHtml, jsonld, ogImage,
   ${hrefl}
   ${xdef ? `<link rel="alternate" hreflang="x-default" href="${abs(xdef.url)}">` : ''}
   <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
-  <meta property="og:type" content="${type === 'watch' ? 'video.other' : type === 'news' ? 'article' : 'website'}">
+  <meta property="og:type" content="${type === 'watch' ? 'video.other' : article ? 'article' : 'website'}">
   <meta property="og:site_name" content="${BRAND}">
   <meta property="og:title" content="${attr(title)}">
   <meta property="og:description" content="${attr(desc)}">
   <meta property="og:url" content="${abs(url)}">
-  <meta property="og:locale" content="${meta.html.replace('-', '_')}">
-  ${ogImage ? `<meta property="og:image" content="${attr(ogImage)}">
+  <meta property="og:locale" content="${locale(lang)}">
+  ${alternates.filter(a => a.lang !== lang).map(a => `<meta property="og:locale:alternate" content="${locale(a.lang)}">`).join('\n  ')}
+  <meta property="og:image" content="${attr(ogImage)}">
   <meta property="og:image:width" content="${ogWidth}">
-  <meta property="og:image:height" content="${ogHeight}">${ogImageAlt ? `
-  <meta property="og:image:alt" content="${attr(ogImageAlt)}">` : ''}` : ''}
-  <meta name="twitter:card" content="${ogImage ? 'summary_large_image' : 'summary'}">
+  <meta property="og:image:height" content="${ogHeight}">
+  <meta property="og:image:alt" content="${attr(ogImageAlt)}">
+  ${article ? `<meta property="article:published_time" content="${attr(article.datePublished)}">
+  <meta property="article:modified_time" content="${attr(article.dateModified)}">
+  <meta property="article:section" content="${attr(articleSection)}">` : ''}
+  <meta name="twitter:card" content="${brandCard ? 'summary' : 'summary_large_image'}">
+  <meta name="twitter:title" content="${attr(title)}">
+  <meta name="twitter:description" content="${attr(desc)}">
+  <meta name="twitter:image" content="${attr(ogImage)}">
+  <meta name="twitter:image:alt" content="${attr(ogImageAlt)}">
   <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -526,7 +548,7 @@ function articlePage(lang, c, doc, alternates, clusters) {
   if ((fm.faq || []).length) ld.push({ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: fm.faq.map((q) => ({ '@type': 'Question', name: q.q, acceptedAnswer: { '@type': 'Answer', text: q.a } })) });
   const ogImage = absImg(fm.images?.og || fm.images?.card || fm.images?.preview || '');
   const titleTag = fm.entity?.latin && !fm.title.includes(fm.entity.latin) ? `${fm.title} · ${BRAND}` : `${fm.title} · ${BRAND}`;
-  return layout({ lang, title: titleTag, desc: fm.meta || fm.answer || '', url, alternates, bodyHtml, jsonld: ld, ogImage, ogImageAlt: fm.images?.cardAlt || fm.images?.previewAlt || '', current: c.type === 'hubs' ? 'topics' : c.type, type: c.type, dateMod: fm.asOf || fm.date });
+  return layout({ lang, title: titleTag, desc: fm.meta || fm.answer || '', url, alternates, bodyHtml, jsonld: ld, ogImage, ogImageAlt: fm.images?.cardAlt || fm.images?.previewAlt || '', current: c.type === 'hubs' ? 'topics' : c.type, type: c.type, articleSection: t.nav[c.type === 'hubs' ? 'topics' : c.type] });
 }
 
 const WATCH_ARTICLES = {
