@@ -143,6 +143,6 @@ Vier Dinge, und keines davon braucht ein Labor.
 
 In welcher Hälfte Sie stecken. Die Studie von 2026 schnitt ihre Gruppen mit einem zusammengesetzten Maß aus fünf Vielfaltsindizes zurecht, innerhalb jedes Behandlungsarms geordnet und am Median dieses Arms getrennt [s1] — eine Grenze, die kein Stuhltest für Verbraucher nachbildet. Und ich kann Ihnen nicht sagen, dass irgendein Produkt aus dem Regal bei Ihnen das tut, was ein totes *L. plantarum* bei zwei Dutzend Erwachsenen in Korea getan hat.
 
-Was ich Ihnen sagen kann: Ein Nullergebnis über eine ganze Gruppe hinweg — überhaupt nichts, was die Leute, die es genommen haben, von denen trennt, die es nicht genommen haben — kann eine Minderheit verbergen, die wirklich angesprochen hat, und eine begeisterte Anekdote kann eine Mehrheit verbergen, die nichts gespürt hat. Ihre Freundin ist ein Datenpunkt. Sie sind auch einer. Keine von Ihnen lügt.
+Das Ergebnis in einer Untergruppe wirft eine Frage für eine neue Studie auf. Aus den Erfahrungen zweier Menschen lässt sich nicht ableiten, wem das Präparat geholfen hat oder warum. [s1]
 
 — Magnus

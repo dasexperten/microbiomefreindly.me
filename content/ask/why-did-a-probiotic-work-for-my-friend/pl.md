@@ -143,6 +143,6 @@ Cztery rzeczy i żadna nie wymaga laboratorium.
 
 W której połowie jesteś. Badanie z 2026 roku podzieliło grupy złożonym wskaźnikiem z pięciu miar różnorodności, uszeregowanych wewnątrz każdego ramienia i przeciętych medianą tego ramienia [s1] — granicy, której nie odtwarza żaden konsumencki test kału. I nie mogę ci powiedzieć, że jakikolwiek produkt z półki zrobi dla ciebie to, co martwy *L. plantarum* zrobił dla dwóch tuzinów dorosłych w Korei.
 
-Mogę ci powiedzieć, że wynik zerowy w całej grupie — nic, co odróżniałoby tych, którzy brali, od tych, którzy nie — może ukrywać mniejszość, która naprawdę odpowiedziała, a promienna anegdota może ukrywać większość, która nie poczuła nic. Twoja koleżanka to jeden punkt danych. Ty też. Żadne z was nie kłamie.
+Wynik w jednej z podgrup nasuwa pytanie, które warto zbadać w kolejnym badaniu. Na podstawie doświadczeń dwóch osób nie można ustalić, komu preparat pomógł ani dlaczego. [s1]
 
 — Magnus

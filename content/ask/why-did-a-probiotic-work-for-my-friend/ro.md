@@ -143,6 +143,6 @@ Patru lucruri, și niciunul nu are nevoie de laborator.
 
 În care jumătate ești. Studiul din 2026 și-a tăiat grupurile folosind un compozit de cinci indici de diversitate, ordonați în interiorul fiecărui braț de tratament și tăiați la mediana acelui braț [s1] — o graniță pe care niciun test de scaun din comerț nu o reproduce. Și nu îți pot spune că vreun produs de pe raft va face pentru tine ce a făcut un *L. plantarum* mort pentru vreo două duzini de adulți din Coreea.
 
-Ce îți pot spune este că un rezultat nul pe un grup întreg — absolut nimic care să despartă oamenii care l-au luat de cei care nu l-au luat — poate ascunde o minoritate care chiar a răspuns, iar o mărturie strălucitoare poate ascunde o majoritate care n-a simțit nimic. Prietena ta este un punct de date. La fel și tu. Niciuna dintre voi nu minte.
+Rezultatul observat într-un subgrup ridică o întrebare pentru un nou studiu. Experiențele a două persoane nu sunt suficiente pentru a stabili cui i-a fost de folos preparatul sau de ce. [s1]
 
 — Magnus

@@ -143,6 +143,6 @@ Bốn thứ, và không thứ nào cần phòng thí nghiệm.
 
 Bạn thuộc nửa nào. Thử nghiệm năm 2026 cắt các nhóm bằng một chỉ số tổng hợp từ năm thước đo đa dạng, xếp hạng trong từng nhánh điều trị rồi chia ở trung vị của nhánh đó [s1] — một ranh giới mà không xét nghiệm phân thương mại nào tái lập được. Và tôi không thể nói với bạn rằng bất kỳ sản phẩm nào trên kệ sẽ làm cho bạn điều mà một *L. plantarum* đã chết làm cho hai chục người lớn ở Hàn Quốc.
 
-Điều tôi nói được với bạn là: một kết quả vô hiệu trên cả nhóm — không gì tách được người dùng khỏi người không dùng — có thể che giấu một thiểu số thật sự đáp ứng, và một lời kể long lanh có thể che giấu một đa số chẳng thấy gì. Bạn của bạn là một điểm dữ liệu. Bạn cũng vậy. Không ai trong hai người nói dối.
+Kết quả ở một nhóm nhỏ gợi ra câu hỏi cần kiểm chứng trong thử nghiệm mới. Chỉ dựa vào trải nghiệm của hai người thì chưa thể biết chế phẩm có lợi cho ai và vì sao. [s1]
 
 — Magnus

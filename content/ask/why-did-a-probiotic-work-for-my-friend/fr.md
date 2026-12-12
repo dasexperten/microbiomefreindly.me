@@ -143,6 +143,6 @@ Quatre choses, et aucune n'exige un laboratoire.
 
 Dans quelle moitié vous êtes. L'essai 2026 a coupé ses groupes avec un composite de cinq indices de diversité, classés à l'intérieur de chaque bras puis séparés à la médiane de ce bras [s1] — une frontière qu'aucun test de selles grand public ne reproduit. Et je ne peux pas vous dire qu'un produit en rayon fera pour vous ce qu'un *L. plantarum* mort a fait pour une vingtaine d'adultes en Corée.
 
-Ce que je peux vous dire, c'est qu'un résultat nul sur un groupe entier — rien du tout ne séparant ceux qui l'ont pris de ceux qui ne l'ont pas pris — peut cacher une minorité qui a vraiment répondu, et qu'une anecdote enthousiaste peut cacher une majorité qui n'a rien senti. Votre amie est un point de données. Vous aussi. Aucune des deux ne ment.
+Le résultat observé dans un sous-groupe soulève une question à examiner dans un nouvel essai. Deux témoignages ne suffisent pas pour savoir à qui la préparation a été utile ni pourquoi. [s1]
 
 — Magnus
