@@ -495,14 +495,19 @@ const HOME_MEDIA = {
   },
 };
 
-function homeMedia(lang) {
+function mediaRows(lang) {
   const media = HOME_MEDIA[lang];
-  if (!media) return '';
-  const rows = [
+  return [
     [...media.film, pageUrl(lang, 'routine', 'fermented-foods-what-they-do') + '#film'],
     ...(media.audio ? [[...media.audio, pageUrl(lang, 'news', 'probiotic-responders-baseline-gut-diversity') + '#audio']] : []),
     [...media.short, `https://www.youtube.com/shorts/${media.shortId}`],
   ];
+}
+
+function homeMedia(lang) {
+  const media = HOME_MEDIA[lang];
+  if (!media) return '';
+  const rows = mediaRows(lang);
   return `<section class="section section--tight home-media" id="media" aria-labelledby="media-title"><div class="wrap">
   <h2 class="h2" id="media-title">${esc(media.heading)}</h2>${media.note ? `<p>${esc(media.note)}</p>` : ''}
   <ul>${rows.map(([format, title, url]) => `<li><a href="${attr(url)}"><span class="home-media__format">${esc(format)}</span><span class="home-media__title">${esc(title)}</span></a></li>`).join('')}</ul>
@@ -680,10 +685,20 @@ function build() {
     for (const type of TYPES) {
       const rows = clusters.filter((c) => c.type === type && c.langs[l]);
       if (!rows.length) continue;
-      lines.push(`## ${type === 'news' ? t.nav.news : type === 'bacteria' ? t.encyclopedia : t.nav.topics}`, '');
+      lines.push(`## ${type === 'bacteria' ? t.encyclopedia : t.nav[type === 'hubs' ? 'topics' : type]}`, '');
       for (const c of rows) lines.push(`- [${c.langs[l].fm.title}](${abs(pageUrl(l, c.type, c.slug))}): ${c.langs[l].fm.meta || ''}`);
       lines.push('');
     }
+    const media = HOME_MEDIA[l];
+    if (media) {
+      lines.push(`## ${media.heading}`, '');
+      if (media.note) lines.push(media.note, '');
+      for (const [format, title, url] of mediaRows(l)) {
+        lines.push(`- [${title}](${new URL(url, ORIGIN).href}) · ${format}`);
+      }
+      lines.push('');
+    }
+    lines.push('## YouTube', '', `- [${BRAND}](${CHANNEL_URL})`, '');
     const p = l === 'en' ? join(DIST, 'llms.txt') : join(DIST, l, 'llms.txt');
     mkdirSync(dirname(p), { recursive: true }); writeFileSync(p, lines.join('\n'));
   }

@@ -170,6 +170,17 @@ if (existsSync(join(DIST, 'build-manifest.json'))) {
           || audio.encodingFormat !== 'audio/mp4' || !/^PT[\d.]+S$/.test(audio.duration)
           || audio.transcript !== text || parts !== text) fail(rel, 'audio player, transcript or metadata mismatch');
     }
+    if (pageType === 'WebSite') {
+      const map = readFileSync(join(DIST, dirname(rel), 'llms.txt'), 'utf8');
+      const headings = map.split('\n').filter(line => line.startsWith('## '));
+      if (new Set(headings).size !== headings.length || headings.includes('## undefined')) fail(rel, 'invalid llms.txt headings');
+      const $ = parseHtml(html);
+      if (!map.includes('](https://www.youtube.com/@MicrobiomeFriendlyMe)')) fail(rel, 'llms.txt missing official channel');
+      for (const link of $('#media li a').toArray()) {
+        const url = new URL($(link).attr('href'), canon).href;
+        if (!map.includes(`](${url})`)) fail(rel, `llms.txt missing ${url}`);
+      }
+    }
     if (['es/index.html', 'vi/index.html'].includes(rel)) {
       const locale = rel.split('/')[0];
       const $ = parseHtml(html);
