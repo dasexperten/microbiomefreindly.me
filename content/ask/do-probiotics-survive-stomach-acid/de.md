@@ -92,7 +92,7 @@ images:
   cardAlt: "Zum Essen oder nüchtern? — ein Mann über seinem Mittagessen an einem Kantinentisch mitten am Tag"
   og: "/assets/img/mbf/ask/do-probiotics-survive-stomach-acid/do-probiotics-survive-stomach-acid-og-de.jpg"
   preview: "/assets/img/mbf/ask/do-probiotics-survive-stomach-acid/do-probiotics-survive-stomach-acid-preview.webp"
-  previewAlt: "Illustration: eine Stäbchenzelle mit gepanzerter Spore und drei freie Sporen liegen unversehrt in der Säure, während die zarten Stäbchen ringsum zerfallen"
+  previewAlt: "Grüne Stäbchenzelle mit orangefarbener Spore an der Spitze. Daneben drei freie Sporen zwischen grauen Stäbchenfragmenten."
   plate: "/assets/img/mbf/ask/do-probiotics-survive-stomach-acid/do-probiotics-survive-stomach-acid-plate-de.webp"
   plateLines: "Zuerst — alle treffen auf die Säure · Dann — Sporen kommen durch, zarte Zellen fallen · Ergebnis — 18,5 % kommen an, kaum eine bleibt"
   hero: "/assets/img/mbf/ask/do-probiotics-survive-stomach-acid/do-probiotics-survive-stomach-acid-hero.webp"

@@ -92,7 +92,7 @@ images:
   cardAlt: "Kasabay ng pagkain o hindi? — isang lalaki sa tanghalian niya sa mesa ng kantina sa gitna ng araw"
   og: "/assets/img/mbf/ask/do-probiotics-survive-stomach-acid/do-probiotics-survive-stomach-acid-og-tl.jpg"
   preview: "/assets/img/mbf/ask/do-probiotics-survive-stomach-acid/do-probiotics-survive-stomach-acid-preview.webp"
-  previewAlt: "Ilustrasyon: buo sa asido ang isang rod na may nakabaluting spore at tatlong malayang spore, habang gumuguho ang maseselang rod sa paligid nila"
+  previewAlt: "Berdeng selulang hugis-baston na may kahel na espora sa dulo. May tatlong hiwalay na espora sa gitna ng mga putol na baston."
   plate: "/assets/img/mbf/ask/do-probiotics-survive-stomach-acid/do-probiotics-survive-stomach-acid-plate-tl.webp"
   plateLines: "Una — nakakasalubong ng pulutong ang asido · Tapos — dumadaan ang spore, bumabagsak ang maselan · Kaya — 18.5 % ang dumarating, kakaunti ang tumitira"
   hero: "/assets/img/mbf/ask/do-probiotics-survive-stomach-acid/do-probiotics-survive-stomach-acid-hero.webp"

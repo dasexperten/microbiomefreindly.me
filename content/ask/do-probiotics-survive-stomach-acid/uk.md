@@ -92,7 +92,7 @@ images:
   cardAlt: "З їжею чи натщесерце? — чоловік над своїм обідом за столом їдальні серед дня"
   og: "/assets/img/mbf/ask/do-probiotics-survive-stomach-acid/do-probiotics-survive-stomach-acid-og-uk.jpg"
   preview: "/assets/img/mbf/ask/do-probiotics-survive-stomach-acid/do-probiotics-survive-stomach-acid-preview.webp"
-  previewAlt: "Ілюстрація: паличка з броньованою спорою всередині і три вільні спори лежать цілі в кислоті, а ніжні палички навколо них розпадаються"
+  previewAlt: "Зелена паличкоподібна клітина з помаранчевою спорою на кінці. Поруч три вільні спори серед уламків сірих паличок."
   plate: "/assets/img/mbf/ask/do-probiotics-survive-stomach-acid/do-probiotics-survive-stomach-acid-plate-uk.webp"
   plateLines: "Спочатку — юрба зустрічає кислоту · Потім — спори проходять, ніжні клітини гинуть · Підсумок — доходить 18,5 %, осідають одиниці"
   hero: "/assets/img/mbf/ask/do-probiotics-survive-stomach-acid/do-probiotics-survive-stomach-acid-hero.webp"

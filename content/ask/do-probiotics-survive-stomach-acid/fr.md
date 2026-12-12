@@ -92,7 +92,7 @@ images:
   cardAlt: "Au repas ou à jeun ? — un homme devant son déjeuner à la table d'une cantine, en plein midi"
   og: "/assets/img/mbf/ask/do-probiotics-survive-stomach-acid/do-probiotics-survive-stomach-acid-og-fr.jpg"
   preview: "/assets/img/mbf/ask/do-probiotics-survive-stomach-acid/do-probiotics-survive-stomach-acid-preview.webp"
-  previewAlt: "Illustration : une bactérie en bâtonnet portant une spore blindée et trois spores libres restent intactes dans l'acide, tandis que les bâtonnets fragiles autour d'elles s'effondrent"
+  previewAlt: "Cellule verte en bâtonnet portant une spore orange à son extrémité. Trois spores libres parmi des fragments de bâtonnets gris."
   plate: "/assets/img/mbf/ask/do-probiotics-survive-stomach-acid/do-probiotics-survive-stomach-acid-plate-fr.webp"
   plateLines: "D'abord — la foule rencontre l'acide · Ensuite — les spores passent, les fragiles tombent · Résultat — 18,5 % arrivent, peu s'installent"
   hero: "/assets/img/mbf/ask/do-probiotics-survive-stomach-acid/do-probiotics-survive-stomach-acid-hero.webp"

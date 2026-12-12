@@ -92,7 +92,7 @@ images:
   cardAlt: "กินพร้อมอาหารหรือตอนท้องว่าง? — ผู้ชายนั่งกินมื้อกลางวันที่โต๊ะโรงอาหารกลางวัน"
   og: "/assets/img/mbf/ask/do-probiotics-survive-stomach-acid/do-probiotics-survive-stomach-acid-og-th.jpg"
   preview: "/assets/img/mbf/ask/do-probiotics-survive-stomach-acid/do-probiotics-survive-stomach-acid-preview.webp"
-  previewAlt: "ภาพประกอบ: แบคทีเรียรูปแท่งตัวหนึ่งที่มีสปอร์หุ้มเกราะและสปอร์อิสระอีกสามตัวคงรูปอยู่ในกรด ขณะที่แท่งบอบบางรอบ ๆ ยุบตัวลง"
+  previewAlt: "ภาพเซลล์สีเขียวรูปแท่ง มีสปอร์สีส้มที่ปลาย และสปอร์อิสระอีกสามสปอร์อยู่ท่ามกลางชิ้นส่วนเซลล์รูปแท่งสีเทา"
   plate: "/assets/img/mbf/ask/do-probiotics-survive-stomach-acid/do-probiotics-survive-stomach-acid-plate-th.webp"
   plateLines: "ก่อนอื่น — ฝูงแบคทีเรียเจอกรด · จากนั้น — สปอร์ผ่านได้ เซลล์บอบบางล้ม · ผลลัพธ์ — ไปถึง 18.5 % ลงหลักได้ไม่กี่ตัว"
   hero: "/assets/img/mbf/ask/do-probiotics-survive-stomach-acid/do-probiotics-survive-stomach-acid-hero.webp"

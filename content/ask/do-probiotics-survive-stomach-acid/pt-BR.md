@@ -92,7 +92,7 @@ images:
   cardAlt: "Com comida ou em jejum? — um homem diante do almoço na mesa de um refeitório no meio do dia"
   og: "/assets/img/mbf/ask/do-probiotics-survive-stomach-acid/do-probiotics-survive-stomach-acid-og-pt-br.jpg"
   preview: "/assets/img/mbf/ask/do-probiotics-survive-stomach-acid/do-probiotics-survive-stomach-acid-preview.webp"
-  previewAlt: "Ilustração: uma bactéria com esporo blindado e três esporos soltos seguem inteiros no ácido, enquanto as bactérias delicadas ao redor se desfazem"
+  previewAlt: "Célula verde em forma de bastão com um esporo laranja na ponta e três esporos soltos entre fragmentos de bastões cinzentos."
   plate: "/assets/img/mbf/ask/do-probiotics-survive-stomach-acid/do-probiotics-survive-stomach-acid-plate-pt-br.webp"
   plateLines: "Primeiro — a multidão encontra o ácido · Depois — os esporos passam, as delicadas caem · Resultado — chegam 18,5 %, poucas ficam"
   hero: "/assets/img/mbf/ask/do-probiotics-survive-stomach-acid/do-probiotics-survive-stomach-acid-hero.webp"

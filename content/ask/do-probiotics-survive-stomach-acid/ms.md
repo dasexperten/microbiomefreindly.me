@@ -92,7 +92,7 @@ images:
   cardAlt: "Dengan makanan atau perut kosong? — seorang lelaki di meja kantin sedang makan tengah hari"
   og: "/assets/img/mbf/ask/do-probiotics-survive-stomach-acid/do-probiotics-survive-stomach-acid-og-ms.jpg"
   preview: "/assets/img/mbf/ask/do-probiotics-survive-stomach-acid/do-probiotics-survive-stomach-acid-preview.webp"
-  previewAlt: "Ilustrasi: sebatang bakteria membawa spora berperisai dan tiga spora bebas terbaring utuh dalam asid, sementara batang halus di sekelilingnya runtuh"
+  previewAlt: "Sel hijau berbentuk batang dengan spora jingga di hujungnya. Tiga spora bebas di antara serpihan batang kelabu."
   plate: "/assets/img/mbf/ask/do-probiotics-survive-stomach-acid/do-probiotics-survive-stomach-acid-plate-ms.webp"
   plateLines: "Mula-mula — kumpulan itu bertemu asid · Kemudian — spora lalu, sel halus gugur · Hasilnya — 18.5 % sampai, sedikit menetap"
   hero: "/assets/img/mbf/ask/do-probiotics-survive-stomach-acid/do-probiotics-survive-stomach-acid-hero.webp"

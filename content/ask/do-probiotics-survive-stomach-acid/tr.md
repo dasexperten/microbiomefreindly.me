@@ -92,7 +92,7 @@ images:
   cardAlt: "Yemekle mi, aç karnına mı? — bir adam gün ortasında yemekhane masasında öğle yemeğinin başında"
   og: "/assets/img/mbf/ask/do-probiotics-survive-stomach-acid/do-probiotics-survive-stomach-acid-og-tr.jpg"
   preview: "/assets/img/mbf/ask/do-probiotics-survive-stomach-acid/do-probiotics-survive-stomach-acid-preview.webp"
-  previewAlt: "İllüstrasyon: zırhlı bir spor taşıyan bir çubuk ve üç serbest spor asitte bütün hâlde duruyor, çevrelerindeki narin çubuklar ise çöküyor"
+  previewAlt: "Yeşil çubuk biçimli hücrenin ucunda turuncu bir spor var. Gri çubuk parçalarının arasında üç serbest spor görülüyor."
   plate: "/assets/img/mbf/ask/do-probiotics-survive-stomach-acid/do-probiotics-survive-stomach-acid-plate-tr.webp"
   plateLines: "Önce — kalabalık asitle karşılaşır · Sonra — sporlar geçer, narin hücreler düşer · Sonuç — %18,5'i varır, azı yerleşir"
   hero: "/assets/img/mbf/ask/do-probiotics-survive-stomach-acid/do-probiotics-survive-stomach-acid-hero.webp"

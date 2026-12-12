@@ -92,7 +92,7 @@ images:
   cardAlt: "食後？それとも空腹時？ — 昼どき、男性が食堂のテーブルで昼食に向かっている"
   og: "/assets/img/mbf/ask/do-probiotics-survive-stomach-acid/do-probiotics-survive-stomach-acid-og-ja.jpg"
   preview: "/assets/img/mbf/ask/do-probiotics-survive-stomach-acid/do-probiotics-survive-stomach-acid-preview.webp"
-  previewAlt: "イラスト：鎧のような芽胞を抱えた桿菌と三個の芽胞が酸の中で無傷のまま、まわりの弱い桿菌は崩れていく"
+  previewAlt: "緑色の桿菌の先端にオレンジ色の芽胞があり、周囲には同じ色の芽胞が3個と、灰色の桿菌の断片が描かれている。"
   plate: "/assets/img/mbf/ask/do-probiotics-survive-stomach-acid/do-probiotics-survive-stomach-acid-plate-ja.webp"
   plateLines: "まず — 群れが胃酸に出会う · 次に — 芽胞は通り、弱い細胞は倒れる · 結果 — 18.5 %が着き、住みつくのはごくわずか"
   hero: "/assets/img/mbf/ask/do-probiotics-survive-stomach-acid/do-probiotics-survive-stomach-acid-hero.webp"

@@ -92,7 +92,7 @@ images:
   cardAlt: "식사와 함께? 빈속에? — 한낮 구내식당 식탁에서 점심을 앞에 둔 남성"
   og: "/assets/img/mbf/ask/do-probiotics-survive-stomach-acid/do-probiotics-survive-stomach-acid-og-ko.jpg"
   preview: "/assets/img/mbf/ask/do-probiotics-survive-stomach-acid/do-probiotics-survive-stomach-acid-preview.webp"
-  previewAlt: "일러스트: 단단한 껍질의 아포를 품은 막대균 하나와 자유로운 아포 셋이 산 속에서 멀쩡한데, 주위의 여린 막대균들은 무너진다"
+  previewAlt: "초록색 막대 모양 세포 끝에 주황색 포자가 있다. 주변에는 떨어져 나온 포자 세 개와 회색 막대 모양 세포의 조각들이 보인다."
   plate: "/assets/img/mbf/ask/do-probiotics-survive-stomach-acid/do-probiotics-survive-stomach-acid-plate-ko.webp"
   plateLines: "먼저 — 무리가 산을 만난다 · 그다음 — 아포는 지나고 여린 세포는 스러진다 · 결과 — 18.5%가 도착하고, 자리 잡는 건 드물다"
   hero: "/assets/img/mbf/ask/do-probiotics-survive-stomach-acid/do-probiotics-survive-stomach-acid-hero.webp"

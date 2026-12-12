@@ -92,7 +92,7 @@ images:
   cardAlt: "مع الطعام أم على الريق؟ — رجل أمام غدائه على طاولة مقصف في منتصف النهار"
   og: "/assets/img/mbf/ask/do-probiotics-survive-stomach-acid/do-probiotics-survive-stomach-acid-og-ar.jpg"
   preview: "/assets/img/mbf/ask/do-probiotics-survive-stomach-acid/do-probiotics-survive-stomach-acid-preview.webp"
-  previewAlt: "رسم توضيحي: عصية تحمل بوغاً مدرّعاً وثلاثة أبواغ حرة ترقد سليمة في الحمض، بينما تنهار حولها عصيات رقيقة"
+  previewAlt: "رسم لخلية عصوية خضراء عند طرفها بوغ برتقالي، وبجانبها ثلاثة أبواغ حرة بين بقايا عصيات رمادية."
   plate: "/assets/img/mbf/ask/do-probiotics-survive-stomach-acid/do-probiotics-survive-stomach-acid-plate-ar.webp"
   plateLines: "أولاً — الجموع تلتقي بالحمض · ثم — الأبواغ تعبر والخلايا الرقيقة تسقط · النتيجة — 18.5 % تصل، وقليل يستقر"
   hero: "/assets/img/mbf/ask/do-probiotics-survive-stomach-acid/do-probiotics-survive-stomach-acid-hero.webp"

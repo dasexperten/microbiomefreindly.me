@@ -92,7 +92,7 @@ images:
   cardAlt: "¿Con comida o en ayunas? — un hombre ante su comida en la mesa de un comedor a media jornada"
   og: "/assets/img/mbf/ask/do-probiotics-survive-stomach-acid/do-probiotics-survive-stomach-acid-og-es.jpg"
   preview: "/assets/img/mbf/ask/do-probiotics-survive-stomach-acid/do-probiotics-survive-stomach-acid-preview.webp"
-  previewAlt: "Ilustración: una bacteria con su espora acorazada y tres esporas sueltas siguen enteras en el ácido, mientras las bacterias delicadas de alrededor se deshacen"
+  previewAlt: "Una célula verde en forma de bastón con una espora naranja en la punta y tres esporas sueltas entre bastones grises rotos."
   plate: "/assets/img/mbf/ask/do-probiotics-survive-stomach-acid/do-probiotics-survive-stomach-acid-plate-es.webp"
   plateLines: "Primero — todas entran juntas en el ácido · Luego — pasan las esporas, caen las delicadas · Resultado — llega el 18,5 %, casi ninguna se queda"
   hero: "/assets/img/mbf/ask/do-probiotics-survive-stomach-acid/do-probiotics-survive-stomach-acid-hero.webp"

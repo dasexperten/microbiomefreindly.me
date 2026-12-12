@@ -87,7 +87,7 @@ images:
   cardAlt: "С едой или натощак? — мужчина над обедом за столом в столовой в середине дня"
   og: "/assets/img/mbf/ask/do-probiotics-survive-stomach-acid/do-probiotics-survive-stomach-acid-og-ru.jpg"
   preview: "/assets/img/mbf/ask/do-probiotics-survive-stomach-acid/do-probiotics-survive-stomach-acid-preview.webp"
-  previewAlt: "Иллюстрация: палочка со спорой в плотной оболочке и три свободные споры целы в кислоте, а нежные палочки вокруг распадаются"
+  previewAlt: "На иллюстрации зелёная клетка-палочка с оранжевой спорой на конце. Рядом три свободные споры и обломки серых палочек."
   plate: "/assets/img/mbf/ask/do-probiotics-survive-stomach-acid/do-probiotics-survive-stomach-acid-plate-ru.webp"
   plateLines: "Сначала — все вместе входят в кислоту · Затем — споры проходят, нежные гибнут · Итог — доходит 18,5 %, но не селится"
   hero: "/assets/img/mbf/ask/do-probiotics-survive-stomach-acid/do-probiotics-survive-stomach-acid-hero.webp"

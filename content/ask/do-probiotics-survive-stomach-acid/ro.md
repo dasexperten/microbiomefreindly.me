@@ -92,7 +92,7 @@ images:
   cardAlt: "Cu mâncare sau pe stomacul gol? — un bărbat la prânz, la masa unei cantine, în miezul zilei"
   og: "/assets/img/mbf/ask/do-probiotics-survive-stomach-acid/do-probiotics-survive-stomach-acid-og-ro.jpg"
   preview: "/assets/img/mbf/ask/do-probiotics-survive-stomach-acid/do-probiotics-survive-stomach-acid-preview.webp"
-  previewAlt: "Ilustrație: o bacterie în formă de bastonaș care poartă un spor blindat și trei spori liberi rămân întregi în acid, în timp ce bastonașele fragile din jur se prăbușesc"
+  previewAlt: "Celulă verde în formă de bastonaș cu un spor portocaliu la capăt. Alături, trei spori liberi printre fragmente de bacili gri."
   plate: "/assets/img/mbf/ask/do-probiotics-survive-stomach-acid/do-probiotics-survive-stomach-acid-plate-ro.webp"
   plateLines: "Întâi — mulțimea întâlnește acidul · Apoi — sporii trec, celulele fragile cad · Rezultat — ajung 18,5 %, puține se așază"
   hero: "/assets/img/mbf/ask/do-probiotics-survive-stomach-acid/do-probiotics-survive-stomach-acid-hero.webp"

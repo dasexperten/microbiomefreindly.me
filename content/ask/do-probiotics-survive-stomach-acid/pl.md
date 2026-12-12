@@ -92,7 +92,7 @@ images:
   cardAlt: "Z jedzeniem czy na czczo? — mężczyzna nad obiadem przy stoliku w stołówce, w środku dnia"
   og: "/assets/img/mbf/ask/do-probiotics-survive-stomach-acid/do-probiotics-survive-stomach-acid-og-pl.jpg"
   preview: "/assets/img/mbf/ask/do-probiotics-survive-stomach-acid/do-probiotics-survive-stomach-acid-preview.webp"
-  previewAlt: "Ilustracja: pałeczka niosąca opancerzony przetrwalnik i trzy wolne przetrwalniki leżą całe w kwasie, a delikatne pałeczki wokół nich się zapadają"
+  previewAlt: "Zielona pałeczka z pomarańczowym przetrwalnikiem na końcu. Obok trzy wolne przetrwalniki wśród fragmentów szarych pałeczek."
   plate: "/assets/img/mbf/ask/do-probiotics-survive-stomach-acid/do-probiotics-survive-stomach-acid-plate-pl.webp"
   plateLines: "Najpierw — tłum spotyka kwas · Potem — przetrwalniki przechodzą, delikatne komórki padają · Efekt — dociera 18,5 %, osiada niewiele"
   hero: "/assets/img/mbf/ask/do-probiotics-survive-stomach-acid/do-probiotics-survive-stomach-acid-hero.webp"

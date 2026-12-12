@@ -87,7 +87,7 @@ images:
   cardAlt: "With food or empty stomach? — a man over his lunch at a canteen table in the middle of the day"
   og: "/assets/img/mbf/ask/do-probiotics-survive-stomach-acid/do-probiotics-survive-stomach-acid-og-en.jpg"
   preview: "/assets/img/mbf/ask/do-probiotics-survive-stomach-acid/do-probiotics-survive-stomach-acid-preview.webp"
-  previewAlt: "Illustration: a rod carrying an armoured spore and three free spores lie whole in acid, while delicate rods around them collapse"
+  previewAlt: "Illustration of a green rod-shaped cell with an orange spore at its tip and three loose spores among broken grey rods."
   plate: "/assets/img/mbf/ask/do-probiotics-survive-stomach-acid/do-probiotics-survive-stomach-acid-plate-en.webp"
   plateLines: "First — the crowd meets the acid · Then — spores pass, delicate cells fall · So — 18.5 % arrive, few settle"
   hero: "/assets/img/mbf/ask/do-probiotics-survive-stomach-acid/do-probiotics-survive-stomach-acid-hero.webp"

@@ -92,7 +92,7 @@ images:
   cardAlt: "Uống lúc no hay lúc đói? — một người đàn ông bên bữa trưa ở bàn ăn căng tin giữa ngày"
   og: "/assets/img/mbf/ask/do-probiotics-survive-stomach-acid/do-probiotics-survive-stomach-acid-og-vi.jpg"
   preview: "/assets/img/mbf/ask/do-probiotics-survive-stomach-acid/do-probiotics-survive-stomach-acid-preview.webp"
-  previewAlt: "Minh họa: một trực khuẩn mang bào tử có vỏ giáp và ba bào tử tự do nằm nguyên vẹn trong axit, còn các trực khuẩn mỏng manh quanh chúng thì sụp xuống"
+  previewAlt: "Tế bào hình que màu xanh có bào tử màu cam ở đầu. Bên cạnh là ba bào tử rời giữa các mảnh tế bào hình que màu xám."
   plate: "/assets/img/mbf/ask/do-probiotics-survive-stomach-acid/do-probiotics-survive-stomach-acid-plate-vi.webp"
   plateLines: "Đầu tiên — cả đám gặp axit · Sau đó — bào tử đi qua, tế bào mỏng manh gục · Kết quả — 18,5 % tới nơi, ít con trụ lại"
   hero: "/assets/img/mbf/ask/do-probiotics-survive-stomach-acid/do-probiotics-survive-stomach-acid-hero.webp"

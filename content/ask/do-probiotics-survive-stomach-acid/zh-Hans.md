@@ -93,7 +93,7 @@ images:
   cardAlt: "随餐吃还是空腹吃？ — 正午时分，一位男性在食堂的餐桌前吃午饭"
   og: "/assets/img/mbf/ask/do-probiotics-survive-stomach-acid/do-probiotics-survive-stomach-acid-og-zh-hans.jpg"
   preview: "/assets/img/mbf/ask/do-probiotics-survive-stomach-acid/do-probiotics-survive-stomach-acid-preview.webp"
-  previewAlt: "插图：一个带着铠甲般芽孢的杆菌和三颗游离芽孢在酸里完好无损，周围娇嫩的杆菌塌了下去"
+  previewAlt: "一枚绿色杆状细胞的末端有一枚橙色芽孢，旁边散落着三枚游离芽孢和灰色杆状细胞的碎片。"
   plate: "/assets/img/mbf/ask/do-probiotics-survive-stomach-acid/do-probiotics-survive-stomach-acid-plate-zh-hans.webp"
   plateLines: "首先 — 菌群遇上胃酸 · 然后 — 芽孢通过，娇嫩的细胞倒下 · 结果 — 18.5 % 抵达，少数留下"
   hero: "/assets/img/mbf/ask/do-probiotics-survive-stomach-acid/do-probiotics-survive-stomach-acid-hero.webp"
