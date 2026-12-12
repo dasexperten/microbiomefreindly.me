@@ -42,6 +42,13 @@ https://microbiomefriendly.me/ru/news/probiotic-responders-baseline-gut-diversit
 
 Исследование Lim и соавторов. https://pubmed.ncbi.nlm.nih.gov/42640624/
 
+## Audio summaries
+
+| Language | Recording | Transcript |
+| --- | --- | --- |
+| English | [Listen · 1:27](baseline-diversity-full-en.m4a) | [English transcript](../../../content/news/probiotic-responders-baseline-gut-diversity/en.speech.md) |
+| Русский | [Слушать · 1:15](baseline-diversity-full-ru.m4a) | [Текст озвучки](../../../content/news/probiotic-responders-baseline-gut-diversity/ru.speech.md) |
+
 ## References
 
 [Lim and colleagues, full study](https://pmc.ncbi.nlm.nih.gov/articles/PMC13523931/) · [English article](https://microbiomefriendly.me/news/probiotic-responders-baseline-gut-diversity) · [Русская статья](https://microbiomefriendly.me/ru/news/probiotic-responders-baseline-gut-diversity)
