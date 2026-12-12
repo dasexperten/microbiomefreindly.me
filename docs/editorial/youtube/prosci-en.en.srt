@@ -42,28 +42,32 @@ How convincing was the
 difference?
 
 10
-00:00:24,500 --> 00:00:27,220
-The researchers compared several
-outcomes.
+00:00:24,500 --> 00:00:26,300
+A separate model accounted for
 
 11
-00:00:27,380 --> 00:00:29,920
-Once they accounted for those
-comparisons,
+00:00:26,300 --> 00:00:28,080
+repeat visits by the same children
 
 12
-00:00:29,920 --> 00:00:31,560
-the BMI difference fell short
+00:00:28,080 --> 00:00:29,940
+and for multiple comparisons.
 
 13
-00:00:31,560 --> 00:00:33,300
-of their statistical threshold.
+00:00:30,100 --> 00:00:32,220
+In that model, the month-three
+difference
 
 14
-00:00:33,460 --> 00:00:35,740
+00:00:32,220 --> 00:00:34,420
+fell short of the statistical
+threshold.
+
+15
+00:00:34,580 --> 00:00:36,860
 Whether the probiotic adds a
 benefit
 
-15
-00:00:35,740 --> 00:00:37,780
+16
+00:00:36,860 --> 00:00:38,900
 is still an open question.

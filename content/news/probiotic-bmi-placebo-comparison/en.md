@@ -1,6 +1,6 @@
 ---
 title: "Why one probiotic trial reports two numbers for BMI"
-meta: "A trial in children reported two statistics for the same change in body mass index. What did each calculation tell researchers about the probiotic?"
+meta: "Children received dietary advice and a probiotic or placebo. See how the researchers compared BMI at the last visit and across repeated visits."
 kicker: "Reading a trial"
 type: news
 topic: gut
@@ -10,11 +10,11 @@ date: 2026-12-12
 asOf: 2026-12-12
 author: magnus-larsen
 voice: greger
-answer: "Both calculations used the same measurements. Children receiving the probiotic had a larger average drop in body mass index than those receiving placebo. The first calculation considered that difference on its own. The second accounted for the other comparisons the researchers had made. With that adjustment, the evidence fell short of the study’s statistical threshold."
+answer: "One test compared the groups’ BMI reductions at three months. The probiotic group had a larger drop. A separate model used each child’s measurements across visits and accounted for the many comparisons in the study. Its result for the difference between groups at month three fell short of the study’s statistical cutoff."
 keyFacts:
   - fact: "Both groups received dietary guidance. The placebo group shows what happened under that guidance without the added probiotic."
     source: s1
-  - fact: "At three months the unadjusted p value for the BMI comparison was 0.049. The adjusted q value was 0.058."
+  - fact: "Comparing the groups’ BMI reductions at three months gave p = 0.049. A model using repeated measurements yielded an adjusted q = 0.058 for the difference between groups at month three."
     source: s1
 faq:
   - q: "Why does the paper also mention 99 children?"
@@ -35,7 +35,7 @@ referral:
 gates:
   marketolog: "Editorial comparison of three hooks. Chosen for precision: Why one probiotic trial reports two numbers for BMI (5/5). What happened in the placebo group? (4/5, too broad). Can a probiotic change a child’s BMI? (2/5, suggests a treatment answer)."
   segmentCheck: "Pending"
-  factCheck: "Pending independent review of statistics and denominators"
+  factCheck: "verified 2026-12-12 against Supplementary Figure 1a, Figure 2b and participant flow"
   register: "Pending Roberta"
 status: draft
 ---
@@ -44,16 +44,14 @@ Imagine reading that children who took a probiotic saw their body mass index fal
 
 ## What did the researchers see?
 
-Body mass index, or BMI, relates weight to height. Both groups saw BMI fall. After three months, the drop was larger in the probiotic group. Beside that finding, the abstract gives a p value of 0.049 and a q value of 0.058. If you read them as two estimates of how far BMI fell, the finding seems to change in the space of a sentence. Both numbers actually refer to the strength of the statistical evidence. [s1]
+Body mass index, or BMI, relates weight to height. Both groups saw BMI fall. In Supplementary Figure 1a, the researchers compared how much it had fallen from the first visit to the third month. The probiotic group had the larger drop. For that comparison they reported p = 0.049, just below the study’s cutoff of 0.05. [s1]
 
-## Why look at the other comparisons?
+## What did the earlier visits add?
 
-Consider how many chances a study has to produce a striking result. These researchers looked at BMI and at other outcomes, including body fat and uric acid in the blood. They also examined outcomes at different visits. Across a set of comparisons, even random variation can make an individual result stand out. [s1]
+Suppose a child came to the clinic for several weighings. Each visit tells you something about that child’s progress. Counting those visits as if a different child had come in each time would lose the link between measurements from the same person.
 
-Taken on its own, the BMI comparison gave a p value just below the study’s cutoff of 0.05. When the researchers accounted for multiple comparisons, the q value rose above that cutoff. The BMI measurements stayed exactly where they were. What changed was how confidently the authors could single out this result. [s1]
+In Figure 2b, the researchers used a separate statistical model that kept each child’s measurements linked across visits. This let them compare the groups at month three using information from the course of the trial. They also applied a correction for multiple comparisons, since testing many differences gives chance more opportunities to produce a striking result. For BMI at month three, this model yielded an adjusted q value of 0.058, above the 0.05 cutoff. [s1]
 
-## What can a family take from the finding?
+## What should you look for in the paper?
 
-The trial gives other researchers a specific observation to test again. The researchers saw a greater BMI reduction over three months in the group offered the probiotic alongside dietary guidance. The adjusted analysis leaves uncertainty about how reliably that difference would recur. [s1]
-
-When you read the next headline about a probiotic, look for the people who received the placebo. What care did they receive, and how did their results compare?
+Read the two figures with different questions in mind. The supplementary figure asks how much BMI dropped in each group by the last visit. The main figure shows how BMI tracked over time in each group. At month three, the first comparison met the study’s statistical cutoff and the adjusted model did not. To judge the size of the difference, look at the BMI measurements themselves. [s1]

@@ -1,9 +1,9 @@
-Why would a study report two numbers for the same change in body mass index?
+Why would a probiotic trial report two statistics for body mass index?
 
-Start with the children who received the placebo. They got personalized dietary advice, just as the children taking the probiotic did. To ask what the probiotic added, the researchers compared the change in body mass index, or B M I, in those two groups.
+Think of a child who comes to the clinic several times. You could compare their first and last measurements to see how much their body mass index, or B M I, changed. You could also look at their path through all the visits.
 
-After three months the probiotic group showed a larger drop. The paper gives a p value of zero point zero four nine. That put the comparison just below the study’s cutoff of zero point zero five.
+The researchers did both. They studied children receiving dietary guidance. Some received a probiotic as well, and the others received a placebo. By the third month the probiotic group had seen a larger drop in B M I. Comparing the reductions in the two groups gave a p value of zero point zero four nine, just below the study’s cutoff of zero point zero five.
 
-Now consider everything else the researchers measured. They examined body fat and blood tests too, at several visits. With more comparisons, chance has more opportunities to produce a result that catches your eye. Accounting for multiple comparisons gave a q value of zero point zero five eight, just above the cutoff.
+Then the researchers used a separate model. It used measurements from across the visits and kept track of which ones came from the same child. The researchers also accounted for having tested several comparisons. For the difference between groups at month three, the model gave an adjusted q value of zero point zero five eight, just above the cutoff.
 
-The children’s measurements stayed the same. The adjustment changed how much confidence to put in this one finding. Next time a headline says a probiotic helped, ask what happened in the group that received the same care and a placebo.
+When you hear those two numbers, picture the two figures in the paper. One compares the drop from the start to month three. The other traces both groups through the visits.
