@@ -11,7 +11,7 @@ asOf: "2026-12-12"
 author: "magnus-larsen"
 answer: "The researchers saw modest differences among saliva samples from different dietary phases. The overall test left room for chance, and everyone ate the diets in the same order. The study leaves open how much any one food changed the microbes in a person’s mouth."
 faq: [{"q": "What does 5.2% refer to?", "a": "The share of variation in microbial composition across samples that the analysis attributed to dietary phase. [s1]"}]
-sources: [{"id": "s1", "name": "Bartsch et al., Journal of Oral Microbiology, 2026", "url": "https://doi.org/10.1080/20002297.2026.2765037", "doi": "10.1080/20002297.2026.2765037", "pmid": "43141922"}]
+sources: [{"id":"s1","name":"Bartsch et al., Journal of Oral Microbiology, 2026","url":"https://doi.org/10.1080/20002297.2026.2765037","doi":"10.1080/20002297.2026.2765037","pmid":"43141922"},{"id":"s2","name":"Hall et al., npj Biofilms and Microbiomes, 2017","url":"https://pubmed.ncbi.nlm.nih.gov/28649403/","doi":"10.1038/s41522-016-0011-0","pmid":"28649403"}]
 images: {}
 status: "review"
 ---
@@ -27,3 +27,7 @@ Imagine arranging the samples so that those with the most similar mixes of micro
 ## Why the order matters
 
 Every participant entered the dairy phase just after the sugar phase. There was no break to let possible effects of the earlier diet subside. If a later sample looked different, the study could not cleanly separate the current diet from what came before. A larger study that varied the order could help answer the question these eleven volunteers opened up. [s1]
+
+## Would dental plaque show the same pattern?
+
+The diet study measured saliva. [s1] In a separate study, ten healthy volunteers gave samples of saliva, tongue coating and dental plaque over 90 days. The bacteria in saliva most closely resembled those on the tongue. To learn how plaque responds to a change in diet, researchers would need to sample the teeth during the dietary phases. [s2]
