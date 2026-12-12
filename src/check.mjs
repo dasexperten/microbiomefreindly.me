@@ -116,6 +116,7 @@ if (existsSync(join(DIST, 'build-manifest.json'))) {
     ['es/routine/fermented-foods-what-they-do.html', ['en', 110]],
     ['vi/routine/fermented-foods-what-they-do.html', ['en', 110]],
   ]);
+  for (const locale of ['es', 'vi']) filmPages.set(`${locale}/myth/more-cfu-means-a-better-probiotic.html`, ['en', 129, 'cfu-film']);
   const audioPages = new Map();
   for (const [articlePath, recording] of [
     ['news/probiotic-responders-baseline-gut-diversity', 'baseline-diversity'],
@@ -208,7 +209,7 @@ if (existsSync(join(DIST, 'build-manifest.json'))) {
       const locale = rel.split('/')[0];
       const $ = parseHtml(html);
       const links = $('#media a').map((_, el) => $(el).attr('href')).get();
-      const expected = [`/${locale}/routine/fermented-foods-what-they-do#film`, 'https://www.youtube.com/shorts/6dOBZar3GPU', 'https://www.youtube.com/@MicrobiomeFriendlyMe'];
+      const expected = [`/${locale}/routine/fermented-foods-what-they-do#film`, `/${locale}/myth/more-cfu-means-a-better-probiotic#film`, 'https://www.youtube.com/shorts/6dOBZar3GPU', 'https://www.youtube.com/@MicrobiomeFriendlyMe'];
       if (links.join(' ') !== expected.join(' ') || $('#media h2').text() !== (locale === 'vi' ? 'Xem và nghe' : 'Ver y escuchar')
           || $('#media iframe,#media video,#media audio').length) fail(rel, 'incorrect localized media links');
     }
@@ -225,16 +226,16 @@ if (existsSync(join(DIST, 'build-manifest.json'))) {
       const captions = player.find('track[kind="captions"]');
       const codes = captions.map((_, el) => $(el).attr('srclang')).get();
       const locale = $('html').attr('lang');
-      const expectedCodes = film === 'cfu-film' ? ['en', 'ru'] : { en: ['en', 'ru', 'es', 'vi'], vi: ['en', 'ru', 'es', 'vi'], es: ['en', 'ru', 'es'], ru: ['en', 'ru'] }[locale];
+      const expectedCodes = film === 'cfu-film' && lang === 'en' ? ['en', 'ru', 'es', 'vi'] : { en: ['en', 'ru', 'es', 'vi'], vi: ['en', 'ru', 'es', 'vi'], es: ['en', 'ru', 'es'], ru: ['en', 'ru'] }[locale];
       if (codes.join(' ') !== expectedCodes.join(' ') || v?.subtitleLanguage?.join(' ') !== codes.join(' ')
           || src !== `/media/${film}/${lang}.mp4`) fail(rel, 'incorrect film audio or subtitle languages');
       if (film === 'cfu-film') {
-        const home = parseHtml(readFileSync(join(DIST, lang === 'en' ? '' : lang, 'index.html'), 'utf8'));
+        const home = parseHtml(readFileSync(join(DIST, locale === 'en' ? '' : locale, 'index.html'), 'utf8'));
         const dest = new URL(canon).pathname + '#film';
         if (home('#media a').filter((_, el) => home(el).attr('href') === dest).length !== 1
             || !player.is('[controls][playsinline][preload="none"]:not([autoplay])')
-            || !$('#film a[href="#audio-transcript"]').length || !$('#audio details#audio-transcript').length
-            || poster !== `/media/cfu-film/${lang}.jpg` || !existsSync(join(DIST, poster))) fail(rel, 'CFU film navigation, player or poster mismatch');
+            || (lang === locale && (!$('#film a[href="#audio-transcript"]').length || !$('#audio details#audio-transcript').length))
+            || poster !== `/media/cfu-film/${locale}.jpg` || !existsSync(join(DIST, poster))) fail(rel, 'CFU film navigation, player or poster mismatch');
         for (const el of captions.toArray()) {
           const path = $(el).attr('src');
           if (path !== `/media/cfu-film/${lang}.${$(el).attr('srclang')}.vtt` || !existsSync(join(DIST, path))
@@ -243,12 +244,12 @@ if (existsSync(join(DIST, 'build-manifest.json'))) {
       }
       if (locale !== lang) {
         const selected = captions.filter('[default]');
-        const srt = readFileSync(join(ROOT, `docs/editorial/youtube/sourdough-en.${locale}.srt`), 'utf8').trim().replaceAll('\r\n', '\n');
+        const srt = readFileSync(join(ROOT, `docs/editorial/youtube/${film}-en.${locale}.srt`), 'utf8').trim().replaceAll('\r\n', '\n');
         const cueText = srt.split(/\n\s*\n/).map(cue => cue.split('\n').slice(2).join(' ')).join(' ');
-        const localizedVtt = readFileSync(join(DIST, `media/sourdough/en.${locale}.vtt`), 'utf8');
-        const enVtt = readFileSync(join(DIST, 'media/sourdough/en.en.vtt'), 'utf8');
-        if (selected.length !== 1 || selected.attr('srclang') !== locale || selected.attr('src') !== `/media/sourdough/en.${locale}.vtt`
-            || parts.length !== 8 || parts.join(' ') !== cueText
+        const localizedVtt = readFileSync(join(DIST, `media/${film}/en.${locale}.vtt`), 'utf8');
+        const enVtt = readFileSync(join(DIST, `media/${film}/en.en.vtt`), 'utf8');
+        if (selected.length !== 1 || selected.attr('srclang') !== locale || selected.attr('src') !== `/media/${film}/en.${locale}.vtt`
+            || parts.length !== (film === 'cfu-film' ? 12 : 8) || parts.join(' ') !== cueText
             || localizedVtt.match(/^.* --> .*$/gm)?.join() !== enVtt.match(/^.* --> .*$/gm)?.join())
           fail(rel, 'localized captions, timing or transcript mismatch');
       }

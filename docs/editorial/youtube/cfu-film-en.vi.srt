@@ -1,0 +1,163 @@
+1
+00:00:00,300 --> 00:00:03,180
+Mỗi ngày hai viên nang.
+
+2
+00:00:03,180 --> 00:00:07,160
+Trong một nghiên cứu tại bệnh viện,
+ai cũng uống như vậy.
+
+3
+00:00:07,160 --> 00:00:10,800
+Vậy làm sao nhóm nghiên cứu
+so sánh được ba mức liều?
+
+4
+00:00:11,230 --> 00:00:13,330
+Câu trả lời nằm bên trong viên nang.
+
+5
+00:00:13,330 --> 00:00:17,430
+Mỗi viên men vi sinh chứa
+hỗn hợp hai chủng vi khuẩn.
+
+6
+00:00:17,430 --> 00:00:19,330
+Các viên còn lại là giả dược.
+
+7
+00:00:19,510 --> 00:00:25,050
+Liều được tính bằng đơn vị
+hình thành khuẩn lạc, viết tắt là CFU.
+
+8
+00:00:25,050 --> 00:00:27,050
+Con số này cho biết có bao nhiêu
+
+9
+00:00:27,050 --> 00:00:29,990
+khuẩn lạc có thể mọc
+trong điều kiện xét nghiệm.
+
+10
+00:00:30,420 --> 00:00:34,820
+255 người lớn đang dùng kháng sinh.
+
+11
+00:00:34,820 --> 00:00:37,780
+Họ được chia ngẫu nhiên thành ba nhóm
+
+12
+00:00:37,780 --> 00:00:41,540
+để xem ai bị tiêu chảy
+liên quan đến kháng sinh.
+
+13
+00:00:41,720 --> 00:00:46,760
+Trong nhóm uống hai viên giả dược,
+44,1% bị tiêu chảy.
+
+14
+00:00:46,760 --> 00:00:49,620
+Với một viên men vi sinh
+và một viên giả dược,
+
+15
+00:00:49,620 --> 00:00:52,200
+tỷ lệ này là 28,2%.
+
+16
+00:00:52,380 --> 00:00:54,820
+Với hai viên men vi sinh,
+
+17
+00:00:54,820 --> 00:01:00,051
+liều hằng ngày tăng gấp đôi,
+từ 50 tỷ lên 100 tỷ CFU.
+
+18
+00:01:00,051 --> 00:01:03,340
+Có 15,5% người bị tiêu chảy.
+
+19
+00:01:03,770 --> 00:01:08,850
+Với hỗn hợp này và nhóm bệnh nhân này,
+liều cao hơn cho kết quả tốt hơn.
+
+20
+00:01:08,850 --> 00:01:11,850
+Nếu tăng liều lên 100 lần thì sao?
+
+21
+00:01:12,280 --> 00:01:14,611
+Trong một thử nghiệm khác ở Ấn Độ,
+
+22
+00:01:14,611 --> 00:01:19,080
+559 trẻ đã bị tiêu chảy cấp
+phân nước.
+
+23
+00:01:19,080 --> 00:01:22,600
+Lần này, nhóm nghiên cứu muốn biết
+tiêu chảy kéo dài bao lâu.
+
+24
+00:01:22,780 --> 00:01:28,880
+Cả ba nhóm đều được uống dung dịch
+để bù nước và muối đã mất.
+
+25
+00:01:28,880 --> 00:01:32,460
+Hai nhóm còn được dùng
+cùng một chủng men vi sinh
+
+26
+00:01:32,460 --> 00:01:35,340
+với hai mức liều chênh nhau 100 lần.
+
+27
+00:01:35,520 --> 00:01:38,300
+Cả hai nhóm dùng men vi sinh
+đều hết tiêu chảy
+
+28
+00:01:38,300 --> 00:01:40,980
+sớm hơn nhóm chỉ uống dung dịch bù nước.
+
+29
+00:01:40,980 --> 00:01:42,300
+Nhóm nghiên cứu
+
+30
+00:01:42,300 --> 00:01:46,160
+không thấy khác biệt có ý nghĩa
+thống kê giữa hai mức liều.
+
+31
+00:01:46,590 --> 00:01:50,410
+Một nghiên cứu xem ai sẽ bị tiêu chảy.
+
+32
+00:01:50,410 --> 00:01:53,790
+Nghiên cứu kia xem tiêu chảy
+kéo dài bao lâu.
+
+33
+00:01:53,790 --> 00:01:56,930
+Cả bệnh nhân lẫn vi khuẩn
+cũng khác nhau.
+
+34
+00:01:57,360 --> 00:02:01,180
+Lần tới, khi thấy một con số lớn
+trên nhãn men vi sinh,
+
+35
+00:02:01,180 --> 00:02:03,540
+hãy tìm tên chủng bên cạnh.
+
+36
+00:02:03,540 --> 00:02:08,190
+Ai đã dùng chủng đó trong nghiên cứu?
+Các nhà khoa học đã đo những gì?

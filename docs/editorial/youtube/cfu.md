@@ -7,6 +7,34 @@
 | English | [2:09](cfu-film-en.mp4) | [Two capsules. Three doses?](cfu-poster-en.jpg) | [SRT](cfu-film-en.en.srt) | [SRT](cfu-film-en.ru.srt) |
 | Русский | [1:55](cfu-film-ru.mp4) | [Две капсулы. Три дозы?](cfu-poster-ru.jpg) | [SRT](cfu-film-ru.en.srt) | [SRT](cfu-film-ru.ru.srt) |
 
+## Español
+
+[Subtítulos en español](cfu-film-en.es.srt) · [Miniatura](cfu-poster-es.jpg) · [Vídeo con audio en inglés](https://microbiomefriendly.me/es/myth/more-cfu-means-a-better-probiotic#film)
+
+**¿Más UFC hacen que un probiótico funcione mejor?**
+
+Todos tomaban dos cápsulas al día. ¿Cómo se compararon tres dosis? La clave estaba en lo que contenía cada cápsula. En un hospital, los investigadores registraron quién tuvo diarrea al tomar antibióticos. En otro ensayo, los niños ya tenían diarrea y el equipo midió cuánto duró.
+
+- 00:00 Dos cápsulas y tres grupos
+- 00:19 Qué miden las UFC
+- 00:30 ¿Quién tuvo diarrea?
+- 01:08 ¿Qué pasó al multiplicar la dosis por cien?
+- 01:46 Dos preguntas sobre la cepa
+
+## Tiếng Việt
+
+[Phụ đề tiếng Việt](cfu-film-en.vi.srt) · [Ảnh bìa](cfu-poster-vi.jpg) · [Phim có lời thuyết minh tiếng Anh](https://microbiomefriendly.me/vi/myth/more-cfu-means-a-better-probiotic#film)
+
+**Men vi sinh có nhiều CFU hơn thì hiệu quả hơn không?**
+
+Mỗi người đều uống hai viên nang mỗi ngày. Vậy làm sao các nhà khoa học so sánh được ba mức liều? Câu trả lời nằm bên trong từng viên nang. Một nghiên cứu theo dõi xem ai bị tiêu chảy khi dùng kháng sinh. Trong nghiên cứu khác, trẻ đã bị tiêu chảy nên nhóm nghiên cứu đo xem tình trạng này kéo dài bao lâu.
+
+- 00:00 Hai viên nang và ba nhóm
+- 00:19 CFU cho biết điều gì?
+- 00:30 Ai bị tiêu chảy?
+- 01:08 Điều gì xảy ra khi tăng liều lên 100 lần?
+- 01:46 Hai câu hỏi về chủng vi khuẩn
+
 ## English narration
 
 [Listen to the English recording](cfu-full-en.m4a) · [Transcript](../../../content/myth/more-cfu-means-a-better-probiotic/en.speech.md)
