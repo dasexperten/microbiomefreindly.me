@@ -1,0 +1,73 @@
+1
+00:00:00,000 --> 00:00:03,520
+Researchers checked twenty-one
+probiotic products.
+
+2
+00:00:03,520 --> 00:00:05,940
+How many met all their criteria?
+
+3
+00:00:06,100 --> 00:00:08,580
+First, did the microbes in each
+product
+
+4
+00:00:08,580 --> 00:00:10,260
+match the names on its label?
+
+5
+00:00:10,420 --> 00:00:12,140
+And did the number of live microbes
+
+6
+00:00:12,140 --> 00:00:13,780
+match the amount on the label?
+
+7
+00:00:13,940 --> 00:00:16,620
+They also asked whether microbes
+survived
+
+8
+00:00:16,620 --> 00:00:18,760
+in both lab environments,
+
+9
+00:00:18,760 --> 00:00:22,260
+one representing the stomach and
+the other the intestine.
+
+10
+00:00:22,420 --> 00:00:26,420
+How many products met all three
+criteria together?
+
+11
+00:00:26,580 --> 00:00:29,080
+Four out of twenty-one.
+
+12
+00:00:29,080 --> 00:00:31,600
+Those four matched their labels on
+both counts
+
+13
+00:00:31,600 --> 00:00:35,720
+and contained microbes that
+survived in both environments.
+
+14
+00:00:35,880 --> 00:00:39,560
+Did people who took those products
+feel better?
+
+15
+00:00:39,720 --> 00:00:43,160
+The study tested the products in
+the lab.
+
+16
+00:00:43,160 --> 00:00:45,660
+It did not measure health outcomes
+in people.
