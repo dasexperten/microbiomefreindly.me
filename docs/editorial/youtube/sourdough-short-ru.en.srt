@@ -1,0 +1,25 @@
+1
+00:00:00,000 --> 00:00:02,880
+This bread has been baked.
+
+2
+00:00:02,880 --> 00:00:06,040
+Why is it still fermented?
+
+3
+00:00:06,040 --> 00:00:07,920
+It starts in the dough.
+
+4
+00:00:07,920 --> 00:00:14,160
+Before baking, yeasts and bacteria
+used some of its sugars.
+
+5
+00:00:14,160 --> 00:00:16,040
+Baking changes the loaf.
+
+6
+00:00:16,040 --> 00:00:20,640
+Even after baking, this bread
+is made from fermented dough.

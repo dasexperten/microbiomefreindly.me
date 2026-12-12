@@ -1,0 +1,31 @@
+1
+00:00:00,000 --> 00:00:02,960
+Este pan ya pasó por el horno.
+
+2
+00:00:02,960 --> 00:00:05,440
+¿Por qué sigue siendo
+un pan fermentado?
+
+3
+00:00:05,440 --> 00:00:07,800
+La respuesta está en la masa.
+
+4
+00:00:07,800 --> 00:00:12,640
+En la masa cruda ya actuaban
+las levaduras y las bacterias.
+
+5
+00:00:12,640 --> 00:00:15,440
+Consumían parte de los azúcares
+de la masa.
+
+6
+00:00:15,440 --> 00:00:18,120
+El horneado transforma el pan.
+
+7
+00:00:18,120 --> 00:00:21,760
+Pero no puede deshacer
+la fermentación que ya tuvo lugar.
