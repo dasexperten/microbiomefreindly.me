@@ -67,10 +67,7 @@ sources:
     doi: "10.3945/ajcn.113.073023"
     pmid: "24695892"
 images:
-  card: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-card-ko.webp"
-  cardLine: "발효식품이 정말 효과 있을까?"
-  cardAlt: "발효식품이 정말 효과 있을까? — 오후에 발코니의 작은 탁자에서 한 남성이 케피어 한 그릇을 먹는다"
-  og: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-og-ko.jpg"
+  og: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-og.jpg"
   preview: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-preview.webp"
   previewAlt: "일러스트: 살아 있는 발효물 속 자잘한 기포 사이로 둥근 세포 사슬, 긴 막대균, 커다란 출아 중인 효모가 보인다"
   plate: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-plate-ko.webp"

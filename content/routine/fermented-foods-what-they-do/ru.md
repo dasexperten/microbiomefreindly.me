@@ -62,12 +62,9 @@ sources:
     doi: "10.3945/ajcn.113.073023"
     pmid: "24695892"
 images:
-  card: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-card-ru.webp"
-  cardLine: "Кефир вообще что-то даёт?"
-  cardAlt: "Кефир вообще что-то даёт? — мужчина ест кефир за столиком на своём балконе днём"
-  og: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-og-ru.jpg"
+  og: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-og.jpg"
   preview: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-preview.webp"
-  previewAlt: "Иллюстрация: цепочки круглых клеток, длинные палочки и крупные почкующиеся дрожжи среди мелких пузырьков живой закваски"
+  previewAlt: "Иллюстрация микроорганизмов в закваске: почкующиеся дрожжи, цепочки круглых клеток, палочки и пузырьки газа."
 referral:
   product: ""
   mayaLog: ""

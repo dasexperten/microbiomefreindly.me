@@ -67,10 +67,7 @@ sources:
     doi: "10.3945/ajcn.113.073023"
     pmid: "24695892"
 images:
-  card: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-card-pl.webp"
-  cardLine: "Czy żywność fermentowana działa?"
-  cardAlt: "Czy żywność fermentowana działa? — mężczyzna je miskę kefiru przy stoliku na balkonie po południu"
-  og: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-og-pl.jpg"
+  og: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-og.jpg"
   preview: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-preview.webp"
   previewAlt: "Ilustracja: łańcuszki okrągłych komórek, długie pałeczki i duże pączkujące drożdże wśród drobnych pęcherzyków w żywym fermencie"
   plate: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-plate-pl.webp"

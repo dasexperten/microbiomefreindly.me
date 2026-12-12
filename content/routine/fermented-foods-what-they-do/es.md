@@ -67,10 +67,7 @@ sources:
     doi: "10.3945/ajcn.113.073023"
     pmid: "24695892"
 images:
-  card: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-card-es.webp"
-  cardLine: "¿Lo fermentado sirve de algo?"
-  cardAlt: "¿Lo fermentado sirve de algo? — un hombre come un tazón de kéfir en una mesita de su balcón por la tarde"
-  og: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-og-es.jpg"
+  og: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-og.jpg"
   preview: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-preview.webp"
   previewAlt: "Ilustración: cadenas de células redondas, bacilos largos y levaduras grandes en gemación entre burbujas diminutas de un fermento vivo"
   plate: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-plate-es.webp"

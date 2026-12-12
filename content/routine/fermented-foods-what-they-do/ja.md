@@ -67,10 +67,7 @@ sources:
     doi: "10.3945/ajcn.113.073023"
     pmid: "24695892"
 images:
-  card: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-card-ja.webp"
-  cardLine: "発酵食品は本当に効く？"
-  cardAlt: "発酵食品は本当に効く？ — 午後、男性がバルコニーの小さなテーブルでケフィアを食べている"
-  og: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-og-ja.jpg"
+  og: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-og.jpg"
   preview: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-preview.webp"
   previewAlt: "イラスト：生きた発酵の中、細かな泡にまじって球菌の連なり、長い桿菌、出芽した大きな酵母が並ぶ"
   plate: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-plate-ja.webp"

@@ -67,10 +67,7 @@ sources:
     doi: "10.3945/ajcn.113.073023"
     pmid: "24695892"
 images:
-  card: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-card-vi.webp"
-  cardLine: "Đồ lên men có tác dụng?"
-  cardAlt: "Đồ lên men có tác dụng? — một người đàn ông ăn bát kefir ở chiếc bàn nhỏ trên ban công buổi chiều"
-  og: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-og-vi.jpg"
+  og: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-og.jpg"
   preview: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-preview.webp"
   previewAlt: "Minh họa: những chuỗi tế bào tròn, các que dài và nấm men lớn đang nảy chồi giữa vô số bọt li ti trong một mẻ lên men sống"
   plate: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-plate-vi.webp"

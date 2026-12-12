@@ -67,10 +67,7 @@ sources:
     doi: "10.3945/ajcn.113.073023"
     pmid: "24695892"
 images:
-  card: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-card-uk.webp"
-  cardLine: "Чи справді діє ферментована їжа?"
-  cardAlt: "Чи справді діє ферментована їжа? — чоловік їсть миску кефіру за столиком на балконі пополудні"
-  og: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-og-uk.jpg"
+  og: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-og.jpg"
   preview: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-preview.webp"
   previewAlt: "Ілюстрація: ланцюжки круглих клітин, довгі палички й великі дріжджі, що брунькуються, серед дрібних бульбашок у живому ферменті"
   plate: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-plate-uk.webp"

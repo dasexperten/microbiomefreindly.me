@@ -67,10 +67,7 @@ sources:
     doi: "10.3945/ajcn.113.073023"
     pmid: "24695892"
 images:
-  card: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-card-pt-br.webp"
-  cardLine: "Fermentados funcionam mesmo?"
-  cardAlt: "Fermentados funcionam mesmo? — um homem toma uma tigela de kefir numa mesinha da varanda à tarde"
-  og: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-og-pt-br.jpg"
+  og: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-og.jpg"
   preview: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-preview.webp"
   previewAlt: "Ilustração: cadeias de células redondas, bacilos longos e leveduras grandes brotando entre bolhinhas num fermentado vivo"
   plate: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-plate-pt-br.webp"

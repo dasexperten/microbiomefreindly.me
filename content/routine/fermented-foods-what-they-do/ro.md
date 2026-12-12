@@ -67,10 +67,7 @@ sources:
     doi: "10.3945/ajcn.113.073023"
     pmid: "24695892"
 images:
-  card: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-card-ro.webp"
-  cardLine: "Chiar ajută alimentele fermentate?"
-  cardAlt: "Chiar ajută alimentele fermentate? — un bărbat mănâncă un bol de chefir la o măsuță pe balcon, după-amiaza"
-  og: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-og-ro.jpg"
+  og: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-og.jpg"
   preview: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-preview.webp"
   previewAlt: "Ilustrație: lănțișoare de celule rotunde, bastonașe lungi și drojdii mari care înmuguresc printre bule mici, într-un ferment viu"
   plate: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-plate-ro.webp"

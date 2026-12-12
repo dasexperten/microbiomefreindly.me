@@ -67,10 +67,7 @@ sources:
     doi: "10.3945/ajcn.113.073023"
     pmid: "24695892"
 images:
-  card: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-card-th.webp"
-  cardLine: "ของหมักดองได้ผลจริงไหม?"
-  cardAlt: "ของหมักดองได้ผลจริงไหม? — ผู้ชายกินคีเฟอร์หนึ่งถ้วยที่โต๊ะเล็กบนระเบียงตอนบ่าย"
-  og: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-og-th.jpg"
+  og: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-og.jpg"
   preview: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-preview.webp"
   previewAlt: "ภาพประกอบ: สายเซลล์กลม แท่งยาว และยีสต์ตัวใหญ่ที่กำลังแตกหน่อ อยู่ท่ามกลางฟองอากาศจิ๋วในของหมักที่ยังมีชีวิต"
   plate: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-plate-th.webp"

@@ -68,10 +68,7 @@ sources:
     doi: "10.3945/ajcn.113.073023"
     pmid: "24695892"
 images:
-  card: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-card-zh-hans.webp"
-  cardLine: "发酵食品真的有用吗？"
-  cardAlt: "发酵食品真的有用吗？ — 下午，一位男性在阳台的小桌旁吃一碗开菲尔"
-  og: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-og-zh-hans.jpg"
+  og: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-og.jpg"
   preview: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-preview.webp"
   previewAlt: "插图：活的发酵液里，成串的圆形细胞、长杆菌和正在出芽的大酵母，混在细小的气泡之间"
   plate: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-plate-zh-hans.webp"

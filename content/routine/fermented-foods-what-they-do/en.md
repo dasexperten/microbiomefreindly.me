@@ -62,12 +62,9 @@ sources:
     doi: "10.3945/ajcn.113.073023"
     pmid: "24695892"
 images:
-  card: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-card-en.webp"
-  cardLine: "Do fermented foods really work?"
-  cardAlt: "Do fermented foods really work? — a man eats a bowl of kefir at a small table on his balcony in the afternoon"
-  og: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-og-en.jpg"
+  og: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-og.jpg"
   preview: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-preview.webp"
-  previewAlt: "Illustration: chains of round cells, long rods and large budding yeasts among tiny bubbles in a live ferment"
+  previewAlt: "Illustration of microbes in a ferment, with budding yeast, chains of round cells, rods and bubbles."
 referral:
   product: ""
   mayaLog: ""

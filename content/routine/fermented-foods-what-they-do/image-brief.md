@@ -1,5 +1,9 @@
 # Image brief — Fermented foods: the microbes you eat aren't the point
 
+<!-- curated-image-block -->
+
+**Current artwork, accepted December 2026.** All 18 editions use the shared, text-free macro illustration as the listing thumbnail and once as the article lead. The corresponding 1200 × 630 crop is the shared social image. The localized page title supplies the headline. Keep the illustrated preview and its localized alternative text when updating these editions. Previous portrait cards and their baked questions are retired; the original production notes below are archival. The legacy upload-plan importer leaves this curated image block and its files untouched.
+
 As of: 2026-09-04
 From: Magnus Larsen → Roberta (words) → Marika Nowicka (slot and focus) → Otto (hero) · Lisa (preview)
 

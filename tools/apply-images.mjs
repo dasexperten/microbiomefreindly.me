@@ -16,9 +16,28 @@ const [,, OUT, ...rest] = process.argv;
 const LOCAL = rest.includes('--local'); const only = rest.filter((a) => a !== '--local');
 const plan = JSON.parse(readFileSync(join(OUT, 'upload-plan.json'), 'utf8'));
 const byCluster = {};
-for (const r of plan) { const m = r.key.match(/^mbf\/(articles|bacteria|hubs|ask|myth|routine)\/([^/]+)\/(.+)$/); if (!m) continue; const type = m[1] === 'articles' ? 'news' : m[1]; let url = r.url;
-  if (LOCAL) { const dst = join(ROOT, 'src/assets/img', r.key); mkdirSync(dirname(dst), { recursive: true }); copyFileSync(r.file, dst); url = `/assets/img/${r.key}`; }
-  (byCluster[`${type}/${m[2]}`] ||= {})[m[3]] = url; }
+const curatedClusters = new Map();
+for (const r of plan) {
+  const m = r.key.match(/^mbf\/(articles|bacteria|hubs|ask|myth|routine)\/([^/]+)\/(.+)$/);
+  if (!m) continue;
+  const type = m[1] === 'articles' ? 'news' : m[1];
+  const cluster = `${type}/${m[2]}`;
+  if (!curatedClusters.has(cluster)) {
+    const brief = join(ROOT, 'content', cluster, 'image-brief.md');
+    const curated = existsSync(brief) && readFileSync(brief, 'utf8').includes('<!-- curated-image-block -->');
+    curatedClusters.set(cluster, curated);
+    if (curated) console.info(`  ${cluster}: retaining curated artwork; see image-brief.md before replacing it`);
+  }
+  if (curatedClusters.get(cluster)) continue;
+  let url = r.url;
+  if (LOCAL) {
+    const dst = join(ROOT, 'src/assets/img', r.key);
+    mkdirSync(dirname(dst), { recursive: true });
+    copyFileSync(r.file, dst);
+    url = `/assets/img/${r.key}`;
+  }
+  (byCluster[cluster] ||= {})[m[3]] = url;
+}
 
 let touched = 0;
 for (const [cluster, files] of Object.entries(byCluster)) {

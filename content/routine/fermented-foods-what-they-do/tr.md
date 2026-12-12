@@ -67,10 +67,7 @@ sources:
     doi: "10.3945/ajcn.113.073023"
     pmid: "24695892"
 images:
-  card: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-card-tr.webp"
-  cardLine: "Fermente gıdalar işe yarıyor mu?"
-  cardAlt: "Fermente gıdalar işe yarıyor mu? — bir adam öğleden sonra balkonundaki küçük masada bir kâse kefir içiyor"
-  og: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-og-tr.jpg"
+  og: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-og.jpg"
   preview: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-preview.webp"
   previewAlt: "İllüstrasyon: canlı bir fermentte minik kabarcıkların arasında yuvarlak hücre zincirleri, uzun çubuklar ve tomurcuklanan iri mayalar"
   plate: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-plate-tr.webp"

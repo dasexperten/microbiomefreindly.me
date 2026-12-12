@@ -67,10 +67,7 @@ sources:
     doi: "10.3945/ajcn.113.073023"
     pmid: "24695892"
 images:
-  card: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-card-tl.webp"
-  cardLine: "Epektibo ba ang fermented foods?"
-  cardAlt: "Epektibo ba ang fermented foods? — kumakain ang isang lalaki ng kefir sa maliit na mesa sa balkonahe niya sa hapon"
-  og: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-og-tl.jpg"
+  og: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-og.jpg"
   preview: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-preview.webp"
   previewAlt: "Ilustrasyon: mga kadena ng bilog na selula, mahahabang rod at malalaking umuusbong na yeast sa gitna ng maliliit na bula sa buhay na ferment"
   plate: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-plate-tl.webp"

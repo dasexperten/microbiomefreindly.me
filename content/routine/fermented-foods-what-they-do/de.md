@@ -67,10 +67,7 @@ sources:
     doi: "10.3945/ajcn.113.073023"
     pmid: "24695892"
 images:
-  card: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-card-de.webp"
-  cardLine: "Bringt Fermentiertes wirklich etwas?"
-  cardAlt: "Bringt Fermentiertes wirklich etwas? — ein Mann isst nachmittags Kefir an einem kleinen Tisch auf seinem Balkon"
-  og: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-og-de.jpg"
+  og: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-og.jpg"
   preview: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-preview.webp"
   previewAlt: "Illustration: Ketten runder Zellen, lange Stäbchen und große sprossende Hefen zwischen winzigen Bläschen in einem lebendigen Ferment"
   plate: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-plate-de.webp"

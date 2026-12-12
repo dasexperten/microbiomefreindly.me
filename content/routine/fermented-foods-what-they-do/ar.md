@@ -67,10 +67,7 @@ sources:
     doi: "10.3945/ajcn.113.073023"
     pmid: "24695892"
 images:
-  card: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-card-ar.webp"
-  cardLine: "هل تنفع الأطعمة المخمّرة حقاً؟"
-  cardAlt: "هل تنفع الأطعمة المخمّرة حقاً؟ — رجل يأكل كأس كفير على طاولة صغيرة في شرفته بعد الظهر"
-  og: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-og-ar.jpg"
+  og: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-og.jpg"
   preview: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-preview.webp"
   previewAlt: "رسم توضيحي: سلاسل من خلايا مستديرة وعصيات طويلة وخمائر كبيرة تتبرعم بين فقاعات دقيقة في تخمير حي"
   plate: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-plate-ar.webp"

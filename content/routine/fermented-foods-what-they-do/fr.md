@@ -67,10 +67,7 @@ sources:
     doi: "10.3945/ajcn.113.073023"
     pmid: "24695892"
 images:
-  card: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-card-fr.webp"
-  cardLine: "Les aliments fermentés, ça marche ?"
-  cardAlt: "Les aliments fermentés, ça marche ? — un homme mange un bol de kéfir à une petite table sur son balcon l'après-midi"
-  og: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-og-fr.jpg"
+  og: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-og.jpg"
   preview: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-preview.webp"
   previewAlt: "Illustration : des chaînettes de cellules rondes, de longs bâtonnets et de grosses levures en bourgeonnement parmi de minuscules bulles, dans un ferment vivant"
   plate: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-plate-fr.webp"

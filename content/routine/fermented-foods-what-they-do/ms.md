@@ -67,10 +67,7 @@ sources:
     doi: "10.3945/ajcn.113.073023"
     pmid: "24695892"
 images:
-  card: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-card-ms.webp"
-  cardLine: "Makanan fermentasi betul-betul berkesan?"
-  cardAlt: "Makanan fermentasi betul-betul berkesan? — seorang lelaki makan semangkuk kefir di meja kecil di balkoninya"
-  og: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-og-ms.jpg"
+  og: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-og.jpg"
   preview: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-preview.webp"
   previewAlt: "Ilustrasi: rantai sel bulat, batang panjang dan yis besar yang bertunas antara gelembung halus dalam tapaian yang hidup"
   plate: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-plate-ms.webp"
