@@ -165,8 +165,6 @@ Còn có một mẹo sinh tồn nữa. Browne và cộng sự ở Viện Sanger 
 
 Chính ngành ấy cũng chứa vài mầm bệnh nghiêm trọng nhất mà chúng ta mang trong người. Clostridioides difficile là một thành viên Bacillota sinh bào tử, chiếm lấy đại tràng sau khi kháng sinh dọn sạch các đối thủ của nó. Trong chương trình giám sát chủ động ở 10 [s12] vùng của Hoa Kỳ, Lessa và cộng sự ước tính 453.000 [s12] ca nhiễm và khoảng 29.000 [s12] ca tử vong chỉ riêng trong năm 2011 [s12]; 65,8 % [s12] số ca liên quan đến chăm sóc y tế, và người từ 65 [s12] tuổi trở lên có tỷ số tỷ lệ mắc là 8,65 [s12] so với người trẻ hơn. Staphylococcus aureus là ví dụ thường ngày còn lại: bài tổng quan của Wertheim ghi nhận người mang vi khuẩn ở mũi có nguy cơ cao hơn sẽ nhiễm trùng bằng chính chủng của mình, và tình trạng kháng kháng sinh ngày càng tăng của mầm bệnh này làm việc điều trị khó hơn trên toàn thế giới [s13].
 
-Hãy để ý điều mà hai kẻ này có chung với những thành viên hữu ích ở trên: bào tử, vách dày, sự dai dẳng. Chính các đặc tính khiến Bacillota là đồng minh bền bỉ cũng khiến mầm bệnh của nó khó dọn sạch.
-
 ## Tỷ lệ béo phì, nói cho sòng phẳng
 
 Giờ đến cái biểu đồ cột. Năm 2006 [s9], Ley, Turnbaugh, Klein và Gordon báo cáo trên Nature rằng 12 [s9] người béo phì tình nguyện mang tỷ lệ Bacteroidetes thấp hơn người gầy, và tỷ lệ ấy tăng lên khi họ giảm cân bằng hai [s9] chế độ ăn ít calo. Nghiên cứu đi kèm trên chuột thấy rằng một hệ vi sinh vật “béo phì” rút được nhiều năng lượng hơn từ thức ăn, và đặc tính ấy truyền được sang chuột vô khuẩn [s10]. Từ những bài báo đó, tỷ lệ Firmicutes/Bacteroidetes đi vào văn hóa đại chúng như một cái núm vặn béo — gầy.

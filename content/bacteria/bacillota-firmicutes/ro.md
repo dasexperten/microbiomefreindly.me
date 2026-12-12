@@ -165,8 +165,6 @@ Mai există și un truc de supraviețuire. Browne și colegii de la Institutul S
 
 Aceeași încrengătură adăpostește unii dintre cei mai serioși patogeni pe care îi purtăm. Clostridioides difficile este un membru formator de spori al încrengăturii Bacillota, care ia colonul în stăpânire după ce antibioticele îi înlătură competitorii. În supravegherea activă din 10 [s12] regiuni ale Statelor Unite, Lessa și colegii au estimat 453.000 [s12] de infecții și circa 29.000 [s12] de decese numai în 2011 [s12]; 65,8 % [s12] dintre cazuri au fost legate de îngrijirea medicală, iar oamenii de 65 [s12] de ani și peste au avut un raport de rate de 8,65 [s12] față de adulții mai tineri. Staphylococcus aureus este celălalt exemplu de zi cu zi: sinteza lui Wertheim notează că purtătorii nazali au un risc mai mare de a ajunge la o infecție cu propria tulpină și că rezistența crescândă a acestui patogen la antibiotice complică tratamentul în toată lumea [s13].
 
-Observă ce au aceștia doi în comun cu membrii folositori de mai sus: sporul, peretele gros, statornicia. Însușirile care fac din Bacillota aliați rezistenți fac și ca patogenii ei să fie greu de înlăturat.
-
 ## Raportul obezității, cinstit
 
 Acum, graficul cu bare. În 2006 [s9], Ley, Turnbaugh, Klein și Gordon au raportat în Nature că 12 [s9] voluntari obezi purtau o proporție mai mică de Bacteroidetes decât oamenii slabi și că proporția a crescut pe măsură ce au slăbit ținând două [s9] diete hipocalorice. Studiul pereche, pe șoareci, a găsit că o microbiotă „obeză” scotea mai multă energie din mâncare și că însușirea se transmitea la șoareci fără germeni [s10]. Din acele lucrări a intrat raportul Firmicutes/Bacteroidetes în cultura populară, ca un buton gras-slab.

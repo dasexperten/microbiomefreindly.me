@@ -165,8 +165,6 @@ Bir de hayatta kalma numarası var. Sanger Enstitüsü'nden Browne ve arkadaşla
 
 Aynı şube, taşıdığımız en ciddi patojenlerden bazılarını da barındırır. Clostridioides difficile, antibiyotikler rakiplerini temizledikten sonra kolonu ele geçiren, spor yapan bir Bacillota üyesidir. ABD'nin 10 [s12] bölgesinde yürütülen etkin izlemede Lessa ve arkadaşları yalnızca 2011'de [s12] tahminen 453.000 [s12] enfeksiyon ve yaklaşık 29.000 [s12] ölüm hesapladı; vakaların %65,8'i [s12] sağlık hizmetiyle ilişkiliydi ve 65 [s12] yaş ve üzerindekilerin hızı, daha genç yetişkinlere kıyasla 8,65 [s12] kat yüksekti. Staphylococcus aureus ise günlük hayattan öbür örnektir: Wertheim'in derlemesi, burunda taşıyıcı olanların kendi suşlarıyla enfeksiyona ilerleme riskinin daha yüksek olduğunu ve bu patojenin artan antibiyotik direncinin tedaviyi dünya genelinde zorlaştırdığını belirtir [s13].
 
-Bu ikisinin, yukarıdaki yararlı üyelerle neyi paylaştığına dikkat edin: spor, kalın duvar, kalıcılık. Bacillota'yı dayanıklı bir müttefik yapan özellikler, patojenlerini de temizlemesi güç kılar.
-
 ## Obezite oranı, dürüstçe
 
 Şimdi çubuk grafiğe gelelim. 2006'da [s9] Ley, Turnbaugh, Klein ve Gordon, Nature dergisinde 12 [s9] obez gönüllünün zayıf insanlara göre daha düşük bir Bacteroidetes payı taşıdığını ve bu payın, iki [s9] düşük kalorili diyetle kilo verdikçe yükseldiğini bildirdi. Eşlik eden fare çalışması, «obez» bir mikrobiyomun yiyecekten daha çok enerji çıkardığını ve bu özelliğin mikropsuz farelere aktarıldığını buldu [s10]. Bu makalelerden yola çıkarak Firmicutes/Bacteroidetes oranı, popüler kültüre şişman-zayıf düğmesi olarak girdi.

@@ -160,8 +160,6 @@ There is also a survival trick. Browne and colleagues at the Sanger Institute ma
 
 The same phylum holds some of the most serious pathogens we carry. Clostridioides difficile is a spore-forming Bacillota member that takes over the colon after antibiotics clear its competitors. In active surveillance across 10 [s12] US regions, Lessa and colleagues estimated 453,000 [s12] infections and about 29,000 [s12] deaths in 2011 [s12] alone; 65.8 % [s12] of cases were healthcare-associated, and people 65 [s12] or older had a rate ratio of 8.65 [s12] compared with younger adults. Staphylococcus aureus is the other everyday example: the Wertheim review notes that nasal carriers have a higher risk of going on to infection with their own strain, and that the pathogen's rising antibiotic resistance complicates treatment worldwide [s13].
 
-Note what these two have in common with the helpful members above: the spore, the thick wall, the persistence. The traits that make Bacillota resilient allies also make its pathogens hard to clear.
-
 ## The obesity ratio, honestly
 
 Now the bar chart. In 2006 [s9] Ley, Turnbaugh, Klein and Gordon reported in Nature that 12 [s9] obese volunteers carried a lower share of Bacteroidetes than lean people, and that the share rose as they lost weight on two [s9] low-calorie diets. The companion mouse study found that an "obese" microbiome extracted more energy from food and that the trait transferred to germ-free mice [s10]. From those papers the Firmicutes/Bacteroidetes ratio entered popular culture as a fat-versus-thin dial.

@@ -165,8 +165,6 @@ Jest też sztuczka przetrwania. Browne i współpracownicy z Instytutu Sangera
 
 Ten sam typ mieści część najgroźniejszych patogenów, jakie nosimy. Clostridioides difficile to tworzący przetrwalniki przedstawiciel Bacillota, który przejmuje okrężnicę, gdy antybiotyk usunie jego konkurentów. W czynnym nadzorze w 10 [s12] regionach Stanów Zjednoczonych Lessa i współpracownicy oszacowali 453 000 [s12] zakażeń i około 29 000 [s12] zgonów w samym 2011 roku [s12]; 65,8 % [s12] przypadków było związanych z opieką zdrowotną, a osoby w wieku 65 [s12] lat i starsze miały iloraz częstości 8,65 [s12] w porównaniu z młodszymi dorosłymi. Staphylococcus aureus to drugi codzienny przykład: przegląd Wertheima zauważa, że nosiciele nosowi mają wyższe ryzyko późniejszego zakażenia własnym szczepem, a rosnąca oporność tego patogenu na antybiotyki komplikuje leczenie na całym świecie [s13].
 
-Zwróć uwagę, co łączy te dwa gatunki z pożytecznymi przedstawicielami powyżej: przetrwalnik, gruba ściana, wytrwałość. Cechy, które czynią Bacillota odpornymi sojusznikami, czynią też ich patogeny trudnymi do usunięcia.
-
 ## Wskaźnik otyłości, uczciwie
 
 Teraz ten wykres słupkowy. W 2006 roku [s9] Ley, Turnbaugh, Klein i Gordon donieśli w Nature, że 12 [s9] ochotników z otyłością miało niższy udział Bacteroidetes niż osoby szczupłe i że udział ten rósł, gdy chudli na dwóch [s9] dietach niskokalorycznych. Towarzysząca praca na myszach wykazała, że mikrobiom „otyły” wyciągał z jedzenia więcej energii i że cecha ta przenosiła się na myszy bezzarazkowe [s10]. Z tych prac stosunek Firmicutes do Bacteroidetes wszedł do kultury popularnej jako pokrętło „gruby kontra chudy”.
