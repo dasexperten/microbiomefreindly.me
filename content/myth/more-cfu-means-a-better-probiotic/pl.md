@@ -1,6 +1,6 @@
 ---
-title: "Więcej bakterii znaczy lepiej? 100× nie zmieniło nic"
-meta: "Większa liczba żywych bakterii w dawce, czyli JTK, sprzedaje probiotyki. Badania mówią inaczej: podwojenie raz pomogło, stukrotny skok nie zmienił nic."
+title: "Czy więcej CFU oznacza skuteczniejszy probiotyk?"
+meta: "W jednym badaniu liczono, u ilu dorosłych wystąpiła biegunka. W drugim mierzono czas jej trwania u dzieci."
 kicker: "Sprawdzamy mit"
 type: myth
 topic: gut
@@ -15,11 +15,11 @@ seo:
   pulled: "2026-09-17 — not reached within the report budget"
 author: magnus-larsen
 voice: greger
-answer: "Częściowo prawda. Dawka ma znaczenie, ale tylko w obrębie jednego szczepu i jednego efektu. W jednym badaniu 100 miliardów JTK (jednostek tworzących kolonie) pobiło 50 miliardów przy biegunce po antybiotykach; w innym stukrotny skok tego samego organizmu nie zmienił nic u dzieci z ostrą biegunką. Liczba na etykiecie mówi o ilości, nie o dowodach."
+answer: "W grupie dorosłych przyjmujących większą dawkę mieszanki dwóch szczepów biegunka występowała rzadziej. U dzieci, które już miały biegunkę, badacze nie wykryli istotnej statystycznie różnicy między dawkami innego preparatu."
 keyFacts:
   - fact: "W badaniu z losowaniem, podwójnie ślepą próbą i szukaniem dawki u 255 pacjentów szpitalnych dwie kapsułki dziennie mieszanki Lactobacillus acidophilus CL1285 i Lactobacillus casei LBC80R (100 miliardów JTK) obniżyły biegunkę po antybiotykach do 15,5 % wobec 28,2 % przy jednej kapsułce (50 miliardów JTK) i 44,1 % przy placebo."
     source: s2
-  - fact: "U 559 indyjskich dzieci z ostrą biegunką wodnistą Lactobacillus rhamnosus GG w dawce 10¹⁰ JTK i w dawce 10¹² JTK pobił samo nawadnianie doustne — i nie różnił się między sobą."
+  - fact: "Wszystkie dzieci w badaniu (559) otrzymywały doustny płyn nawadniający. Dwie grupy dodatkowo dostawały LGG dwa razy dziennie po 10¹⁰ lub 10¹² CFU na dawkę. W obu grupach biegunka trwała krócej niż w grupie otrzymującej wyłącznie płyn."
     source: s3
   - fact: "U 75 osób z łagodnym i umiarkowanym wrzodziejącym zapaleniem jelita grubego, którym podawano Lactobacillus rhamnosus GG jako jedyne leczenie przez miesiąc, w dawce 1,2 × 10¹⁰ JTK dziennie albo dwa razy większej, między dawkami nie pojawiła się żadna różnica w skuteczności ani bezpieczeństwie."
     source: s4
@@ -31,9 +31,9 @@ keyFacts:
     source: s1
 faq:
   - q: "Czyli czy kiedykolwiek warto dopłacić za wyższą liczbę JTK?"
-    a: "Czasem, i tylko wtedy, gdy mówi to badanie tego szczepu. Najczystszy przykład to szpitalna mieszanka, w której podwojenie dawki dziennej z 50 do 100 miliardów JTK mniej więcej o połowę zmniejszyło biegunkę po antybiotykach i obniżyło biegunkę związaną z Clostridioides difficile z 9,4 % do 1,2 % [s2]. To jedna mieszanka, jedno miejsce, jeden efekt. To dowód o tym produkcie, a nie reguła o półce."
-  - q: "Dlaczego stukrotnie większa dawka miałaby nie zrobić nic?"
-    a: "Bo krokiem ograniczającym zwykle nie jest to, ile komórek połkniesz. Jest nim to, ile przeżyje żołądek i żółć — tolerancja sztucznych warunków przewodu pokarmowego różni się między szczepami [s7] — czy szczep ma w ogóle mechanizm dla efektu, na którym ci zależy, i czy twoja własna społeczność pozwoli mu osiąść. Kiedy dotrze już dość komórek, żeby wyzwolić efekt, dokładanie kolejnych nie ma czego wyzwalać — i to właśnie znalazło badanie 559 dzieci, w którym 10¹⁰ JTK i 10¹² JTK tego samego organizmu nie różniły się istotnie w żadnej mierzonej mierze [s3]."
+    a: "Czasem, i tylko wtedy, gdy mówi to badanie tego szczepu. Najczystszy przykład to szpitalna mieszanka, w której podwojenie dawki dziennej z 50 do 100 miliardów JTK mniej więcej o połowę zmniejszyło biegunkę po antybiotykach i obniżyło biegunkę związaną z Clostridioides difficile z 9,4 % do 1,2 % [s2]. To dowód o tym produkcie, a nie reguła o półce."
+  - q: "Co pokazało porównanie dawek różniących się stukrotnie?"
+    a: "Różnica między dawkami nie była istotna statystycznie. Nie dowodzi to równoważności dawek ani nie wyjaśnia mechanizmu działania. [s3]"
   - q: "Czy produkt z większą liczbą szczepów jest lepszy niż z mniejszą?"
     a: "Nie jako reguła. Przegląd 65 badań z losowaniem u 10 863 osób w ośmiu wskazaniach porównał pojedyncze szczepy z mieszankami zawierającymi ten sam szczep i w większości przypadków były równoważne [s6]. Tam, gdzie się różniły, szło to w obie strony: sam Lactobacillus rhamnosus GG chronił przed martwiczym zapaleniem jelit lepiej niż dwie mieszanki, które też go zawierały, a GG połączony z Bifidobacterium lactis Bb12 pobił sam GG w usuwaniu Helicobacter pylori. Liczba szczepów, jak liczba komórek, to specyfikacja — nie wynik."
   - q: "Czy JTK na opakowaniu to JTK, które połykam?"
@@ -87,11 +87,7 @@ images:
   cardAlt: "Czy większa liczba jest lepsza? — mężczyzna z pustymi rękami w dziale warzywnym późnym rankiem"
   og: "/assets/img/mbf/myth/more-cfu-means-a-better-probiotic/more-cfu-means-a-better-probiotic-og-pl.jpg"
   preview: "/assets/img/mbf/myth/more-cfu-means-a-better-probiotic/more-cfu-means-a-better-probiotic-preview.webp"
-  previewAlt: "Ilustracja: małe skupisko pałeczkowatych bakterii obok stukrotnie większego tłumu tych samych pałeczek, na gładkim śluzie"
-  plate: "/assets/img/mbf/myth/more-cfu-means-a-better-probiotic/more-cfu-means-a-better-probiotic-plate-pl.webp"
-  plateLines: "Najpierw — podwojenie dawki raz pomogło · Potem — ten sam szczep, dużo więcej · Efekt — 100× więcej nie zmieniło nic"
-  hero: "/assets/img/mbf/myth/more-cfu-means-a-better-probiotic/more-cfu-means-a-better-probiotic-hero.webp"
-  heroAlt: "Ilustracja: pałeczkowate bakterie probiotyczne na śluzie jelita; po podwojonej grupie wyściółka jest spokojniejsza, ale po stukrotnie większym tłumie nie zmienia się wcale"
+  previewAlt: "Ilustracja dwóch grup bakterii w kształcie pałeczek."
 referral:
   product: ""
   mayaLog: ""
@@ -104,27 +100,23 @@ gates:
 status: published
 ---
 
-Przejdź alejką z suplementami, a przejdziesz przez wyścig zbrojeń. Każde opakowanie niesie liczbę jednostek tworzących kolonie, ta rośnie z sezonu na sezon, jest wydrukowana większą czcionką niż nazwa szczepu, do którego należy, i jest jedyną rzeczą na pudełku, którą kupujący może porównać bez dyplomu z biologii. Właśnie dlatego się ją porównuje — i właśnie dlatego myli.
-
-**Werdykt: częściowo prawda.** Dawka jest realna i w co najmniej jednym dobrze przeprowadzonym badaniu więcej tego samego organizmu dało lepszy wynik. Ale użyteczna dawka jest właściwością konkretnego szczepu wycelowanego w konkretny efekt. Poza tą parą większa liczba JTK to specyfikacja, a nie korzyść.
+W jednym badaniu liczono, u ilu dorosłych wystąpiła biegunka. W drugim mierzono czas jej trwania u dzieci. [s2] [s3]
 
 ## Gdzie więcej naprawdę było lepiej
 
-Najmocniejszym argumentem za tym mitem jest badanie z losowaniem, podwójnie ślepą próbą, placebo i szukaniem dawki u 255 dorosłych pacjentów szpitalnych rozpoczynających antybiotyki [s2]. Oba ramiona czynne dostały tę samą mieszankę *Lactobacillus acidophilus* CL1285 i *Lactobacillus casei* LBC80R; wszyscy połykali dwie kapsułki dziennie, a jedyną zmienną było to, czy organizmy zawierała jedna z nich, czy obie. Każda czynna kapsułka mieściła 50 miliardów JTK, więc ramię wysokie brało 100 miliardów JTK dziennie [s2]. Biegunka po antybiotykach pojawiła się u 15,5 % grupy ze 100 miliardami JTK, u 28,2 % grupy z 50 miliardami JTK i u 44,1 % placebo [s2]. Przy biegunce związanej z *Clostridioides difficile* przepaść była jeszcze większa: 1,2 %, 9,4 % i 23,8 % [s2].
+Najmocniejszym argumentem za tym mitem jest badanie z losowaniem, podwójnie ślepą próbą, placebo i szukaniem dawki u 255 dorosłych pacjentów szpitalnych rozpoczynających antybiotyki [s2]. Oba ramiona czynne dostały tę samą mieszankę *Lactobacillus acidophilus* CL1285 i *Lactobacillus casei* LBC80R. Wszyscy przyjmowali dwie kapsułki dziennie. Zależnie od grupy były to dwie kapsułki probiotyku, jedna probiotyku i jedna placebo albo dwie placebo. Każda czynna kapsułka mieściła 50 miliardów JTK, więc ramię wysokie brało 100 miliardów JTK dziennie [s2]. Biegunka po antybiotykach pojawiła się u 15,5 % grupy ze 100 miliardami JTK, u 28,2 % grupy z 50 miliardami JTK i u 44,1 % placebo [s2]. Przy biegunce związanej z *Clostridioides difficile* przepaść była jeszcze większa: 1,2 %, 9,4 % i 23,8 % [s2].
 
 To prawdziwa zależność od dawki. To też odpowiedź na jedno pytanie — ta mieszanka, ta para dawek, to powikłanie, w szpitalu. Nic w tym nie upoważnia do ogólnego prawa o probiotykach.
 
-## Gdzie więcej nie zmieniło nic
+## Co pokazało porównanie dawek różniących się stukrotnie?
 
-Przeprowadź to samo doświadczenie na innym szczepie i innym efekcie, a krzywa się spłaszcza. U 559 indyjskich dzieci hospitalizowanych z ostrą biegunką wodnistą trzy ramiona porównywały sam doustny płyn nawadniający z nawadnianiem plus *Lactobacillus rhamnosus* GG w dawce 10¹⁰ JTK albo 10¹² JTK dwa razy dziennie [s3]. Oba ramiona probiotyczne skróciły biegunkę, zmniejszyły zapotrzebowanie na płyny dożylne i skróciły pobyt w szpitalu wobec kontroli. Między dwiema dawkami — przy stukrotnej różnicy — nie było żadnej istotnej różnicy [s3].
+Wszystkie dzieci w badaniu (559) otrzymywały doustny płyn nawadniający. Dwie grupy dodatkowo dostawały *Lactobacillus rhamnosus* GG dwa razy dziennie po 10¹⁰ lub 10¹² CFU na dawkę. W obu grupach biegunka trwała krócej niż w grupie otrzymującej wyłącznie płyn. [s3]
 
-Ta sama płaska krzywa pojawiła się w nieswoistym zapaleniu jelit. Siedemdziesięcioro pięcioro osób z łagodnym i umiarkowanym wrzodziejącym zapaleniem jelita grubego weszło do otwartego badania z losowaniem nad *Lactobacillus rhamnosus* GG jako jedynym leczeniem przez miesiąc, w dawce 1,2 × 10¹⁰ JTK dziennie albo dwa razy większej [s4]. Obie grupy dawkowe poprawiły się istotnie wobec własnego punktu wyjścia i nie rozdzieliła ich ani skuteczność, ani bezpieczeństwo [s4]. Nie było ramienia placebo, więc ta poprawa nie jest dowodem, że wywołał ją probiotyk — ale chodzi o porównanie dwóch dawek, a dawki się nie różniły.
+Różnica między dawkami nie była istotna statystycznie. Nie dowodzi to równoważności dawek ani nie wyjaśnia mechanizmu działania. [s3]
 
-Stukrotność to nie błąd zaokrąglenia. Kiedy stukrotność nic nie kupuje, krokiem ograniczającym nigdy nie była liczba.
+Siedemdziesięcioro pięcioro osób z łagodnym i umiarkowanym wrzodziejącym zapaleniem jelita grubego weszło do otwartego badania z losowaniem nad *Lactobacillus rhamnosus* GG jako jedynym leczeniem przez miesiąc, w dawce 1,2 × 10¹⁰ JTK dziennie albo dwa razy większej [s4]. Obie grupy dawkowe poprawiły się istotnie wobec własnego punktu wyjścia i nie rozdzieliła ich ani skuteczność, ani bezpieczeństwo [s4]. Nie było ramienia placebo, więc ta poprawa nie jest dowodem, że wywołał ją probiotyk — ale chodzi o porównanie dwóch dawek, a dawki się nie różniły.
 
 ## Dlaczego dawkę ustala szczep i choroba, a nie liczba
-
-Połknięte komórki rzadko są wąskim gardłem. Jest nim przetrwanie kwasu żołądkowego i żółci, a tolerancja sztucznych warunków przewodu pokarmowego różni się między szczepami nawet w produktach sprzedawanych pod tą samą nazwą gatunku [s7]. Jest nim też to, czy szczep ma jakikolwiek mechanizm dla rzeczy, której chcesz — adhezynę, bakteriocynę, sygnał odpornościowy. I to, czy twoja własna społeczność pozwoli przybyszowi osiąść. Kiedy dotrze dość komórek, by pociągnąć za tę dźwignię, dodatkowe komórki nie mają drugiej dźwigni do pociągnięcia.
 
 Dlatego piśmiennictwo wciąż ląduje na szczepie, a nie na liczbie. Przegląd systematyczny 228 badań z losowaniem stwierdził, że skuteczność probiotyków zależy i od szczepu, i od choroby: w obrębie jednego gatunku jedne szczepy wyraźnie zapobiegały biegunce po antybiotykach u dorosłych, a inne nie pokazywały niczego, a pojedyncze szczepy mocno różniły się działaniem między chorobami [s5]. Łączenie według rodzaju — tak, jak łączy półka i większość tekstów marketingowych — to zakopuje.
 

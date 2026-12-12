@@ -1,6 +1,6 @@
 ---
-title: "More CFU is better? Not when 100× changed nothing"
-meta: "A bigger CFU count — more live bacteria per dose — sells probiotics. Trials disagree: doubling once helped, a hundredfold jump changed nothing."
+title: "Does a higher probiotic dose give better results?"
+meta: "In adults taking antibiotics, fewer developed diarrhoea on the higher dose of one blend. A trial in children tested how long existing diarrhoea lasted."
 kicker: "Myth check"
 type: myth
 topic: gut
@@ -10,11 +10,11 @@ date: 2026-09-04
 asOf: 2026-09-04
 author: magnus-larsen
 voice: greger
-answer: "Partly true. Dose matters, but only inside one strain and one outcome. In one trial 100 billion CFU beat 50 billion for antibiotic-associated diarrhoea; in another, a hundredfold jump in the same organism changed nothing in children with acute diarrhoea. A label number is a claim about quantity, not about evidence."
+answer: "In adults starting antibiotics, fewer developed diarrhoea on the higher daily dose of a two-strain blend. In children who already had diarrhoea, adding one strain to oral rehydration shortened the illness at both doses studied. The difference in duration between those doses was not statistically significant."
 keyFacts:
   - fact: "In a randomised double-blind dose-ranging trial in 255 hospital inpatients, two probiotic capsules a day of a Lactobacillus acidophilus CL1285 and Lactobacillus casei LBC80R blend (100 billion CFU) lowered antibiotic-associated diarrhoea to 15.5 % against 28.2 % for one capsule (50 billion CFU) and 44.1 % for placebo."
     source: s2
-  - fact: "In 559 Indian children with acute watery diarrhoea, Lactobacillus rhamnosus GG at 10¹⁰ CFU and at 10¹² CFU both beat oral rehydration alone — and were no different from each other."
+  - fact: "Among 559 children with acute watery diarrhoea, illness was shorter with oral rehydration plus Lactobacillus rhamnosus GG than with oral rehydration alone. The trial found no statistically significant difference in duration between 10¹⁰ and 10¹² CFU per dose, each given twice daily."
     source: s3
   - fact: "In 75 people with mild-to-moderate ulcerative colitis given Lactobacillus rhamnosus GG as sole therapy for one month, at 1.2 × 10¹⁰ CFU a day or double that, no difference in efficacy or safety appeared between the two doses."
     source: s4
@@ -26,9 +26,9 @@ keyFacts:
     source: s1
 faq:
   - q: "So is a higher CFU count ever worth paying for?"
-    a: "Sometimes, and only when a trial of that strain says so. The clearest example is a hospital blend where doubling the daily dose from 50 billion to 100 billion CFU roughly halved antibiotic-associated diarrhoea and cut Clostridioides difficile-associated diarrhoea from 9.4 % to 1.2 % [s2]. That is one blend, one setting, one outcome. It is evidence about that product, not a rule about the shelf."
-  - q: "Why would a hundredfold larger dose do nothing?"
-    a: "Because the limiting step is usually not how many cells you swallow. It is how many survive the stomach and bile — tolerance of simulated gastrointestinal conditions varies from strain to strain [s7] — whether the strain has any mechanism for the outcome you care about, and whether your own resident community lets it settle at all. Once enough cells arrive to trigger the effect, adding more has nothing left to trigger — which is what a trial of 559 children found when 10¹⁰ CFU and 10¹² CFU of the same organism showed no significant difference on any outcome measured [s3]."
+    a: "In one hospital trial, antibiotic-associated diarrhoea occurred in 15.5% of adults who took 100 billion CFU of a two-strain blend daily, compared with 28.2% on 50 billion and 44.1% on placebo. That comparison applies to the blend, daily doses and patients studied. [s2]"
+  - q: "What did the hundredfold dose comparison show?"
+    a: "Children in both groups receiving the strain GG alongside oral rehydration had shorter episodes of diarrhoea on average than those receiving oral rehydration alone. The researchers did not detect a significant difference in duration between the two probiotic doses. Whether there is a lowest effective dose remains open. [s3]"
   - q: "Is a product with more strains better than one with fewer?"
     a: "Not as a rule. A review of 65 randomised trials in 10,863 people across eight indications compared single strains against mixtures containing the same strain, and in most cases the two were equivalent [s6]. Where they did differ it went both ways: Lactobacillus rhamnosus GG alone was more protective against necrotising enterocolitis than two mixtures that also contained it, while GG combined with Bifidobacterium lactis Bb12 beat GG alone for eradicating Helicobacter pylori. Count of strains, like count of cells, is a specification — not a result."
   - q: "Does the CFU on the pack mean the CFU I swallow?"
@@ -82,11 +82,7 @@ images:
   cardAlt: "Is a bigger number better? — a man empty-handed in the produce aisle late in the morning"
   og: "/assets/img/mbf/myth/more-cfu-means-a-better-probiotic/more-cfu-means-a-better-probiotic-og-en.jpg"
   preview: "/assets/img/mbf/myth/more-cfu-means-a-better-probiotic/more-cfu-means-a-better-probiotic-preview.webp"
-  previewAlt: "Illustration: a small cluster of rod-shaped bacteria beside a crowd of the same rods a hundred times larger, on smooth mucus"
-  plate: "/assets/img/mbf/myth/more-cfu-means-a-better-probiotic/more-cfu-means-a-better-probiotic-plate-en.webp"
-  plateLines: "First — doubling the dose helped once · Then — the same strain, far more of it · So — 100× more changed nothing"
-  hero: "/assets/img/mbf/myth/more-cfu-means-a-better-probiotic/more-cfu-means-a-better-probiotic-hero.webp"
-  heroAlt: "Illustration: rod-shaped probiotic bacteria on gut mucus; a doubled group leaves the lining calmer, but a crowd a hundred times larger leaves it no different"
+  previewAlt: "Illustration of two groups of rod-shaped bacteria."
 referral:
   product: ""
   mayaLog: ""
@@ -99,29 +95,27 @@ gates:
 status: published
 ---
 
-Walk down any supplement aisle and you are walking through an arms race. Every pack carries a colony-forming-unit count, it climbs from one season to the next, it is printed larger than the strain name it belongs to, and it is the one thing on the box a shopper can compare without a biology degree. That is precisely why it gets compared — and precisely why it misleads.
+Two adults could each take two capsules a day and receive different amounts of a probiotic. In one hospital trial, the researchers changed how many of the capsules contained a two-strain blend. The rest contained placebo. [s2]
 
-**Verdict: partly true.** Dose is real, and in at least one well-run trial more of the same organism did produce a better result. But the useful dose is a property of a particular strain aimed at a particular outcome. Outside that pairing, a larger CFU figure is a specification, not a benefit.
+**What to look for on a label.** CFU stands for colony-forming units. It estimates how many colonies can grow under the conditions of a laboratory test. To connect the count on a pack to a health outcome, look for a trial of the same strain or blend, dose and patient group. [s1][s2][s5]
 
-## Where more really was better
+## Who developed diarrhoea while taking antibiotics?
 
-The strongest case for the myth is a randomised, double-blind, placebo-controlled dose-ranging trial in 255 adult hospital inpatients starting antibiotics [s2]. Both active arms got the same blend of *Lactobacillus acidophilus* CL1285 and *Lactobacillus casei* LBC80R; everyone swallowed two capsules a day, and the only variable was whether one of them or both held the organisms. Each active capsule held 50 billion CFU, so the high arm took 100 billion CFU daily [s2]. Antibiotic-associated diarrhoea appeared in 15.5 % of the 100 billion CFU group, 28.2 % of the 50 billion CFU group and 44.1 % of placebo [s2]. For *Clostridioides difficile*-associated diarrhoea the gap was wider still: 1.2 %, 9.4 % and 23.8 % [s2].
+Gao and colleagues randomly assigned 255 adult hospital patients starting antibiotics to three groups in a double-blind trial. Each active capsule contained 50 billion CFU of a blend of *Lactobacillus acidophilus* CL1285 and *Lactobacillus casei* LBC80R. Patients took two active capsules a day, one active capsule plus one placebo, or two placebo capsules. [s2]
 
-That is a genuine dose-response. It is also the answer to one question — this blend, this dose pair, this complication, in hospital. Nothing in it licenses a general law about probiotics.
+Antibiotic-associated diarrhoea occurred in 15.5% of participants on 100 billion CFU daily, 28.2% on 50 billion and 44.1% on placebo. For *Clostridioides difficile*-associated diarrhoea, the figures were 1.2%, 9.4% and 23.8%, respectively. These figures describe the risks observed with this particular blend in hospital. [s2]
 
-## Where more changed nothing
+## How long did diarrhoea last in children?
 
-Run the same experiment on a different strain and outcome and the curve flattens. In 559 Indian children hospitalised with acute watery diarrhoea, three arms compared oral rehydration solution alone against rehydration plus *Lactobacillus rhamnosus* GG at 10¹⁰ CFU or at 10¹² CFU twice daily [s3]. Both probiotic arms shortened diarrhoea, cut intravenous fluid requirement and shortened hospital stay against control. Between the two doses — a hundredfold difference — there was no significant difference at all [s3].
+Basu and colleagues studied 559 children in India who already had acute watery diarrhoea. All three groups received oral rehydration solution to replace lost water and salts. Two groups also received *Lactobacillus rhamnosus* GG twice daily, at either 10¹⁰ or 10¹² CFU per dose. Compared with rehydration alone, both probiotic groups had shorter episodes of diarrhoea, less need for intravenous fluids and shorter hospital stays. The researchers found no statistically significant difference in diarrhoea duration between the two probiotic doses. [s3]
 
-The same flat curve turned up in inflammatory bowel disease. Seventy-five people with mild-to-moderate ulcerative colitis started an open-label randomised trial of *Lactobacillus rhamnosus* GG as sole therapy for one month, at 1.2 × 10¹⁰ CFU a day or double that [s4]. Both dose groups improved significantly against their own baseline, and neither efficacy nor safety separated them from each other [s4]. There was no placebo arm, so that improvement is not evidence the probiotic caused it — but the comparison between the two doses is the point, and the doses did not differ.
+In a separate open-label trial, 75 people with mild-to-moderate ulcerative colitis started treatment. Researchers compared two daily doses of *Lactobacillus rhamnosus* GG for one month: 1.2 × 10¹⁰ CFU and twice that amount. The researchers did not detect a difference in efficacy or safety between the dose groups. Without a placebo group, the study could not establish how much of the improvement was attributable to GG. [s4]
 
-A hundredfold is not a rounding error. When a hundredfold buys nothing, the limiting step was never the count.
+## What would explain the different results?
 
-## Why the strain and the illness, not the number, set the dose
+The hospital trial measured prevention in adults on antibiotics. The children’s trial measured the duration of an illness already under way and used a different preparation. Neither comparison established why the dose results differed, or at what dose any effect might level off. [s2][s3]
 
-Swallowed cells are rarely the bottleneck. Survival through stomach acid and bile is, and tolerance of simulated gastrointestinal conditions varies from strain to strain even among products sold under the same species name [s7]. So is whether the strain carries any mechanism for the thing you want — an adhesin, a bacteriocin, an immune signal. So is whether your own resident community will let a newcomer settle. Once enough cells arrive to pull that lever, extra cells have no second lever to pull.
-
-This is why the literature keeps landing on the strain rather than the number. A systematic review of 228 randomised trials found probiotic efficacy to be both strain-specific and disease-specific: within a single species, some strains clearly prevented adult antibiotic-associated diarrhoea while others showed nothing, and single strains varied sharply in effect across different diseases [s5]. Pooling by genus — the way a shelf and most marketing copy pool — buries that.
+A systematic review of 228 randomised trials found probiotic efficacy to be both strain-specific and disease-specific: within a single species, some strains clearly prevented adult antibiotic-associated diarrhoea while others showed nothing, and single strains varied sharply in effect across different diseases [s5]. Pooling by genus — the way a shelf and most marketing copy pool — buries that.
 
 The same logic complicates the sister myth that more strains beat fewer. Across 65 randomised trials in 10,863 people and eight indications, single strains were in most cases equivalent to mixtures built around them [s6]. Only three strains even had matching single-strain and mixture trials to compare, and of those the comparison broke both ways: *Lactobacillus rhamnosus* GG alone was significantly more protective against necrotising enterocolitis than two mixtures also containing it, while GG plus *Bifidobacterium lactis* Bb12 was significantly better than GG alone at eradicating *Helicobacter pylori* [s6]. Two numbers on a pack, cell count and strain count, and neither one is a result on its own.
 
@@ -137,7 +131,7 @@ There is a blunter problem. The figure may not be true when you swallow it.
 
 Ten commercial products labelled as containing a single *Limosilactobacillus reuteri* strain were bought across four countries — Bulgaria, the Czech Republic, the United States and Brazil — and cultured inside their stated shelf life [s7]. Only four had viable counts consistent with their labels [s7]. Four more had live cells but fewer than claimed, and two grew no colonies whatever [s7]. Two of the ten turned out to hold a heterogeneous mix of organisms rather than the single strain named on the box [s7]. In a separate audit of thirteen products sold in India, five disagreed with their own labels on enumeration, some carried contaminants, and several printed species names that current taxonomy has retired [s8].
 
-So the CFU figure is a manufacturing claim made at packing, about an organism that dies on a shelf, verified by nobody at the till.
+These tests show why it matters whether a particular product has been checked during its stated shelf life. [s7][s8]
 
 ## How to read a pack instead
 

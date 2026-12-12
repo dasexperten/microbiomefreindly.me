@@ -1,6 +1,6 @@
 ---
-title: "Quel probiotique choisir ? Pas au nombre d'UFC"
-meta: "Un chiffre d'UFC plus gros fait vendre. Pour savoir quel probiotique choisir, les essais divergent : doubler a aidé une fois, cent fois plus n'a rien fait."
+title: "Un probiotique est-il plus efficace avec plus d’UFC ?"
+meta: "Un essai mesurait la fréquence des diarrhées chez des adultes. Un autre en mesurait la durée chez des enfants."
 kicker: "Le mythe au crible"
 type: myth
 topic: gut
@@ -15,11 +15,11 @@ seo:
   pulled: "2026-09-17"
 author: magnus-larsen
 voice: greger
-answer: "En partie vrai. La dose compte, mais seulement à l'intérieur d'une souche et d'un résultat. Dans un essai, 100 milliards d'UFC ont battu 50 milliards contre la diarrhée sous antibiotiques ; dans un autre, multiplier le même organisme par cent n'a rien changé chez des enfants en diarrhée aiguë. Un chiffre sur une étiquette parle de quantité, pas de preuves."
+answer: "Avec un mélange de deux souches, la proportion d’adultes ayant eu une diarrhée était plus faible à la dose supérieure. Chez des enfants déjà malades, les chercheurs n’ont pas décelé de différence significative entre deux doses d’une autre préparation."
 keyFacts:
   - fact: "Dans un essai randomisé en double aveugle à doses croissantes chez 255 patients hospitalisés, deux gélules par jour d'un mélange de Lactobacillus acidophilus CL1285 et Lactobacillus casei LBC80R (100 milliards d'UFC) ont abaissé la diarrhée associée aux antibiotiques à 15,5 % contre 28,2 % pour une gélule (50 milliards d'UFC) et 44,1 % pour le placebo."
     source: s2
-  - fact: "Chez 559 enfants indiens atteints de diarrhée aqueuse aiguë, Lactobacillus rhamnosus GG à 10¹⁰ UFC et à 10¹² UFC ont tous deux battu la réhydratation orale seule — sans différence entre eux."
+  - fact: "Les 559 enfants ont reçu une solution de réhydratation orale. Deux groupes ont aussi pris du LGG deux fois par jour à raison de 10¹⁰ ou 10¹² UFC par prise. Dans les deux groupes, la diarrhée a duré moins longtemps qu’avec la solution seule."
     source: s3
   - fact: "Chez 75 personnes atteintes de rectocolite hémorragique légère à modérée recevant Lactobacillus rhamnosus GG en traitement unique pendant un mois, à 1,2 × 10¹⁰ UFC par jour ou au double, aucune différence d'efficacité ni de tolérance n'est apparue entre les deux doses."
     source: s4
@@ -31,9 +31,9 @@ keyFacts:
     source: s1
 faq:
   - q: "Un compte d'UFC plus élevé vaut-il parfois son prix ?"
-    a: "Parfois, et seulement quand un essai portant sur cette souche le dit. L'exemple le plus net est un mélange hospitalier où doubler la dose quotidienne de 50 à 100 milliards d'UFC a à peu près divisé par deux la diarrhée associée aux antibiotiques et fait passer la diarrhée à Clostridioides difficile de 9,4 % à 1,2 % [s2]. C'est un mélange, un contexte, un critère. C'est une preuve sur ce produit, pas une règle sur le rayon."
-  - q: "Pourquoi une dose cent fois plus grande ne ferait-elle rien ?"
-    a: "Parce que l'étape limitante n'est en général pas le nombre de cellules avalées. C'est le nombre qui survit à l'estomac et à la bile — la tolérance aux conditions digestives simulées varie d'une souche à l'autre [s7] —, c'est l'existence d'un mécanisme pour le résultat qui vous intéresse, et c'est la permission que votre propre communauté donne à l'intruse de s'installer. Une fois qu'assez de cellules sont arrivées pour déclencher l'effet, en ajouter n'a plus rien à déclencher — ce qu'a trouvé un essai chez 559 enfants où 10¹⁰ UFC et 10¹² UFC du même organisme n'ont montré aucune différence significative sur aucun critère mesuré [s3]."
+    a: "Parfois, et seulement quand un essai portant sur cette souche le dit. L'exemple le plus net est un mélange hospitalier où doubler la dose quotidienne de 50 à 100 milliards d'UFC a à peu près divisé par deux la diarrhée associée aux antibiotiques et fait passer la diarrhée à Clostridioides difficile de 9,4 % à 1,2 % [s2]. C'est une preuve sur ce produit, pas une règle sur le rayon."
+  - q: "Que montre une dose cent fois plus élevée ?"
+    a: "La différence entre les doses n’était pas statistiquement significative. Cela ne prouve pas leur équivalence et ne permet pas d’en déduire le mécanisme. [s3]"
   - q: "Un produit avec plus de souches vaut-il mieux qu'un autre avec moins ?"
     a: "Pas comme règle. Une revue de 65 essais randomisés chez 10 863 personnes et sur huit indications a comparé des souches seules à des mélanges contenant la même souche, et dans la plupart des cas les deux étaient équivalents [s6]. Là où ils différaient, cela allait dans les deux sens : Lactobacillus rhamnosus GG seul protégeait mieux contre l'entérocolite nécrosante que deux mélanges qui le contenaient aussi, tandis que GG associé à Bifidobacterium lactis Bb12 battait GG seul pour éradiquer Helicobacter pylori. Le nombre de souches, comme le nombre de cellules, est une spécification — pas un résultat."
   - q: "Les UFC inscrites sur la boîte sont-elles celles que j'avale ?"
@@ -87,11 +87,7 @@ images:
   cardAlt: "Un plus gros chiffre, mieux ? — un homme les mains vides au rayon des fruits et légumes en fin de matinée"
   og: "/assets/img/mbf/myth/more-cfu-means-a-better-probiotic/more-cfu-means-a-better-probiotic-og-fr.jpg"
   preview: "/assets/img/mbf/myth/more-cfu-means-a-better-probiotic/more-cfu-means-a-better-probiotic-preview.webp"
-  previewAlt: "Illustration : un petit amas de bactéries en bâtonnet à côté d'une foule des mêmes bâtonnets cent fois plus grande, sur un mucus lisse"
-  plate: "/assets/img/mbf/myth/more-cfu-means-a-better-probiotic/more-cfu-means-a-better-probiotic-plate-fr.webp"
-  plateLines: "D'abord — doubler la dose a aidé une fois · Ensuite — la même souche, en bien plus grand nombre · Résultat — 100 fois plus n'a rien changé"
-  hero: "/assets/img/mbf/myth/more-cfu-means-a-better-probiotic/more-cfu-means-a-better-probiotic-hero.webp"
-  heroAlt: "Illustration : des bactéries probiotiques en bâtonnet sur le mucus intestinal ; un groupe deux fois plus nombreux laisse la muqueuse plus calme, mais une foule cent fois plus grande ne change rien"
+  previewAlt: "Illustration de deux groupes de bactéries en forme de bâtonnets."
 referral:
   product: ""
   mayaLog: ""
@@ -104,27 +100,23 @@ gates:
 status: published
 ---
 
-Descendez n'importe quel rayon de compléments et vous traversez une course à l'armement. Chaque boîte porte un nombre d'unités formant colonies (UFC), il grimpe d'une saison à l'autre, il est imprimé plus gros que le nom de souche auquel il appartient, et c'est la seule chose sur l'emballage qu'un acheteur peut comparer sans diplôme de biologie. C'est exactement pour cela qu'on le compare — et exactement pour cela qu'il trompe.
-
-**Verdict : en partie vrai.** La dose existe, et dans au moins un essai bien mené, davantage du même organisme a bel et bien donné un meilleur résultat. Mais la dose utile est une propriété d'une souche précise visant un résultat précis. Hors de ce couple, un chiffre d'UFC plus grand est une spécification, pas un bénéfice.
+Un essai mesurait la fréquence des diarrhées chez des adultes. Un autre en mesurait la durée chez des enfants. [s2] [s3]
 
 ## Là où plus valait vraiment mieux
 
-Le meilleur argument du mythe est un essai randomisé, en double aveugle, contre placebo, à doses croissantes, chez 255 adultes hospitalisés débutant des antibiotiques [s2]. Les deux bras actifs recevaient le même mélange de *Lactobacillus acidophilus* CL1285 et *Lactobacillus casei* LBC80R ; tout le monde avalait deux gélules par jour, et la seule variable était de savoir si une seule ou les deux contenaient les organismes. Chaque gélule active contenait 50 milliards d'UFC, si bien que le bras haut prenait 100 milliards d'UFC par jour [s2]. La diarrhée associée aux antibiotiques est apparue chez 15,5 % du groupe à 100 milliards, 28,2 % du groupe à 50 milliards et 44,1 % du placebo [s2]. Pour la diarrhée à *Clostridioides difficile*, l'écart était plus grand encore : 1,2 %, 9,4 % et 23,8 % [s2].
+Le meilleur argument du mythe est un essai randomisé, en double aveugle, contre placebo, à doses croissantes, chez 255 adultes hospitalisés débutant des antibiotiques [s2]. Les deux bras actifs recevaient le même mélange de *Lactobacillus acidophilus* CL1285 et *Lactobacillus casei* LBC80R. Tous prenaient deux gélules par jour. Selon le groupe, ils recevaient deux gélules de probiotiques, une de probiotiques et une de placebo ou deux de placebo. Chaque gélule active contenait 50 milliards d'UFC, si bien que le bras haut prenait 100 milliards d'UFC par jour [s2]. La diarrhée associée aux antibiotiques est apparue chez 15,5 % du groupe à 100 milliards, 28,2 % du groupe à 50 milliards et 44,1 % du placebo [s2]. Pour la diarrhée à *Clostridioides difficile*, l'écart était plus grand encore : 1,2 %, 9,4 % et 23,8 % [s2].
 
 C'est une vraie relation dose-effet. C'est aussi la réponse à une seule question : ce mélange, ce couple de doses, cette complication, à l'hôpital. Rien là-dedans n'autorise une loi générale sur les probiotiques.
 
-## Là où plus n'a rien changé
+## Que montre une dose cent fois plus élevée ?
 
-Refaites la même expérience sur une autre souche et un autre résultat, et la courbe s'aplatit. Chez 559 enfants indiens hospitalisés pour une diarrhée aqueuse aiguë, trois bras ont comparé la solution de réhydratation orale seule à la réhydratation accompagnée de *Lactobacillus rhamnosus* GG à 10¹⁰ UFC ou à 10¹² UFC deux fois par jour [s3]. Les deux bras probiotiques ont raccourci la diarrhée, réduit le besoin de perfusion et raccourci le séjour par rapport au témoin. Entre les deux doses — un facteur cent — il n'y avait aucune différence significative [s3].
+Les 559 enfants ont reçu une solution de réhydratation orale. Deux groupes ont aussi pris du *Lactobacillus rhamnosus* GG deux fois par jour à raison de 10¹⁰ ou 10¹² UFC par prise. Dans les deux groupes, la diarrhée a duré moins longtemps qu’avec la solution seule. [s3]
 
-La même courbe plate est réapparue dans la maladie inflammatoire de l'intestin. Soixante-quinze personnes atteintes de rectocolite hémorragique légère à modérée ont commencé un essai randomisé en ouvert de *Lactobacillus rhamnosus* GG en traitement unique pendant un mois, à 1,2 × 10¹⁰ UFC par jour ou au double [s4]. Les deux groupes de dose se sont améliorés significativement par rapport à leur propre point de départ, et ni l'efficacité ni la tolérance ne les séparaient [s4]. Il n'y avait pas de bras placebo, cette amélioration ne prouve donc pas que le probiotique en soit la cause — mais c'est la comparaison entre les deux doses qui compte ici, et les doses n'ont pas différé.
+La différence entre les doses n’était pas statistiquement significative. Cela ne prouve pas leur équivalence et ne permet pas d’en déduire le mécanisme. [s3]
 
-Un facteur cent n'est pas une erreur d'arrondi. Quand un facteur cent n'achète rien, l'étape limitante n'a jamais été le nombre.
+Soixante-quinze personnes atteintes de rectocolite hémorragique légère à modérée ont commencé un essai randomisé en ouvert de *Lactobacillus rhamnosus* GG en traitement unique pendant un mois, à 1,2 × 10¹⁰ UFC par jour ou au double [s4]. Les deux groupes de dose se sont améliorés significativement par rapport à leur propre point de départ, et ni l'efficacité ni la tolérance ne les séparaient [s4]. Il n'y avait pas de bras placebo, cette amélioration ne prouve donc pas que le probiotique en soit la cause — mais c'est la comparaison entre les deux doses qui compte ici, et les doses n'ont pas différé.
 
 ## Pourquoi ce sont la souche et la maladie, non le chiffre, qui fixent la dose
-
-Les cellules avalées sont rarement le goulot d'étranglement. La survie à l'acide de l'estomac et à la bile l'est, et la tolérance aux conditions digestives simulées varie d'une souche à l'autre, même entre produits vendus sous le même nom d'espèce [s7]. L'est aussi le fait que la souche porte ou non un mécanisme pour ce que vous voulez — une adhésine, une bactériocine, un signal immunitaire. L'est enfin le fait que votre propre communauté laisse ou non une nouvelle venue s'installer. Une fois qu'assez de cellules sont arrivées pour tirer ce levier, les cellules en trop n'ont pas de second levier à tirer.
 
 C'est pourquoi la littérature revient toujours à la souche plutôt qu'au chiffre. Une revue systématique de 228 essais randomisés a trouvé que l'efficacité d'un probiotique dépendait de la souche et de la maladie : à l'intérieur d'une même espèce, certaines souches prévenaient nettement la diarrhée sous antibiotiques chez l'adulte quand d'autres ne montraient rien, et une même souche variait fortement d'une maladie à l'autre [s5]. Regrouper par genre — comme le font un rayon et la plupart des textes publicitaires — enterre cela.
 
