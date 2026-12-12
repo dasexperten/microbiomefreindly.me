@@ -130,6 +130,14 @@ if (existsSync(join(DIST, 'build-manifest.json'))) {
   }
   for (const file of audioPages.keys()) if (!existsSync(join(DIST, file))) fail(file, 'audio page missing');
   for (const file of filmPages.keys()) if (!existsSync(join(DIST, file))) fail(file, 'film page missing');
+  const watchPages = new Map();
+  for (const lang of ['en', 'ru', 'es', 'vi']) {
+    for (const slug of ['sourdough', 'probiotic-dose']) {
+      const file = (lang === 'en' ? '' : lang + '/') + 'watch/' + slug + '.html';
+      if (!existsSync(join(DIST, file))) fail(file, 'watch page missing');
+      watchPages.set(file, { lang, slug });
+    }
+  }
   const anchorPath = '/assets/js/film-anchor.js';
   const anchorHash = createHash('sha256').update(readFileSync(join(DIST, anchorPath))).digest('hex').slice(0, 12);
   const renderedFiles = walk(DIST);
@@ -209,11 +217,56 @@ if (existsSync(join(DIST, 'build-manifest.json'))) {
       const locale = rel.split('/')[0];
       const $ = parseHtml(html);
       const links = $('#media a').map((_, el) => $(el).attr('href')).get();
-      const expected = [`/${locale}/routine/fermented-foods-what-they-do#film`, `/${locale}/myth/more-cfu-means-a-better-probiotic#film`, 'https://www.youtube.com/shorts/6dOBZar3GPU', 'https://www.youtube.com/@MicrobiomeFriendlyMe'];
+      const expected = [`/${locale}/watch/sourdough`, `/${locale}/watch/probiotic-dose`, 'https://www.youtube.com/shorts/6dOBZar3GPU', 'https://www.youtube.com/@MicrobiomeFriendlyMe'];
       if (links.join(' ') !== expected.join(' ') || $('#media h2').text() !== (locale === 'vi' ? 'Xem và nghe' : 'Ver y escuchar')
           || $('#media iframe,#media video,#media audio').length) fail(rel, 'incorrect localized media links');
     }
-    if (videos.length !== Number(filmPages.has(rel))) fail(rel, 'unexpected number of VideoObject entries');
+    if (videos.length !== Number(filmPages.has(rel) || watchPages.has(rel))) fail(rel, 'unexpected number of VideoObject entries');
+    if (watchPages.has(rel)) {
+      const { lang, slug } = watchPages.get(rel);
+      const prefix = lang === 'en' ? '' : '/' + lang;
+      const $ = parseHtml(html);
+      const v = nodes.find(n => n['@type'] === 'VideoObject');
+      const xml = parseHtml(readFileSync(join(DIST, 'sitemaps', `sitemap-${lang}.xml`), 'utf8'), { xmlMode: true });
+      const entry = xml('url').filter((_, el) => xml(el).children('loc').text() === canon);
+      const record = entry.children('video\\:video');
+      if (xml('urlset').attr('xmlns:video') !== 'http://www.google.com/schemas/sitemap-video/1.1'
+          || entry.length !== 1 || record.length !== 1) fail(rel, 'missing or duplicate video sitemap entry');
+      const fields = { title: v?.name, description: v?.description, content_loc: v?.contentUrl,
+        thumbnail_loc: v?.thumbnailUrl, duration: String(Math.round(Number(v?.duration?.slice(2, -1)))) };
+      for (const [name, expected] of Object.entries(fields)) {
+        if (record.children('video\\:' + name).text() !== expected) fail(rel, 'video sitemap mismatch: ' + name);
+      }
+      const route = slug === 'sourdough' ? '/routine/fermented-foods-what-they-do' : '/myth/more-cfu-means-a-better-probiotic';
+      const articlePage = parseHtml(readFileSync(join(DIST, prefix + route + '.html'), 'utf8'));
+      const sourceVideo = articlePage('script[type="application/ld+json"]').toArray()
+        .map(el => JSON.parse(articlePage(el).text())).find(obj => obj.video).video;
+      const player = $('main video');
+      const expectedPmids = slug === 'sourdough' ? ['33398112'] : ['20145608', '18813028'];
+      const sourceRows = $('main .sources li');
+      if (sourceRows.length !== expectedPmids.length || expectedPmids.some(pmid =>
+        !sourceRows.has(`a[href="https://pubmed.ncbi.nlm.nih.gov/${pmid}/"]`).length)) fail(rel, 'incorrect film sources');
+      const sourceSection = $('main .sources');
+      if (!sourceSection.prevAll('p').find(`a[href="${prefix}${route}"]`).length
+          || !sourceSection.prevAll('p').find('a[href="https://www.youtube.com/@MicrobiomeFriendlyMe"]').length)
+        fail(rel, 'film article or channel link missing before sources');
+      for (const key of ['transcript', 'contentUrl', 'duration', 'uploadDate', 'thumbnailUrl', 'subtitleLanguage', 'inLanguage']) {
+        if (JSON.stringify(v?.[key]) !== JSON.stringify(sourceVideo[key])) fail(rel, 'watch video mismatch: ' + key);
+      }
+      if (player.length !== 1 || !player.is('[controls][playsinline][preload="none"]:not([autoplay])')
+          || player.attr('aria-labelledby') !== $('h1').attr('id') || $('h1').text() !== v?.name
+          || v.description !== $('meta[name="description"]').attr('content')
+          || canon !== new URL(prefix + '/watch/' + slug, man.origin).href || v.mainEntityOfPage !== canon
+          || player.find('source').attr('src') !== new URL(v.contentUrl).pathname
+          || new URL(player.attr('poster'), canon).href !== v.thumbnailUrl
+          || $('meta[property="og:image"]').attr('content') !== v.thumbnailUrl
+          || $('main .film-transcript p').map((_,el) => $(el).text()).get().join('\n\n') !== v.transcript
+          || !$('main a').is(`[href="${prefix}${route}"]`) || !$('main a').is('[href="https://www.youtube.com/@MicrobiomeFriendlyMe"]')
+          || $('head link[hreflang]').length !== 5
+          || (['es','vi'].includes(lang) && player.find('track[default]').attr('srclang') !== lang)
+          || (slug === 'sourdough' && !$('.film-credits a[href="https://creativecommons.org/licenses/by/3.0/"]').length))
+        fail(rel, 'watch player, attribution, navigation or metadata mismatch');
+    }
     if (filmPages.has(rel)) {
       const [lang, seconds, film = 'sourdough'] = filmPages.get(rel);
       const $ = parseHtml(html);
@@ -231,7 +284,7 @@ if (existsSync(join(DIST, 'build-manifest.json'))) {
           || src !== `/media/${film}/${lang}.mp4`) fail(rel, 'incorrect film audio or subtitle languages');
       if (film === 'cfu-film') {
         const home = parseHtml(readFileSync(join(DIST, locale === 'en' ? '' : locale, 'index.html'), 'utf8'));
-        const dest = new URL(canon).pathname + '#film';
+        const dest = (locale === 'en' ? '' : '/' + locale) + '/watch/probiotic-dose';
         if (home('#media a').filter((_, el) => home(el).attr('href') === dest).length !== 1
             || !player.is('[controls][playsinline][preload="none"]:not([autoplay])')
             || (lang === locale && (!$('#film a[href="#audio-transcript"]').length || !$('#audio details#audio-transcript').length))

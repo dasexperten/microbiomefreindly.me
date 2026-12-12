@@ -24,6 +24,7 @@ import { load as parseHtml } from 'cheerio/slim';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const CONTENT = join(ROOT, 'content');
+const WATCH_COPY = JSON.parse(readFileSync(join(ROOT, 'src/watch-copy.json'), 'utf8'));
 const DIST = join(ROOT, 'dist');
 const ORIGIN = process.env.PORTAL_ORIGIN || 'https://microbiomefriendly.me';
 const BRAND = 'Microbiome Friendly';
@@ -262,7 +263,7 @@ function iconNav(lang, current) {
     .join('')}</nav>`;
 }
 
-function layout({ lang, title, desc, url, alternates, bodyHtml, jsonld, ogImage, ogImageAlt, current, type, dateMod }) {
+function layout({ lang, title, desc, url, alternates, bodyHtml, jsonld, ogImage, ogImageAlt, ogWidth = 1200, ogHeight = 630, current, type, dateMod }) {
   const t = UI[lang]; const meta = LOCALES.meta[lang];
   const hrefl = alternates.map((a) => `<link rel="alternate" hreflang="${LOCALES.meta[a.lang].html}" href="${abs(a.url)}">`).join('\n  ');
   const xdef = alternates.find((a) => a.lang === LOCALES.default);
@@ -281,15 +282,15 @@ function layout({ lang, title, desc, url, alternates, bodyHtml, jsonld, ogImage,
   ${hrefl}
   ${xdef ? `<link rel="alternate" hreflang="x-default" href="${abs(xdef.url)}">` : ''}
   <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1">
-  <meta property="og:type" content="${type === 'news' ? 'article' : 'website'}">
+  <meta property="og:type" content="${type === 'watch' ? 'video.other' : type === 'news' ? 'article' : 'website'}">
   <meta property="og:site_name" content="${BRAND}">
   <meta property="og:title" content="${attr(title)}">
   <meta property="og:description" content="${attr(desc)}">
   <meta property="og:url" content="${abs(url)}">
   <meta property="og:locale" content="${meta.html.replace('-', '_')}">
   ${ogImage ? `<meta property="og:image" content="${attr(ogImage)}">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">${ogImageAlt ? `
+  <meta property="og:image:width" content="${ogWidth}">
+  <meta property="og:image:height" content="${ogHeight}">${ogImageAlt ? `
   <meta property="og:image:alt" content="${attr(ogImageAlt)}">` : ''}` : ''}
   <meta name="twitter:card" content="${ogImage ? 'summary_large_image' : 'summary'}">
   <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
@@ -484,6 +485,56 @@ function articlePage(lang, c, doc, alternates, clusters) {
   return layout({ lang, title: titleTag, desc: fm.meta || fm.answer || '', url, alternates, bodyHtml, jsonld: ld, ogImage, ogImageAlt: fm.images?.cardAlt || fm.images?.previewAlt || '', current: c.type === 'hubs' ? 'topics' : c.type, type: c.type, dateMod: fm.asOf || fm.date });
 }
 
+const WATCH_ARTICLES = {
+  'routine/fermented-foods-what-they-do': 'sourdough',
+  'myth/more-cfu-means-a-better-probiotic': 'probiotic-dose',
+};
+
+function watchUrl(lang, film) {
+  return `${prefix(lang)}/watch/${film}`;
+}
+
+// Keep the tracks, master, transcript and attribution identical to the reviewed article.
+function watchPage(lang, film, articleHtml, articleUrl) {
+  const $ = parseHtml(articleHtml);
+  const player = $('#film video');
+  const transcript = $('details.film-transcript');
+  const article = $('script[type="application/ld+json"]').toArray()
+    .map(el => JSON.parse($(el).text())).find(data => data.video);
+  if (player.length !== 1 || transcript.length !== 1 || !article?.video) throw new Error(`Missing film in ${articleUrl}`);
+  const { title, description } = WATCH_COPY[film][lang];
+  const url = watchUrl(lang, film);
+  const video = { ...article.video, '@context': 'https://schema.org', '@id': abs(url) + '#film',
+    mainEntityOfPage: abs(url), name: title, description };
+  const note = { en: 'English audio · Captions available', ru: 'Русская озвучка · Доступны субтитры',
+    es: 'Audio en inglés · Subtítulos en español', vi: 'Thuyết minh tiếng Anh · Phụ đề tiếng Việt' }[lang];
+  const label = { en: 'Read the article', ru: 'Читать статью', es: 'Leer el artículo', vi: 'Đọc bài viết' }[lang];
+  player.attr('aria-labelledby', 'watch-title');
+  transcript.removeAttr('id');
+  const pmids = film === 'sourdough' ? ['33398112'] : ['20145608', '18813028'];
+  const sources = $('section.sources');
+  const rows = sources.find('li');
+  const cited = pmids.map(pmid => {
+    const row = rows.has(`a[href="https://pubmed.ncbi.nlm.nih.gov/${pmid}/"]`);
+    if (row.length !== 1) throw new Error(`Missing film source PMID ${pmid} in ${articleUrl}`);
+    return $.html(row);
+  });
+  sources.find('ol').html(cited.join(''));
+  const credits = film === 'sourdough' ? $.html($('.film-credits')) : '';
+  const clock = mediaClock(mediaSeconds(join(DIST, player.find('source').attr('src'))));
+  const bodyHtml = `<section class="article"><div class="wrap wrap--narrow"><div class="prose">
+    <h1 class="h2" id="watch-title">${esc(title)}</h1>
+    <figure class="article-film" id="film">${$.html(player)}<figcaption>${clock} · ${note}</figcaption></figure>
+    <p>${esc(description)}</p>${$.html(transcript)}
+    <p><a href="${articleUrl}">${label} · ${esc($('h1').text())}</a></p>
+    <p><a href="${CHANNEL_URL}">${HOME_MEDIA[lang].subscribe}</a></p>
+    ${credits}${$.html(sources)}
+  </div></div></section>`;
+  const alternates = Object.keys(WATCH_COPY[film]).map(l => ({ lang: l, url: watchUrl(l, film) }));
+  return layout({ lang, title, desc: description, url, alternates, bodyHtml, jsonld: [video],
+    ogImage: video.thumbnailUrl, ogImageAlt: title, ogWidth: 1280, ogHeight: 720, type: 'watch' });
+}
+
 /* ---------- list / home / about ---------- */
 function listPage(lang, type, clusters, alternates) {
   const t = UI[lang];
@@ -556,10 +607,10 @@ function mediaRows(lang, clusters) {
     if (recording !== 'cfu') return rows;
     const clock = mediaClock(mediaSeconds(join(DIST, 'media/cfu-film', filmAudio(lang) + '.mp4')));
     const filmLabel = { en: 'Film', ru: 'Фильм', es: 'Película', vi: 'Phim' }[lang];
-    return [[`${filmLabel} · ${clock}`, title, url + '#film'], ...rows];
+    return [[`${filmLabel} · ${clock}`, WATCH_COPY['probiotic-dose'][lang].title, watchUrl(lang, 'probiotic-dose')], ...rows];
   });
   return [
-    [...media.film, pageUrl(lang, 'routine', 'fermented-foods-what-they-do') + '#film'],
+    [media.film[0], WATCH_COPY.sourdough[lang].title, watchUrl(lang, 'sourdough')],
     ...nativeRows,
     [...media.short, `https://www.youtube.com/shorts/${media.shortId}`],
   ];
@@ -703,6 +754,28 @@ function buildFilm(name) {
   }
 }
 
+// Only watch pages have video as their main content. Use the rendered metadata
+// so localized descriptions, poster URLs and packaged media stay in sync.
+function videoTags(url) {
+  const $ = parseHtml(readFileSync(outPath(url), 'utf8'));
+  const entries = $('script[type="application/ld+json"]').toArray().flatMap(el => {
+    const data = JSON.parse($(el).html());
+    return data['@graph'] || data;
+  });
+  const film = entries.find(entry => entry['@type'] === 'VideoObject');
+  const seconds = Math.round(Number(/^PT([0-9.]+)S$/.exec(film?.duration)?.[1]));
+  if (!film?.name || !film.description || !film.contentUrl || !film.thumbnailUrl || !seconds) {
+    throw new Error(`Incomplete video sitemap data at ${url}`);
+  }
+  return `<video:video>
+      <video:thumbnail_loc>${esc(film.thumbnailUrl)}</video:thumbnail_loc>
+      <video:title>${esc(film.name)}</video:title>
+      <video:description>${esc(film.description)}</video:description>
+      <video:content_loc>${esc(film.contentUrl)}</video:content_loc>
+      <video:duration>${seconds}</video:duration>
+    </video:video>`;
+}
+
 function build() {
   const clusters = loadAll();
   // A production build must discard files left by a review preview.
@@ -730,7 +803,15 @@ function build() {
     const alts = langs.map((l) => ({ lang: l, url: pageUrl(l, c.type, c.slug) }));
     for (const lang of langs) {
       const doc = c.langs[lang];
-      write(pageUrl(lang, c.type, c.slug), articlePage(lang, c, doc, alts, clusters));
+      const articleUrl = pageUrl(lang, c.type, c.slug);
+      const html = articlePage(lang, c, doc, alts, clusters);
+      write(articleUrl, html);
+      const film = WATCH_ARTICLES[`${c.type}/${c.slug}`];
+      if (WATCH_COPY[film]?.[lang]) {
+        const url = watchUrl(lang, film);
+        write(url, watchPage(lang, film, html, articleUrl));
+        push(lang, url, BUILD_DATE);
+      }
       push(lang, pageUrl(lang, c.type, c.slug), doc.fm.asOf || doc.fm.date || BUILD_DATE); pages++;
     }
   }
@@ -738,7 +819,13 @@ function build() {
   mkdirSync(join(DIST, 'sitemaps'), { recursive: true });
   const smLangs = liveLangs.filter((l) => urlsByLang[l].length);
   for (const l of smLangs) {
-    const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urlsByLang[l].map((u) => `  <url><loc>${abs(u.url)}</loc><lastmod>${u.mod}</lastmod></url>`).join('\n')}\n</urlset>\n`;
+    const withVideo = urlsByLang[l].some(u => u.url.includes('/watch/'));
+    const namespace = withVideo ? ' xmlns:video="http://www.google.com/schemas/sitemap-video/1.1"' : '';
+    const items = urlsByLang[l].map(({ url, mod }) => {
+      const video = url.includes('/watch/') ? videoTags(url) : '';
+      return `  <url><loc>${esc(abs(url))}</loc><lastmod>${mod}</lastmod>${video}</url>`;
+    });
+    const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"${namespace}>\n${items.join('\n')}\n</urlset>\n`;
     writeFileSync(join(DIST, 'sitemaps', `sitemap-${l}.xml`), xml);
   }
   writeFileSync(join(DIST, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${smLangs.map((l) => `  <sitemap><loc>${abs(`/sitemaps/sitemap-${l}.xml`)}</loc><lastmod>${BUILD_DATE}</lastmod></sitemap>`).join('\n')}\n</sitemapindex>\n`);

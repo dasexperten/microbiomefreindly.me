@@ -1,0 +1,38 @@
+{
+  "sourdough": {
+    "en": {
+      "title": "What happens to sourdough microbes in the oven?",
+      "description": "Follow a loaf from starter to oven and see why sourdough still counts as fermented food even when baking kills the microbes that raised the dough."
+    },
+    "ru": {
+      "title": "Что происходит с микробами закваски в печи?",
+      "description": "Проследим путь хлеба от закваски до печи. Почему хлеб остаётся ферментированным продуктом, даже если при выпечке дрожжи и бактерии погибли?"
+    },
+    "es": {
+      "title": "¿Qué les pasa a los microbios de la masa madre en el horno?",
+      "description": "Del fermento al horno, seguimos la elaboración del pan y vemos por qué sigue siendo un alimento fermentado aunque el calor destruya los microorganismos."
+    },
+    "vi": {
+      "title": "Vi sinh vật trong men tự nhiên ra sao khi nướng bánh mì?",
+      "description": "Theo dõi quá trình ủ và nướng bánh để hiểu vì sao bánh mì vẫn là thực phẩm lên men ngay cả khi nhiệt độ cao làm chết nấm men và vi khuẩn."
+    }
+  },
+  "probiotic-dose": {
+    "en": {
+      "title": "Two capsules a day. How did researchers test three probiotic doses?",
+      "description": "See what was inside each capsule and why two probiotic trials asked different questions about diarrhea. Who developed it, and how long did it last?"
+    },
+    "ru": {
+      "title": "Две капсулы в день. Как сравнили три дозы пробиотика?",
+      "description": "Что было в капсулах и зачем учёные считали КОЕ? В одном исследовании выясняли, у кого возникнет диарея, в другом — сколько она продлится."
+    },
+    "es": {
+      "title": "Dos cápsulas al día. ¿Cómo compararon tres dosis de probióticos?",
+      "description": "Descubre qué contenían las cápsulas y qué midió cada ensayo. Uno estudió quién presentó diarrea y el otro, cuánto duró."
+    },
+    "vi": {
+      "title": "Mỗi ngày hai viên nang, làm sao so sánh ba mức liều men vi sinh?",
+      "description": "Cùng xem bên trong mỗi viên nang có gì. Một nghiên cứu tìm hiểu ai bị tiêu chảy, còn nghiên cứu kia đo thời gian tiêu chảy kéo dài."
+    }
+  }
+}
