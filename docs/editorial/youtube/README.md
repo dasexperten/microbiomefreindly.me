@@ -24,3 +24,25 @@ Sign in to the channel to review the private playlists. [English Shorts](https:/
 | What happened in the placebo group? | [English](prosci-en.mp4) · [Russian](prosci-ru.mp4) | Both revised masters await upload after the daily limit resets. [Superseded private English cut](https://studio.youtube.com/video/dNCvbFmaFU0/edit). | [English](https://microbiomefriendly.me/news/probiotic-bmi-placebo-comparison) · [Russian](https://microbiomefriendly.me/ru/news/probiotic-bmi-placebo-comparison) |
 | Gut recovery after antibiotics | [English](gut-recovery-en.mp4) · [Russian](gut-recovery-ru.mp4) | Both masters await upload. | [English](https://microbiomefriendly.me/ask/can-i-rebuild-my-gut-after-antibiotics) · [Russian](https://microbiomefriendly.me/ru/ask/can-i-rebuild-my-gut-after-antibiotics) |
 | What did four of 21 probiotic products have in common? | [English](product-check-en.mp4) · [Russian](product-check-ru.mp4) | Both masters await upload. | [English](https://microbiomefriendly.me/ask/do-probiotics-survive-stomach-acid) · [Russian](https://microbiomefriendly.me/ru/ask/do-probiotics-survive-stomach-acid) |
+
+## YouTube Studio copy for the probiotic product study
+
+### English
+
+**Title** — What's really in a probiotic? Researchers tested 21 products
+
+**Description** — Does the label name the right microbes? Does the product contain as many live microbes as it claims? Four of the 21 products passed both checks and contained microbes that survived in lab models of the stomach and intestine. The study did not measure whether people felt better after taking them.
+
+Read the full story on Microbiome Friendly. https://microbiomefriendly.me/ask/do-probiotics-survive-stomach-acid
+
+Study by Ghelardi and colleagues. https://pubmed.ncbi.nlm.nih.gov/37234535/
+
+### Русский
+
+**Название** — Что на самом деле внутри пробиотика? Учёные проверили 21 продукт
+
+**Описание** — Те ли микробы в упаковке, что указаны на этикетке? Столько ли их там в живом виде, сколько обещает производитель? У четырёх из 21 продукта совпали и состав, и количество, а микробы выжили в лабораторных моделях желудка и кишечника. Влияние этих продуктов на самочувствие людей учёные не проверяли.
+
+Подробнее на сайте Microbiome Friendly. https://microbiomefriendly.me/ru/ask/do-probiotics-survive-stomach-acid
+
+Исследование Ghelardi и соавторов. https://pubmed.ncbi.nlm.nih.gov/37234535/
