@@ -6,7 +6,9 @@ The lead came from a December review by Zhang, Mi and Guo. Their references poin
 
 ## What happened in the trial
 
-Researchers in Moscow assigned 62 adults aged 18 to 25 with plaque-induced gingivitis to M18 lozenges or matching placebo for 12 weeks. Both groups received oral hygiene instructions. Sixty participants completed the study, 31 in the M18 group and 29 in the placebo group. The researchers assessed them again four weeks after the course ended. [Trial methods and results](https://doi.org/10.3390/dj12070222)
+Section 2.2 lists ages 18–25 as an eligibility criterion. Table 1 reports ages 20–38 in the M18 group and 20–39 in the placebo group. The publication gives conflicting figures, so describe the participants as adults. [Methods and table 1](https://www.mdpi.com/2304-6767/12/7/222)
+
+Researchers in Moscow assigned 62 adults with plaque-induced gingivitis to M18 lozenges or matching placebo for 12 weeks. Both groups received oral hygiene instructions. Sixty participants completed the study, 31 in the M18 group and 29 in the placebo group. The researchers assessed them again four weeks after the course ended. [Trial methods and results](https://doi.org/10.3390/dj12070222)
 
 | What the examiner measured | What the trial supports |
 | --- | --- |
