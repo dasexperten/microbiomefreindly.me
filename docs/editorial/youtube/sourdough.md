@@ -9,6 +9,8 @@
 
 Spanish subtitles for the English master · [SRT](sourdough-en.es.srt)
 
+Vietnamese subtitles for the English master · [SRT](sourdough-en.vi.srt)
+
 ## English description
 
 Cut into a sourdough loaf and you can see where the dough rose. What happened to the yeasts and bacteria that helped it rise? Baking can kill the cultures, but the dough was already fermented when it went into the oven.
@@ -54,6 +56,24 @@ https://pubmed.ncbi.nlm.nih.gov/33398112/
 Archivo del LVR-Institut für Landeskunde und Regionalgeschichte, «Vom Korn zum Brot». Fragmentos editados sin el sonido original. https://commons.wikimedia.org/wiki/File:Vom_Korn_zum_Brot.webm · CC BY 3.0 https://creativecommons.org/licenses/by/3.0/
 
 Pan en el horno, fragmento editado de «Close-up Footage of a Breads Inside an Oven», de 8 K. Licencia de Pexels. https://www.pexels.com/video/7405932/
+
+## Vietnamese title and description
+
+Vì sao bánh mì men tự nhiên vẫn là thực phẩm lên men sau khi nướng?
+
+Những lỗ nhỏ trong ruột bánh cho thấy bột đã nở. Nhưng nấm men và vi khuẩn giúp bột nở có còn sống không? Nhiệt trong lò có thể giết chết chúng. Khi vào lò, bột đã lên men rồi.
+
+Phim có lời thuyết minh bằng tiếng Anh và phụ đề tiếng Việt.
+
+Bài viết tiếng Việt
+https://microbiomefriendly.me/vi/routine/fermented-foods-what-they-do#film
+
+Đồng thuận của ISAPP về thực phẩm lên men
+https://pubmed.ncbi.nlm.nih.gov/33398112/
+
+Tư liệu của LVR-Institut für Landeskunde und Regionalgeschichte, «Vom Korn zum Brot». Các trích đoạn đã được biên tập và bỏ âm thanh gốc. https://commons.wikimedia.org/wiki/File:Vom_Korn_zum_Brot.webm · CC BY 3.0 https://creativecommons.org/licenses/by/3.0/
+
+Cảnh bánh mì trong lò được trích và biên tập từ «Close-up Footage of a Breads Inside an Oven» của 8 K. Giấy phép Pexels. https://www.pexels.com/video/7405932/
 
 ## Production photographs
 
