@@ -113,6 +113,7 @@ if (existsSync(join(DIST, 'build-manifest.json'))) {
     ['routine/fermented-foods-what-they-do.html', ['en', 110]],
     ['ru/routine/fermented-foods-what-they-do.html', ['ru', 96]],
     ['es/routine/fermented-foods-what-they-do.html', ['en', 110]],
+    ['vi/routine/fermented-foods-what-they-do.html', ['en', 110]],
   ]);
   const audioPages = new Map([
     ['news/probiotic-responders-baseline-gut-diversity.html', 'en'],
@@ -169,12 +170,13 @@ if (existsSync(join(DIST, 'build-manifest.json'))) {
           || audio.encodingFormat !== 'audio/mp4' || !/^PT[\d.]+S$/.test(audio.duration)
           || audio.transcript !== text || parts !== text) fail(rel, 'audio player, transcript or metadata mismatch');
     }
-    if (rel === 'es/index.html') {
+    if (['es/index.html', 'vi/index.html'].includes(rel)) {
+      const locale = rel.split('/')[0];
       const $ = parseHtml(html);
       const links = $('#media a').map((_, el) => $(el).attr('href')).get();
-      const expected = ['/es/routine/fermented-foods-what-they-do#film', 'https://www.youtube.com/shorts/6dOBZar3GPU', 'https://www.youtube.com/@MicrobiomeFriendlyMe'];
-      if (links.join(' ') !== expected.join(' ') || $('#media h2').text() !== 'Ver y escuchar'
-          || $('#media iframe,#media video,#media audio').length) fail(rel, 'incorrect Spanish media links');
+      const expected = [`/${locale}/routine/fermented-foods-what-they-do#film`, 'https://www.youtube.com/shorts/6dOBZar3GPU', 'https://www.youtube.com/@MicrobiomeFriendlyMe'];
+      if (links.join(' ') !== expected.join(' ') || $('#media h2').text() !== (locale === 'vi' ? 'Xem và nghe' : 'Ver y escuchar')
+          || $('#media iframe,#media video,#media audio').length) fail(rel, 'incorrect localized media links');
     }
     if (videos.length !== Number(filmPages.has(rel))) fail(rel, 'unexpected number of VideoObject entries');
     if (filmPages.has(rel)) {
@@ -188,19 +190,20 @@ if (existsSync(join(DIST, 'build-manifest.json'))) {
       const poster = player.attr('poster');
       const captions = player.find('track[kind="captions"]');
       const codes = captions.map((_, el) => $(el).attr('srclang')).get();
-      const expectedCodes = lang === 'en' ? ['en', 'ru', 'es'] : ['en', 'ru'];
+      const locale = $('html').attr('lang');
+      const expectedCodes = { en: ['en', 'ru', 'es', 'vi'], vi: ['en', 'ru', 'es', 'vi'], es: ['en', 'ru', 'es'], ru: ['en', 'ru'] }[locale];
       if (codes.join(' ') !== expectedCodes.join(' ') || v?.subtitleLanguage?.join(' ') !== codes.join(' ')
           || src !== `/media/sourdough/${lang}.mp4`) fail(rel, 'incorrect film audio or subtitle languages');
-      if (rel.startsWith('es/')) {
+      if (locale !== lang) {
         const selected = captions.filter('[default]');
-        const srt = readFileSync(join(ROOT, 'docs/editorial/youtube/sourdough-en.es.srt'), 'utf8').trim().replaceAll('\r\n', '\n');
+        const srt = readFileSync(join(ROOT, `docs/editorial/youtube/sourdough-en.${locale}.srt`), 'utf8').trim().replaceAll('\r\n', '\n');
         const cueText = srt.split(/\n\s*\n/).map(cue => cue.split('\n').slice(2).join(' ')).join(' ');
-        const esVtt = readFileSync(join(DIST, 'media/sourdough/en.es.vtt'), 'utf8');
+        const localizedVtt = readFileSync(join(DIST, `media/sourdough/en.${locale}.vtt`), 'utf8');
         const enVtt = readFileSync(join(DIST, 'media/sourdough/en.en.vtt'), 'utf8');
-        if (selected.length !== 1 || selected.attr('srclang') !== 'es' || selected.attr('src') !== '/media/sourdough/en.es.vtt'
+        if (selected.length !== 1 || selected.attr('srclang') !== locale || selected.attr('src') !== `/media/sourdough/en.${locale}.vtt`
             || parts.length !== 8 || parts.join(' ') !== cueText
-            || esVtt.match(/^.* --> .*$/gm)?.join() !== enVtt.match(/^.* --> .*$/gm)?.join())
-          fail(rel, 'Spanish captions, timing or transcript mismatch');
+            || localizedVtt.match(/^.* --> .*$/gm)?.join() !== enVtt.match(/^.* --> .*$/gm)?.join())
+          fail(rel, 'localized captions, timing or transcript mismatch');
       }
       if (player.length !== 1 || !src || !poster || !title || !parts.length || v?.['@type'] !== 'VideoObject'
           || v.name !== title || v.transcript !== parts.join('\n\n') || v.description !== parts[0]

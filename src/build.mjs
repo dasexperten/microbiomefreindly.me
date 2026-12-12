@@ -151,7 +151,7 @@ function placeFigures(md, figs) {
 }
 
 function sourdoughAudio(lang) {
-  return lang === 'es' ? 'en' : lang;
+  return lang === 'ru' ? 'ru' : 'en';
 }
 
 function sourdoughTranscript(lang) {
@@ -161,7 +161,7 @@ function sourdoughTranscript(lang) {
   const ends = audio === 'en' ? [5, 9, 12, 16, 19, 23, 27, 30] : [4, 9, 12, 16, 19, 24, 28, 31];
   if (cues.length !== ends.at(-1)) throw new Error(`Review transcript paragraph breaks for sourdough-${lang}`);
   const paragraphs = ends.map((end, i) => `<p>${esc(cues.slice(i ? ends[i - 1] : 0, end).join(' '))}</p>`);
-  const label = { en: 'Read transcript', es: 'Leer la transcripción', ru: 'Прочитать расшифровку' }[lang];
+  const label = { en: 'Read transcript', es: 'Leer la transcripción', vi: 'Đọc lời thuyết minh', ru: 'Прочитать расшифровку' }[lang];
   return `<details class="film-transcript"><summary>${label}</summary>${paragraphs.join('')}</details>`;
 }
 
@@ -479,6 +479,13 @@ const HOME_MEDIA = {
     short: ['YouTube Short · 0:44', '¿El 5,2 % de qué? Un estudio sobre muestras de saliva'],
     shortId: '6dOBZar3GPU',
   },
+  vi: {
+    heading: 'Xem và nghe', subscribe: 'Đăng ký kênh YouTube',
+    note: 'Cả hai video đều có lời thuyết minh tiếng Anh và phụ đề tiếng Việt.',
+    film: ['Phim · 1:50', 'Vì sao bánh mì men tự nhiên vẫn là thực phẩm lên men sau khi nướng?'],
+    short: ['YouTube Short · 0:44', '5,2% của cái gì? Tìm hiểu một nghiên cứu về mẫu nước bọt'],
+    shortId: '6dOBZar3GPU',
+  },
   ru: {
     heading: 'Смотреть и слушать', subscribe: 'Подписаться на YouTube',
     film: ['Фильм · 1:36', 'Почему хлеб на закваске остаётся ферментированным после выпечки?'],
@@ -618,7 +625,7 @@ function buildSourdoughFilm() {
   for (const audio of ['en', 'ru']) {
     execFileSync('ffmpeg', ['-nostdin', '-v', 'error', '-i', join(source, `sourdough-${audio}.mp4`),
       '-map', '0:v:0', '-map', '0:a:0', '-c', 'copy', '-movflags', '+faststart', join(target, `${audio}.mp4`)]);
-    const captionLanguages = audio === 'en' ? ['en', 'ru', 'es'] : ['en', 'ru'];
+    const captionLanguages = audio === 'en' ? ['en', 'ru', 'es', 'vi'] : ['en', 'ru'];
     for (const captions of captionLanguages) {
       const srt = readFileSync(join(source, `sourdough-${audio}.${captions}.srt`), 'utf8');
       const cues = srt.replaceAll('\r\n', '\n').replace(/^(\d{2}:\d{2}:\d{2}),(\d{3}) --> (\d{2}:\d{2}:\d{2}),(\d{3})$/gm, '$1.$2 --> $3.$4');

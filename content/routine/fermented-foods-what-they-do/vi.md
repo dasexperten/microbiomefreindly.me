@@ -110,6 +110,31 @@ Tỷ lệ trùng khớp này không cho biết bao nhiêu vi sinh vật từ th�
 
 Bắp cải muối chua đã thanh trùng vẫn là thực phẩm lên men. Nhiệt có thể làm mất hoạt tính của vi sinh vật. Nghiên cứu ở Stanford không so sánh bắp cải muối trước và sau khi thanh trùng. [s2][s1]
 
+<script type="module" src="/assets/js/film-anchor.js"></script>
+
+<figure class="article-film" id="film">
+<video controls playsinline preload="none" width="1280" height="720" aria-labelledby="sourdough-title" poster="/media/sourdough/poster.jpg">
+<source src="/media/sourdough/en.mp4" type="video/mp4">
+<track kind="captions" srclang="en" label="English" src="/media/sourdough/en.en.vtt">
+<track kind="captions" srclang="ru" label="Русский" src="/media/sourdough/en.ru.vtt">
+<track kind="captions" srclang="es" label="Español" src="/media/sourdough/en.es.vtt">
+<track kind="captions" srclang="vi" label="Tiếng Việt" src="/media/sourdough/en.vi.vtt" default>
+</video>
+<figcaption><span id="sourdough-title">Vì sao bánh mì men tự nhiên vẫn là thực phẩm lên men sau khi nướng? · 1:50</span>
+<span>Thuyết minh tiếng Anh · Phụ đề tiếng Việt</span><br>
+<a class="film-channel" href="https://www.youtube.com/@MicrobiomeFriendlyMe">Đăng ký kênh YouTube</a></figcaption>
+</figure>
+
+<!--SOURDOUGH-TRANSCRIPT-->
+
+<details class="film-credits"><summary>Nguồn tư liệu phim</summary>
+<ul>
+<li>LVR-Institut für Landeskunde und Regionalgeschichte, <a href="https://commons.wikimedia.org/wiki/File:Vom_Korn_zum_Brot.webm">Vom Korn zum Brot</a>. Các trích đoạn đã được biên tập và bỏ âm thanh gốc. <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>.</li>
+<li>8 K, <a href="https://www.pexels.com/video/7405932/">Cận cảnh bánh mì trong lò</a>. Các cảnh quay trong lò đã được biên tập. <a href="https://www.pexels.com/license/">Giấy phép Pexels</a>.</li>
+<li>Nutrition, Food Safety &amp; Health. Ảnh đã được cắt khung · <a href="https://commons.wikimedia.org/wiki/File:Sliced_loaf_of_sourdough_bread.jpg">Ổ bánh mì đã cắt lát</a> · <a href="https://commons.wikimedia.org/wiki/File:Sourdough_bread_on_cooling_rack.jpg">Ổ bánh mì trên giá để nguội</a>. <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>.</li>
+</ul>
+</details>
+
 ## Lợi ích duy nhất thực sự nằm ở những tế bào bạn nuốt
 
 Có một ngoại lệ chạy ngược chiều. Người không tiêu hóa được lactose vẫn dung nạp được nó trong sữa chua, và lý do chính là những vi khuẩn được nuốt vào: men lactase của chúng được che chở bên trong tế bào, sống sót qua dạ dày, và làm việc ở ruột non khi pH tăng lên và nhu động chậm lại [s5]. Các loại sữa chua thương phẩm làm việc này tốt ngang nhau vì đều mang khoảng 10⁸ vi khuẩn mỗi mL [s5]. Tuyên bố sức khỏe được châu Âu phê duyệt cho việc tiêu hóa lactose được viết quanh men sữa chua còn sống [s2]; hâm nóng sữa chua thì tế bào ra đi, và men lactase trú trong chúng cũng ra đi theo.

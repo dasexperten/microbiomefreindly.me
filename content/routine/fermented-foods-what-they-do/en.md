@@ -113,6 +113,7 @@ Sourdough ferments before it is baked. Heating can inactivate the cultures while
 <track kind="captions" srclang="en" label="English" src="/media/sourdough/en.en.vtt">
 <track kind="captions" srclang="ru" label="Русский" src="/media/sourdough/en.ru.vtt">
 <track kind="captions" srclang="es" label="Español" src="/media/sourdough/en.es.vtt">
+<track kind="captions" srclang="vi" label="Tiếng Việt" src="/media/sourdough/en.vi.vtt">
 </video>
 <figcaption><span id="sourdough-title">Why is sourdough still a fermented food after baking? · 1:50</span>
 <a class="film-channel" href="https://www.youtube.com/@MicrobiomeFriendlyMe">Subscribe on YouTube</a></figcaption>
