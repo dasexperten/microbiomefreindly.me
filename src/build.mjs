@@ -707,11 +707,10 @@ function build() {
   writeFileSync(join(DIST, '_headers'), `/*\n  X-Content-Type-Options: nosniff\n  X-Frame-Options: SAMEORIGIN\n  Referrer-Policy: strict-origin-when-cross-origin\n  Permissions-Policy: geolocation=(), microphone=(), camera=()\n\n${audioHeaders}\n\n/assets/img/*\n  Cache-Control: public, max-age=31536000, immutable\n\n/assets/flags/*\n  Cache-Control: public, max-age=31536000, immutable\n\n/assets/css/*\n  Cache-Control: public, max-age=0, must-revalidate\n`);
   /* the product site's own pages, moved to formulas. on 2026-09-03 — never a path the portal serves */
   const BRAND_PATHS = ['products', 'quiz', 'science', 'journal', 'standard', 'strains', 'akkermagic', 'akkermansia', 'glp1', 'faq', 'terms', 'privacy'];
-  const brandRedirects = BRAND_PATHS.flatMap((x) => [
-    `/${x} https://formulas.microbiomefriendly.me/${x} 301`,
-    `/${x}.html https://formulas.microbiomefriendly.me/${x} 301`,
-    `/ru/${x} https://formulas.microbiomefriendly.me/ru/${x} 301`,
-  ]).join('\n');
+  const brandRedirects = BRAND_PATHS.flatMap(slug => ['', '/ru'].flatMap(prefix => {
+    const path = `${prefix}/${slug}`;
+    return ['', '.html'].map(suffix => `${path}${suffix} ${BRAND_SITE}${path} 301`);
+  })).join('\n');
   writeFileSync(join(DIST, '_redirects'), `/index.html / 301\n${brandRedirects}\n`);
   // manifest for check.mjs
   writeFileSync(join(DIST, 'build-manifest.json'), JSON.stringify({ origin: ORIGIN, buildDate: BUILD_DATE, liveLangs, pages, clusters: clusters.map((c) => ({ type: c.type, slug: c.slug, langs: Object.keys(c.langs) })) }, null, 2));

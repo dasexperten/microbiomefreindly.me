@@ -4,9 +4,25 @@ import { join } from 'node:path';
 import { load } from 'cheerio/slim';
 
 export function checkRoutes(dist, manifest, locales, files, fail) {
-  const redirects = readFileSync(join(dist, '_redirects'), 'utf8').split('\n')
-    .filter(line => line.trim() && !line.startsWith('#')).map(line => line.split(/\s+/)[0]);
-  const checked = new Set(redirects);
+  const redirects = new Map();
+  for (const line of readFileSync(join(dist, '_redirects'), 'utf8').split('\n')) {
+    if (!line.trim() || line.startsWith('#')) continue;
+    const [source, target, status] = line.trim().split(/\s+/);
+    if (redirects.has(source)) fail('_redirects', 'duplicate source ' + source);
+    redirects.set(source, { target, status });
+  }
+  const legacySlugs = ['products', 'quiz', 'science', 'journal', 'standard', 'strains', 'akkermagic', 'akkermansia', 'glp1', 'faq', 'terms', 'privacy'];
+  for (const slug of legacySlugs) {
+    for (const prefix of ['', '/ru']) {
+      const path = `${prefix}/${slug}`;
+      for (const suffix of ['', '.html']) {
+        const rule = redirects.get(path + suffix);
+        if (rule?.target !== 'https://formulas.microbiomefriendly.me' + path || rule.status !== '301')
+          fail('_redirects', 'missing or incorrect legacy redirect for ' + path + suffix);
+      }
+    }
+  }
+  const checked = new Set(redirects.keys());
   const origin = new URL(manifest.origin).origin;
   function checkUrl(value, base, file) {
     const url = new URL(value, base);
