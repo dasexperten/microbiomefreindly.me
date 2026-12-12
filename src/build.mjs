@@ -763,9 +763,11 @@ function buildFilm(name) {
   const source = join(ROOT, 'docs/editorial/youtube');
   const target = join(DIST, 'media', name);
   mkdirSync(target, { recursive: true });
+  // Preserve the original photo URL for previously shared links.
   if (name === 'sourdough') cpSync(join(source, 'sourdough-thumbnail.jpg'), join(target, 'poster.jpg'));
-  if (name === 'cfu-film') {
-    for (const locale of ['en', 'ru', 'es', 'vi']) cpSync(join(source, `cfu-poster-${locale}.jpg`), join(target, locale + '.jpg'));
+  const posterName = name === 'cfu-film' ? 'cfu' : name;
+  for (const locale of ['en', 'ru', 'es', 'vi']) {
+    cpSync(join(source, `${posterName}-poster-${locale}.jpg`), join(target, locale + '.jpg'));
   }
   for (const audio of ['en', 'ru']) {
     execFileSync('ffmpeg', ['-nostdin', '-v', 'error', '-i', join(source, `${name}-${audio}.mp4`),
