@@ -41,7 +41,9 @@ const PUBLISHER = {
   name: BRAND, url: BRAND_SITE, sameAs: [CHANNEL_URL],
   logo: { '@type': 'ImageObject', url: `${ORIGIN}/assets/img/logo-navy.png` },
 };
-/* the stylesheet's own fingerprint — changes whenever the file changes, never otherwise */
+/* Asset versions change whenever their file contents change. */
+const FILM_ANCHOR_PATH = '/assets/js/film-anchor.js';
+const FILM_ANCHOR_VERSION = createHash('sha256').update(readFileSync(join(ROOT, 'src', FILM_ANCHOR_PATH))).digest('hex').slice(0, 12);
 const CSS_V = createHash('sha1').update(readFileSync(join(ROOT, 'src/assets/css/portal.css'))).digest('hex').slice(0, 10);
 const LOCALES = JSON.parse(readFileSync(join(ROOT, 'src/i18n/locales.json'), 'utf8'));
 const UI = JSON.parse(readFileSync(join(ROOT, 'src/i18n/ui.json'), 'utf8'));
@@ -372,7 +374,7 @@ function articleAudio(lang, c, doc, url) {
     <p id="audio-title"><strong>${label}</strong> · ${time}</p>
     <audio controls preload="none" aria-labelledby="audio-title"><source src="${path}" type="audio/mp4"></audio>
     <details class="film-transcript"${recording === 'cfu' ? ' id="audio-transcript"' : ''}><summary>${summary}</summary>${paragraphs.map(p => `<p>${esc(p)}</p>`).join('')}</details>
-  </section><script type="module" src="/assets/js/film-anchor.js"></script>`;
+  </section>`;
   return { html, schema: {
     '@type': 'AudioObject', '@id': abs(url) + '#audio', name: doc.fm.title, inLanguage: lang,
     contentUrl: abs(path), encodingFormat: 'audio/mp4', duration: `PT${Number(seconds.toFixed(3))}S`,
@@ -452,6 +454,7 @@ function articlePage(lang, c, doc, alternates, clusters) {
   ${entity}
   <div class="prose">${body}</div>
   ${facts}${faq}${srcList}${rail}
+  ${audio || body.includes('<video') ? `<script type="module" src="${FILM_ANCHOR_PATH}?v=${FILM_ANCHOR_VERSION}"></script>` : ''}
 </div></article>`;
 
   const absImg = (u) => (u && u.startsWith('/') ? abs(u) : u);
