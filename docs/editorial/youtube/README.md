@@ -61,3 +61,7 @@ Study by Ghelardi and colleagues. https://pubmed.ncbi.nlm.nih.gov/37234535/
 В профиле @MicrobiomeFriendlyMe откройте «Сайт на русском». В разделе «Спросите Магнуса» найдите статью «Выживут ли пробиотики в желудке? Вопрос не тот». https://microbiomefriendly.me/ru/ask/do-probiotics-survive-stomach-acid
 
 Исследование Ghelardi и соавторов. https://pubmed.ncbi.nlm.nih.gov/37234535/
+
+## Sourdough Shorts
+
+[English and Russian vertical cuts with captions and credits](sourdough-shorts.md) are staged for YouTube. Neither Short has been uploaded. The full 16:9 films take priority.
