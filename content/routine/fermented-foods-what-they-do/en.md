@@ -10,7 +10,7 @@ date: 2026-09-04
 asOf: 2026-09-04
 author: magnus-larsen
 voice: greger
-answer: "Researchers followed 36 adults assigned to two diets. Among the 18 who increased their intake of fermented foods, gut microbial diversity rose and several inflammatory markers fell. Few of the newly detected microbes matched those found in the sampled foods. That observation leaves open which features of the diet accounted for the changes."
+answer: "The analysis included 36 adults, 18 in each dietary group. Among the 18 who increased their intake of fermented foods, gut microbial diversity rose and several inflammatory markers fell. Few of the newly detected microbes matched those found in the sampled foods. That observation leaves open which features of the diet accounted for the changes."
 keyFacts:
   - fact: "Retail yoghurt cultures range from under 10⁴ to 10⁹ CFU per gram or mL; commercial kimchi carries 7.14–9.23 log CFU/g of lactic acid bacteria, while reported sauerkraut counts run from 3.79 to 8.3 log CFU/g across studies."
     source: s3
@@ -92,7 +92,7 @@ The four are not versions of one thing. Yoghurt is the narrowest: two organisms 
 
 ## The trial that put a number on it
 
-Wastyk, Fragiadakis and colleagues at Stanford ran a randomised study over a 17-week protocol — a 10-week diet intervention with three weeks of baseline before it and four weeks of follow-up after [s1]: 36 generally healthy adults, 18 per arm [s1], on either a high-fibre or a high-fermented-food diet. A serving was defined as 6 oz of kombucha, yoghurt or kefir, a quarter-cup of kimchi or sauerkraut, 2 oz of vegetable brine drink [s1]. A four-week ramp led to a target of six servings a day [s1], and the fermented-food arm averaged 6.3 ± 2.9 servings a day at the end of maintenance [s1].
+Wastyk, Fragiadakis and colleagues at Stanford ran a randomised study over a 17-week protocol — a 10-week diet intervention with three weeks of baseline before it and four weeks of follow-up after [s1]: the analysis included 36 generally healthy adults, 18 on each diet [s1]. One group increased fibre intake and the other increased fermented food intake. A serving was defined as 6 oz of kombucha, yoghurt or kefir, a quarter-cup of kimchi or sauerkraut, 2 oz of vegetable brine drink [s1]. A four-week ramp led to a target of six servings a day [s1], and the fermented-food arm averaged 6.3 ± 2.9 servings a day at the end of maintenance [s1].
 
 Two things happened. Gut microbial alpha diversity rose on three measures — observed ASVs, PD whole tree and Shannon [s1] — and stayed up through the four-week choice period afterwards [s1]. And 19 of 93 measured inflammatory serum proteins fell, IL-6, IL-10 and IL-12b among them [s1].
 
