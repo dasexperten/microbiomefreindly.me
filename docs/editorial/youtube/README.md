@@ -33,7 +33,7 @@ Sign in to the channel to review the private playlists. [English Shorts](https:/
 
 **Description** — Does the label name the right microbes? Does the product contain as many live microbes as it claims? Four of the 21 products passed both checks and contained microbes that survived in lab models of the stomach and intestine. The study did not measure whether people felt better after taking them.
 
-Read the full story on Microbiome Friendly. https://microbiomefriendly.me/ask/do-probiotics-survive-stomach-acid
+Open the website link on @MicrobiomeFriendlyMe, choose Ask Magnus, then open “Do probiotics survive acid? That's the wrong question”. https://microbiomefriendly.me/ask/do-probiotics-survive-stomach-acid
 
 Study by Ghelardi and colleagues. https://pubmed.ncbi.nlm.nih.gov/37234535/
 
@@ -43,6 +43,6 @@ Study by Ghelardi and colleagues. https://pubmed.ncbi.nlm.nih.gov/37234535/
 
 **Описание** — Те ли микробы в упаковке, что указаны на этикетке? Столько ли их там в живом виде, сколько обещает производитель? У четырёх из 21 продукта совпали и состав, и количество, а микробы выжили в лабораторных моделях желудка и кишечника. Влияние этих продуктов на самочувствие людей учёные не проверяли.
 
-Подробнее на сайте Microbiome Friendly. https://microbiomefriendly.me/ru/ask/do-probiotics-survive-stomach-acid
+Откройте сайт по ссылке в профиле @MicrobiomeFriendlyMe. Выберите RU, затем «Спросите Магнуса» и статью «Выживут ли пробиотики в желудке? Вопрос не тот». https://microbiomefriendly.me/ru/ask/do-probiotics-survive-stomach-acid
 
 Исследование Ghelardi и соавторов. https://pubmed.ncbi.nlm.nih.gov/37234535/
