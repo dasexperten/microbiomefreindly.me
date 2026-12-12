@@ -1,7 +1,7 @@
 ---
 title: "What did gut diversity tell us about weight loss?"
 meta: "Body fat loss did not differ significantly from placebo overall. The group with lower gut diversity at baseline lost more weight with treatment than placebo."
-kicker: "Probiotic responders"
+kicker: "Gut microbial diversity"
 type: news
 topic: gut
 lang: en
@@ -12,11 +12,11 @@ author: magnus-larsen
 voice: greger
 answer: "Of 120 adults enrolled, 101 completed the trial per protocol: 49 took the preparation made from heat-killed bacteria and 52 took placebo. The groups did not differ significantly in body fat loss. Among participants with lower gut microbial diversity at the start, the preparation group lost more weight. Whether diversity predicts who benefits needs testing in a new trial."
 keyFacts:
-  - fact: "Whole-group result: weight fell 1.33 kg on the paraprobiotic versus 0.94 kg on placebo, not a significant difference, and body fat by DXA did not differ."
+  - fact: "Average weight fell by 1.33 kg with the preparation and 0.94 kg with placebo. Neither weight change nor the primary outcome, change in total body fat measured by DXA, differed significantly between arms."
     source: s1
   - fact: "Low-diversity subgroup: weight fell 1.98 kg versus 0.95 kg on placebo, BMI 0.74 versus 0.31 points, blood leptin 2.07 versus 0.24 ng/mL."
     source: s1
-  - fact: "Low-diversity responders showed higher faecal acetate and butyrate at week 12 than either placebo subgroup, plus more Christensenellaceae, Faecalibacterium and Alistipes."
+  - fact: "At week 12, stool acetate and butyrate concentrations were higher in the lower-diversity preparation subgroup than in either placebo subgroup."
     source: s1
   - fact: "The primary endpoint, DXA-measured total body fat, was not met in the whole group or in either diversity subgroup."
     source: s1
@@ -63,13 +63,13 @@ gates:
 status: published
 ---
 
-Two people buy the same probiotic. One drops a few pounds and swears by it; the other feels nothing and files the whole category under snake oil. Both are telling the truth, and a trial published in *Gut Microbes* in 2026 [s1] shows how. It is the plainest published answer I have seen to "why did it work for my friend and not for me".
+Of 120 adults enrolled, 101 completed the trial per protocol. Of these, 49 received the heat-inactivated preparation and 52 received placebo. [s1]
 
 ## The trial, by name
 
 Lim and colleagues at the LOTTE R&D Center in Seoul recruited 120 overweight adults [s1], defined as a body mass index between 25 and 30 [s1], at three Korean hospitals [s1]. They were randomised, double-blind, to 12 weeks [s1] of one daily sachet containing either placebo or a heat-killed preparation of *Lactiplantibacillus plantarum* LRCC5282 [s1], a species formerly filed under [*Lactobacillus*](/bacteria/lactobacillus/). Heat-killed is the important word. The cells were inactivated at 90 °C for 30 minutes [s1], so this is a "paraprobiotic": nothing here depends on live bacteria settling into your gut. The primary endpoint, fixed before the trial began, was change in total body fat on a DXA scan [s1].
 
-Across the whole group the answer was nothing. Body fat did not differ between arms [s1]. Weight fell 1.33 kg on the paraprobiotic and 0.94 kg on placebo [s1], a gap well inside chance. No other clinical measure separated the groups [s1].
+Average weight fell by 1.33 kg with the preparation and 0.94 kg with placebo. Neither weight change nor the primary outcome, change in total body fat measured by DXA, differed significantly between arms. [s1]
 
 ## Then they split the room
 
@@ -79,11 +79,11 @@ In the low-diversity half the picture changed. Weight fell 1.98 kg on the parapr
 
 In the high-diversity half, on the same sachet, only scattered differences appeared, with no coherent pattern [s1].
 
-## Why a crowded gut ignores a newcomer
+## What can other studies tell us?
 
-The mechanism is ecology before it is biochemistry. A diverse gut community has every niche occupied: the fibre is spoken for, the mucus layer is spoken for, the bile acids are already being processed. A signal from outside, even dead bacterial cell walls, finds few open seats. A thinned-out community has room to move.
+In 292 Danish adults, people with low gut bacterial gene richness carried more body fat, more insulin resistance and more inflammation than people with high richness. [s2]
 
-This is not a new idea, only a new test of it. In 2013, Le Chatelier and colleagues sequenced the gut bacteria of 292 Danish adults [s2] and found that the roughly one in four with low bacterial gene richness [s2] carried more body fat, more insulin resistance and more inflammation than the rest, and that the obese among them gained more weight over time [s2]. In 2018, Zmora and colleagues gave healthy volunteers the same 11-strain probiotic [s3] and found that whether it took hold in the gut lining was person-specific and predictable from the host and microbiome features each person started with [s3]. The Seoul trial adds the missing piece: a placebo-controlled outcome split by that starting point.
+Zmora and colleagues studied 11 live strains and found that colonisation of the gut lining varied among participants. Lim and colleagues used heat-inactivated cells. Neither study established a way to predict an individual’s weight change. [s3][s1]
 
 ## What was not shown
 

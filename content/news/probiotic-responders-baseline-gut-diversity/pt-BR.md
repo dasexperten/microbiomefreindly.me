@@ -1,7 +1,7 @@
 ---
 title: "Qual foi a relação entre diversidade intestinal e perda de peso?"
 meta: "No geral, não houve diferença clara na perda de gordura. No subgrupo com menor diversidade intestinal, o peso caiu mais com a preparação do que com o placebo."
-kicker: "Quem responde a um probiótico"
+kicker: "Diversidade da microbiota"
 type: news
 topic: gut
 lang: pt-BR
@@ -15,13 +15,13 @@ seo:
   pulled: "2026-09-17 — not reached within the report budget"
 author: magnus-larsen
 voice: greger
-answer: "A diversidade que o seu intestino já tinha, sugere um estudo. Num ensaio duplo-cego de 12 semanas com 120 adultos com sobrepeso (Gut Microbes, 2026), Lactiplantibacillus plantarum LRCC5282 morta pelo calor, e não um probiótico vivo, não mudou nada na média. Só os intestinos menos diversos perderam mais peso, IMC e leptina que o placebo: achado de subgrupo, não prova."
+answer: "De 120 participantes, 101 entraram na análise: 49 receberam o preparado e 52, placebo. A perda de gordura não diferiu significativamente entre os grupos. No subgrupo de menor diversidade inicial, o peso caiu mais, em média, com o preparado. O resultado não permite prever a mudança de peso individual."
 keyFacts:
-  - fact: "Resultado do grupo inteiro: o peso caiu 1,33 kg com o paraprobiótico contra 0,94 kg com placebo, diferença não significativa, e a gordura corporal medida por DXA não diferiu."
+  - fact: "O peso caiu em média 1,33 kg com o preparado e 0,94 kg com o placebo. A mudança de peso e a mudança da gordura corporal total medida por DXA, o desfecho principal, não diferiram significativamente entre os grupos."
     source: s1
   - fact: "Subgrupo de baixa diversidade: o peso caiu 1,98 kg contra 0,95 kg no placebo, o IMC caiu 0,74 contra 0,31 ponto, e a leptina no sangue caiu 2,07 contra 0,24 ng/mL."
     source: s1
-  - fact: "Os respondedores de baixa diversidade mostraram mais acetato e butirato nas fezes na semana 12 do que qualquer subgrupo do placebo, além de mais Christensenellaceae, Faecalibacterium e Alistipes."
+  - fact: "Na semana 12, as concentrações fecais de acetato e butirato foram maiores no subgrupo de menor diversidade que recebeu o preparado do que nos dois subgrupos que receberam placebo."
     source: s1
   - fact: "O desfecho primário, a gordura corporal total medida por DXA, não foi alcançado nem no grupo inteiro nem em nenhum dos subgrupos de diversidade."
     source: s1
@@ -68,13 +68,13 @@ gates:
 status: published
 ---
 
-Duas pessoas compram o mesmo probiótico. Uma perde alguns quilos e jura por ele; a outra não sente nada e arquiva a categoria inteira como conversa de vendedor. As duas estão falando a verdade, e um ensaio publicado na *Gut Microbes* em 2026 [s1] mostra como. É a resposta publicada mais direta que eu já vi para «por que funcionou com a minha amiga e não comigo».
+Dos 120 adultos inscritos, 101 concluíram o estudo conforme o protocolo. Desses, 49 receberam o preparado com bactérias inativadas pelo calor e 52 receberam placebo. [s1]
 
 ## O ensaio, com nome e sobrenome
 
 Lim e colegas, do Centro de P&D da LOTTE em Seul, recrutaram 120 adultos com sobrepeso [s1], definido como índice de massa corporal entre 25 e 30 [s1], em três hospitais coreanos [s1]. Eles foram randomizados, em duplo-cego, para 12 semanas [s1] de um sachê diário contendo placebo ou uma preparação morta pelo calor de *Lactiplantibacillus plantarum* LRCC5282 [s1], espécie antes arquivada em [*Lactobacillus*](/bacteria/lactobacillus/). «Morta pelo calor» é a expressão importante. As células foram inativadas a 90 °C por 30 minutos [s1], então isto é um «paraprobiótico»: nada aqui depende de bactérias vivas se instalando no seu intestino. O desfecho primário, fixado antes de o ensaio começar, era a mudança na gordura corporal total num exame de DXA [s1].
 
-No grupo inteiro a resposta foi nenhuma. A gordura corporal não diferiu entre os braços [s1]. O peso caiu 1,33 kg com o paraprobiótico e 0,94 kg com placebo [s1], uma diferença bem dentro do acaso. Nenhuma outra medida clínica separou os grupos [s1].
+O peso caiu em média 1,33 kg com o preparado e 0,94 kg com o placebo. A mudança de peso e a mudança da gordura corporal total medida por DXA, o desfecho principal, não diferiram significativamente entre os grupos. [s1]
 
 ## Aí eles dividiram a sala
 
@@ -84,11 +84,11 @@ Na metade de baixa diversidade o quadro mudou. O peso caiu 1,98 kg com o parapr
 
 Na metade de alta diversidade, com o mesmo sachê, apareceram só diferenças espalhadas, sem padrão coerente [s1].
 
-## Por que um intestino lotado ignora um recém-chegado
+## O que outras pesquisas investigaram?
 
-O mecanismo é ecologia antes de ser bioquímica. Uma comunidade intestinal diversa tem todo nicho ocupado: a fibra já tem dono, a camada de muco já tem dono, os ácidos biliares já estão sendo processados. Um sinal vindo de fora, mesmo que sejam paredes de células bacterianas mortas, encontra poucas cadeiras livres. Uma comunidade rareada tem espaço para se mexer.
+Em 292 adultos dinamarqueses, as pessoas com baixa riqueza de genes bacterianos no intestino carregavam mais gordura corporal, mais resistência à insulina e mais inflamação do que as de riqueza alta. [s2]
 
-Essa não é uma ideia nova, só um teste novo dela. Em 2013, Le Chatelier e colegas sequenciaram as bactérias intestinais de 292 adultos dinamarqueses [s2] e descobriram que aproximadamente uma em cada quatro pessoas, as de baixa riqueza de genes bacterianos [s2], carregava mais gordura corporal, mais resistência à insulina e mais inflamação do que as demais, e que as obesas entre elas ganhavam mais peso ao longo do tempo [s2]. Em 2018, Zmora e colegas deram a voluntários saudáveis o mesmo probiótico de 11 cepas [s3] e descobriram que a instalação dele na mucosa do intestino era específica de cada pessoa e previsível a partir das características do hospedeiro e do microbioma com que cada um começava [s3]. O ensaio de Seul acrescenta a peça que faltava: um desfecho controlado por placebo, dividido por esse ponto de partida.
+Zmora e colegas estudaram 11 cepas vivas. A colonização da mucosa intestinal variou de pessoa para pessoa. Lim e colegas usaram células inativadas. Nenhum dos estudos demonstrou como prever a mudança de peso individual. [s3][s1]
 
 ## O que não foi mostrado
 

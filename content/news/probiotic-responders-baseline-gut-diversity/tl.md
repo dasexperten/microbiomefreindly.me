@@ -1,7 +1,7 @@
 ---
 title: "Ano ang kaugnayan ng mikrobyo sa bituka sa pagbawas ng timbang?"
 meta: "Walang malinaw na pagkakaiba sa nabawas na taba. Sa grupong may mas kaunting uri ng mikrobyo sa bituka, mas bumaba ang timbang sa preparasyon kaysa sa placebo."
-kicker: "Mga tumutugon sa probiotic"
+kicker: "Pagkakaiba-iba ng mikrobyo sa bituka"
 type: news
 topic: gut
 lang: tl
@@ -15,13 +15,13 @@ seo:
   pulled: "2026-09-17 — not reached within the report budget"
 author: magnus-larsen
 voice: greger
-answer: "Ang panimulang pagkakaiba-iba ng gut mo, ayon sa isang pag-aaral. Sa 12 linggong trial ng 120 nasa hustong gulang na sobra sa timbang (Gut Microbes, 2026), walang binago sa average ang heat-killed na Lactiplantibacillus plantarum. Ang pinakakaunti lang ang uri ng gut ang mas pumayat kaysa placebo — tuklas sa subgroup, hindi napatunayang epekto."
+answer: "Sa 120 kalahok, 101 ang sinuri: 49 ang tumanggap ng preparasyon at 52 ng placebo. Walang makabuluhang pagkakaiba sa nabawas na taba. Sa subgrupong mas mababa ang pagkakaiba-iba ng mikrobyo sa simula, mas malaki ang karaniwang ibinaba ng timbang sa preparasyon. Hindi nito mahuhulaan ang pagbabago ng timbang ng isang tao."
 keyFacts:
-  - fact: "Resulta ng buong grupo: bumaba ang timbang nang 1.33 kg sa paraprobiotic laban sa 0.94 kg sa placebo, hindi kapansin-pansing pagkakaiba, at hindi naiba ang taba ng katawan sa DXA."
+  - fact: "Sa karaniwan, bumaba ang timbang nang 1.33 kg sa grupong tumanggap ng preparasyon at 0.94 kg sa grupong tumanggap ng placebo. Walang makabuluhang pagkakaiba sa estadistika sa pagbabago ng timbang o sa pangunahing sukatan, ang pagbabago ng kabuuang taba sa katawan na sinukat sa DXA."
     source: s1
   - fact: "Subgroup na kakaunti ang uri: bumaba ang timbang nang 1.98 kg laban sa 0.95 kg sa placebo, ang BMI nang 0.74 laban sa 0.31 puntos, ang leptin sa dugo nang 2.07 laban sa 0.24 ng/mL."
     source: s1
-  - fact: "Ang mga tumutugon na kakaunti ang uri ay nagpakita ng mas mataas na acetate at butyrate sa dumi sa ika-12 linggo kaysa sa alinmang subgroup ng placebo, dagdag ang mas maraming Christensenellaceae, Faecalibacterium at Alistipes."
+  - fact: "Sa ika-12 linggo, mas mataas ang konsentrasyon ng acetate at butyrate sa dumi ng grupong may mas mababang pagkakaiba-iba na tumanggap ng preparasyon kaysa sa parehong subgrupong tumanggap ng placebo."
     source: s1
   - fact: "Ang pangunahing endpoint, ang kabuuang taba ng katawan na sinukat sa DXA, ay hindi naabot sa buong grupo o sa alinmang subgroup ng pagkakaiba-iba."
     source: s1
@@ -68,13 +68,13 @@ gates:
 status: published
 ---
 
-Dalawang tao ang bumibili ng parehong probiotic. Pumayat nang kaunti ang isa at isinusumpa niya ito; walang naramdaman ang isa at itinatala niya ang buong kategorya bilang panloloko. Nagsasabi ng totoo ang dalawa, at ipinapakita ng isang trial na inilathala sa *Gut Microbes* noong 2026 [s1] kung paano. Ito ang pinakamalinaw na nailathalang sagot na nakita ko sa “bakit gumana ito sa kaibigan ko at hindi sa akin”.
+Sa 120 nasa hustong gulang na sumali, 101 ang nakatapos ayon sa protocol. Sa kanila, 49 ang nakatanggap ng preparasyong may bakteryang pinatay sa init at 52 ang nakatanggap ng placebo. [s1]
 
 ## Ang trial, sa pangalan
 
 Kumuha sina Lim sa LOTTE R&D Center sa Seoul ng 120 nasa hustong gulang na sobra sa timbang [s1], na tinutukoy bilang may body mass index sa pagitan ng 25 at 30 [s1], sa tatlong ospital sa Korea [s1]. Ni-randomise sila, double-blind, sa 12 linggo [s1] ng isang sachet kada araw na naglalaman ng placebo o ng pinatay-sa-init na paghahanda ng *Lactiplantibacillus plantarum* LRCC5282 [s1], isang species na dating itinatala sa ilalim ng [*Lactobacillus*](/bacteria/lactobacillus/). Ang pinatay-sa-init ang mahalagang salita. Pinatay ang mga selula sa 90 °C sa loob ng 30 minuto [s1], kaya “paraprobiotic” ito: walang dito ang nakadepende sa buhay na bacteria na pumupwesto sa gut mo. Ang pangunahing endpoint, na itinakda bago magsimula ang trial, ay ang pagbabago sa kabuuang taba ng katawan sa DXA scan [s1].
 
-Sa buong grupo, wala ang sagot. Hindi naiba ang taba ng katawan sa pagitan ng mga braso [s1]. Bumaba ang timbang nang 1.33 kg sa paraprobiotic at 0.94 kg sa placebo [s1], isang puwang na nasa loob pa rin ng tsansa. Walang ibang klinikal na sukat ang naghiwalay sa mga grupo [s1].
+Sa karaniwan, bumaba ang timbang nang 1.33 kg sa grupong tumanggap ng preparasyon at 0.94 kg sa grupong tumanggap ng placebo. Walang makabuluhang pagkakaiba sa estadistika sa pagbabago ng timbang o sa pangunahing sukatan, ang pagbabago ng kabuuang taba sa katawan na sinukat sa DXA. [s1]
 
 ## Saka nila hinati ang silid
 
@@ -84,11 +84,11 @@ Sa kalahating kakaunti ang uri, nagbago ang larawan. Bumaba ang timbang nang 1.9
 
 Sa kalahating marami ang uri, sa parehong sachet, kalat-kalat na pagkakaiba lang ang lumitaw, na walang magkakaugnay na anyo [s1].
 
-## Bakit binabalewala ng siksikang gut ang bagong dating
+## Ano ang sinuri sa ibang pag-aaral?
 
-Ekolohiya muna ang mekanismo bago ito kemistri. Sa magkakaibang komunidad sa gut, may nakaupo na sa bawat puwesto: may may-ari na ang fiber, may may-ari na ang mucus layer, pinoproseso na ang bile acid. Ang senyas mula sa labas, kahit patay na pader ng selula ng bacteria, ay kakaunti ang nahahanap na bakanteng upuan. May espasyong magalaw ang komunidad na naninipis.
+Sa 292 nasa hustong gulang na Danes, ang mga taong kakaunti ang yaman ng gene ng bacteria sa gut ay may mas maraming taba sa katawan, mas maraming insulin resistance at mas maraming pamamaga kaysa sa mga taong mayaman. [s2]
 
-Hindi ito bagong ideya, bagong pagsubok lang dito. Noong 2013, sinequence nina Le Chatelier ang gut bacteria ng 292 nasa hustong gulang na Danes [s2] at natagpuan nilang ang mga isa sa apat na kakaunti ang yaman ng gene ng bacteria [s2] ay may mas maraming taba sa katawan, mas maraming insulin resistance at mas maraming pamamaga kaysa sa iba, at ang mga obese sa kanila ay mas tumaba sa paglipas ng panahon [s2]. Noong 2018, binigyan nina Zmora ang malulusog na boluntaryo ng parehong probiotic na may 11 strain [s3] at natagpuan nilang tiyakan sa tao at nahuhulaan mula sa katangian ng host at ng microbiome na pinagsimulan ng bawat isa kung kumapit ba ito sa lining ng gut [s3]. Idinaragdag ng trial sa Seoul ang nawawalang piraso: isang placebo-controlled na kinalabasan na hinati ayon sa pinagsimulang iyon.
+Sinuri nina Zmora ang 11 buhay na strain. Magkakaiba sa bawat tao ang pananatili ng mga ito sa lining ng bituka. Gumamit naman sina Lim ng mga selulang pinatay sa init. Walang napatunayan ang alinmang pag-aaral na paraan para mahulaan ang pagbabago ng timbang ng isang tao. [s3][s1]
 
 ## Ano ang hindi naipakita
 

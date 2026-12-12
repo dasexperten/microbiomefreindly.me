@@ -1,7 +1,7 @@
 ---
 title: "Ce legătură a avut diversitatea microbiotei cu scăderea în greutate?"
 meta: "Per total, pierderea de grăsime nu a diferit clar. În subgrupul cu microbiotă mai puțin diversă, greutatea a scăzut mai mult cu preparatul decât cu placebo."
-kicker: "Cine răspunde la probiotice"
+kicker: "Diversitatea microbiotei"
 type: news
 topic: gut
 lang: ro
@@ -15,13 +15,13 @@ seo:
   pulled: "2026-09-17 — not reached within the report budget"
 author: magnus-larsen
 voice: greger
-answer: "Diversitatea intestinală de pornire, sugerează un studiu. Într-un studiu randomizat, dublu-orb, de 12 săptămâni, pe 120 de adulți supraponderali, Lactiplantibacillus plantarum LRCC5282 inactivată termic, celule moarte, nu un probiotic viu, nu a schimbat nimic în medie. Doar cei cu intestinul cel mai sărac au slăbit mai mult decât cu placebo — o constatare de subgrup, nu un efect dovedit."
+answer: "Din 120 de participanți, analiza a inclus 101: 49 au primit preparatul și 52 placebo. Pierderea de grăsime nu a diferit semnificativ între grupuri. În subgrupul cu diversitate inițială mai mică, greutatea a scăzut în medie mai mult cu preparatul. Rezultatul nu prezice schimbarea greutății unei persoane."
 keyFacts:
-  - fact: "Rezultatul pe grupul întreg: greutatea a scăzut cu 1,33 kg cu paraprobioticul față de 0,94 kg cu placebo, o diferență nesemnificativă, iar grăsimea corporală măsurată prin DXA nu a fost diferită."
+  - fact: "Greutatea a scăzut în medie cu 1,33 kg în grupul cu preparat și cu 0,94 kg în grupul placebo. Nici modificarea greutății, nici cea a masei totale de grăsime măsurate prin DXA, criteriul principal, nu au diferit semnificativ între grupuri."
     source: s1
   - fact: "Subgrupul cu diversitate mică: greutatea a scăzut cu 1,98 kg față de 0,95 kg cu placebo, IMC cu 0,74 față de 0,31 puncte, leptina din sânge cu 2,07 față de 0,24 ng/mL."
     source: s1
-  - fact: "Cei care au răspuns, din grupul cu diversitate mică, au avut mai mult acetat și butirat în scaun la săptămâna 12 decât oricare dintre subgrupurile cu placebo, plus mai multe Christensenellaceae, Faecalibacterium și Alistipes."
+  - fact: "În săptămâna 12, concentrațiile fecale de acetat și butirat au fost mai mari în subgrupul cu diversitate mai redusă care a primit preparatul decât în ambele subgrupuri placebo."
     source: s1
   - fact: "Obiectivul principal, grăsimea corporală totală măsurată prin DXA, nu a fost atins nici pe grupul întreg, nici în vreunul dintre subgrupurile de diversitate."
     source: s1
@@ -68,13 +68,13 @@ gates:
 status: published
 ---
 
-Doi oameni cumpără același probiotic. Unul slăbește un kilogram-două și jură pe el; celălalt nu simte nimic și pune toată categoria la dosarul cu apă de ploaie. Amândoi spun adevărul, iar un studiu publicat în *Gut Microbes* în 2026 [s1] arată cum se poate. Este cel mai limpede răspuns publicat pe care l-am văzut la întrebarea „de ce a mers la prietena mea și la mine nu”.
+Dintre cei 120 de adulți înscriși, 101 au încheiat studiul conform protocolului. Dintre aceștia, 49 au primit preparatul cu bacterii inactivate termic și 52 au primit placebo. [s1]
 
 ## Studiul, pe nume
 
 Lim și colegii de la Centrul de Cercetare-Dezvoltare LOTTE din Seul au recrutat 120 de adulți supraponderali [s1], definiți printr-un indice de masă corporală între 25 și 30 [s1], în trei spitale din Coreea [s1]. Au fost repartizați aleatoriu, dublu-orb, la 12 săptămâni [s1] cu un plic pe zi care conținea fie placebo, fie un preparat inactivat termic de *Lactiplantibacillus plantarum* LRCC5282 [s1], o specie trecută odinioară la [*Lactobacillus*](/bacteria/lactobacillus/). Inactivat termic este cuvântul important. Celulele au fost inactivate la 90 °C timp de 30 de minute [s1], deci acesta este un „paraprobiotic”: nimic de aici nu depinde de bacterii vii care se instalează în intestinul tău. Obiectivul principal, fixat înainte de începerea studiului, a fost schimbarea grăsimii corporale totale la o scanare DXA [s1].
 
-Pe grupul întreg, răspunsul a fost nimic. Grăsimea corporală nu a fost diferită între brațe [s1]. Greutatea a scăzut cu 1,33 kg cu paraprobioticul și cu 0,94 kg cu placebo [s1], o diferență bine înăuntrul întâmplării. Nicio altă măsură clinică nu a despărțit grupurile [s1].
+Greutatea a scăzut în medie cu 1,33 kg în grupul cu preparat și cu 0,94 kg în grupul placebo. Nici modificarea greutății, nici cea a masei totale de grăsime măsurate prin DXA, criteriul principal, nu au diferit semnificativ între grupuri. [s1]
 
 ## Apoi au împărțit sala
 
@@ -84,11 +84,11 @@ Autorii s-au întors apoi la probele de scaun luate înainte de primul plic și 
 
 În jumătatea cu diversitate mare, pe același plic, au apărut doar diferențe răzlețe, fără niciun tipar coerent [s1].
 
-## De ce un intestin plin nu ia în seamă un nou-venit
+## Ce au studiat alte echipe?
 
-Mecanismul este mai întâi ecologie și abia apoi biochimie. O comunitate intestinală diversă are fiecare nișă ocupată: fibrele sunt vorbite, stratul de mucus este vorbit, acizii biliari sunt deja prelucrați. Un semnal din afară, chiar și pereți celulari bacterieni morți, găsește puține locuri libere. O comunitate rărită are loc de mișcare.
+La 292 de adulți danezi, oamenii cu o bogăție mică de gene bacteriene intestinale purtau mai multă grăsime corporală, mai multă rezistență la insulină și mai multă inflamație decât cei cu bogăție mare. [s2]
 
-Aceasta nu este o idee nouă, ci doar un test nou al ei. În 2013, Le Chatelier și colegii au secvențiat bacteriile intestinale a 292 de adulți danezi [s2] și au găsit că, aproximativ, unul din patru, cei cu o bogăție mică de gene bacteriene [s2], purtau mai multă grăsime corporală, mai multă rezistență la insulină și mai multă inflamație decât restul, iar obezii dintre ei se îngrășau mai mult în timp [s2]. În 2018, Zmora și colegii au dat unor voluntari sănătoși același probiotic cu 11 tulpini [s3] și au găsit că prinderea lui pe mucoasa intestinală ține de fiecare om în parte și se poate prezice din însușirile gazdei și ale microbiomului cu care fiecare a pornit [s3]. Studiul din Seul adaugă piesa lipsă: un rezultat controlat cu placebo, împărțit după acel punct de pornire.
+Zmora și colegii săi au studiat 11 tulpini vii. Colonizarea mucoasei intestinale a variat de la o persoană la alta. Lim și colegii săi au folosit celule inactivate. Niciunul dintre studii nu a stabilit cum poate fi prezisă schimbarea greutății unei persoane. [s3][s1]
 
 ## Ce nu s-a arătat
 

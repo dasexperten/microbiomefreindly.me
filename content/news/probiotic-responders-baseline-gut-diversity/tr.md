@@ -1,7 +1,7 @@
 ---
 title: "Bağırsak mikrobiyotasının çeşitliliği kiloyla nasıl ilişkiliydi?"
 meta: "Genelde yağ kaybında belirgin fark yoktu. Bağırsak mikrobiyotası daha az çeşitli olan alt grupta preparatı alanlar plasebo alanlardan daha çok kilo verdi."
-kicker: "Probiyotiğe yanıt verenler"
+kicker: "Bağırsak mikrobiyotasının çeşitliliği"
 type: news
 topic: gut
 lang: tr
@@ -15,13 +15,13 @@ seo:
   pulled: "2026-09-17 — not reached within the report budget"
 author: magnus-larsen
 voice: greger
-answer: "Bir çalışmaya göre, başlangıçtaki bağırsak çeşitliliğiniz. 120 fazla kilolu yetişkinde 12 haftalık randomize, çift kör bir çalışmada (Gut Microbes, 2026), canlı probiyotik değil ölü hücreler olan ısıyla öldürülmüş Lactiplantibacillus plantarum LRCC5282 ortalamada hiçbir şeyi değiştirmedi. Yalnızca bağırsağı en az çeşitli olanlar plaseboya göre daha çok kilo, VKİ ve leptin kaybetti; bu bir alt grup bulgusudur, kanıtlanmış bir etki değil."
+answer: "120 katılımcının 101’i analize alındı. Bunların 49’u preparat, 52’si plasebo aldı. Yağ kaybı açısından gruplar arasında anlamlı fark yoktu. Başlangıçta çeşitliliği daha düşük olan alt grupta ortalama ağırlık kaybı preparatla daha fazlaydı. Bu sonuçtan bir kişinin kilosunun nasıl değişeceği öngörülemez."
 keyFacts:
-  - fact: "Grubun tamamındaki sonuç: kilo paraprobiyotikte 1,33 kg, plaseboda 0,94 kg düştü; bu belirgin bir fark değil ve DXA ile ölçülen vücut yağı da farklı çıkmadı."
+  - fact: "Ortalama ağırlık preparat grubunda 1,33 kg, plasebo grubunda 0,94 kg azaldı. Ne ağırlıktaki değişim ne de birincil sonuç olan DXA ile ölçülen toplam yağ kütlesindeki değişim gruplar arasında istatistiksel olarak anlamlı bir fark gösterdi."
     source: s1
   - fact: "Düşük çeşitlilik alt grubu: kilo 1,98 kg'a karşı plaseboda 0,95 kg, VKİ 0,74'e karşı 0,31 puan, kandaki leptin 2,07'ye karşı 0,24 ng/mL düştü."
     source: s1
-  - fact: "Düşük çeşitlilikte yanıt verenlerde 12. haftada dışkı asetatı ve bütiratı, iki plasebo alt grubundakinden de yüksekti; ayrıca daha çok Christensenellaceae, Faecalibacterium ve Alistipes vardı."
+  - fact: "12. haftada dışkıdaki asetat ve bütirat düzeyleri, çeşitliliği düşük olup preparat alan alt grupta her iki plasebo alt grubundan da yüksekti."
     source: s1
   - fact: "Birincil sonlanım olan DXA ile ölçülen toplam vücut yağı, ne grubun tamamında ne de iki çeşitlilik alt grubunda karşılandı."
     source: s1
@@ -68,13 +68,13 @@ gates:
 status: published
 ---
 
-İki kişi aynı probiyotiği satın alır. Biri birkaç kilo verir ve ona yemin eder; öteki hiçbir şey hissetmez ve bütün kategoriyi şarlatanlık diye kaydeder. İkisi de doğruyu söylüyor ve 2026'da *Gut Microbes* dergisinde yayımlanan bir çalışma [s1] bunun nasıl olduğunu gösteriyor. «Arkadaşımda işe yaradı da bende neden yaramadı?» sorusuna gördüğüm en açık yayımlanmış yanıt bu.
+Çalışmaya alınan 120 yetişkinin 101’i çalışmayı protokole uygun biçimde tamamladı. Bunların 49’u ısıyla etkisizleştirilmiş bakteri içeren preparatı, 52’si plasebo aldı. [s1]
 
 ## Çalışma, adıyla sanıyla
 
 Seul'deki LOTTE Ar-Ge Merkezi'nden Lim ve arkadaşları, üç Kore hastanesinde [s1] vücut kitle indeksi 25 ile 30 arasında [s1] tanımlanan 120 fazla kilolu yetişkini [s1] çalışmaya aldı. Katılımcılar randomize ve çift kör biçimde 12 hafta [s1] boyunca, ya plasebo ya da *Lactiplantibacillus plantarum* LRCC5282'nin ısıyla öldürülmüş bir hazırlığını [s1] içeren günde bir poşet aldı; bu tür eskiden [*Lactobacillus*](/bacteria/lactobacillus/) altında kayıtlıydı. Isıyla öldürülmüş, önemli ifade. Hücreler 90 °C'de 30 dakika inaktive edildi [s1], yani bu bir «paraprobiyotik»: buradaki hiçbir şey canlı bakterilerin bağırsağınıza yerleşmesine bağlı değil. Çalışma başlamadan önce belirlenen birincil sonlanım, DXA taramasında toplam vücut yağındaki değişimdi [s1].
 
-Grubun tamamında yanıt hiçbir şeydi. Vücut yağı kollar arasında farklı çıkmadı [s1]. Kilo, paraprobiyotikte 1,33 kg ve plaseboda 0,94 kg düştü [s1]; aradaki fark rastlantının rahatlıkla içinde. Başka hiçbir klinik ölçüm grupları ayırmadı [s1].
+Ortalama ağırlık preparat grubunda 1,33 kg, plasebo grubunda 0,94 kg azaldı. Ne ağırlıktaki değişim ne de birincil sonuç olan DXA ile ölçülen toplam yağ kütlesindeki değişim gruplar arasında istatistiksel olarak anlamlı bir fark gösterdi. [s1]
 
 ## Sonra odayı böldüler
 
@@ -84,11 +84,11 @@ Düşük çeşitlilikli yarıda tablo değişti. Kilo, paraprobiyotikte 1,98 kg,
 
 Yüksek çeşitlilikli yarıda, aynı poşetle, yalnızca dağınık farklar çıktı ve tutarlı bir örüntü yoktu [s1].
 
-## Kalabalık bir bağırsak yeni geleni neden görmezden gelir
+## Diğer çalışmalar neyi inceledi?
 
-Mekanizma, biyokimyadan önce ekolojidir. Çeşitli bir bağırsak topluluğunda her niş doludur: lifin sahibi vardır, mukus tabakasının sahibi vardır, safra asitleri zaten işlenmektedir. Dışarıdan gelen bir sinyal, ölü bakteri hücre duvarları bile olsa, boş koltuk pek bulamaz. Seyrelmiş bir topluluğun ise yer değiştirecek alanı vardır.
+292 Danimarkalı yetişkinde, bağırsak bakteri geni zenginliği düşük olanlar, yüksek olanlara göre daha çok vücut yağı, daha çok insülin direnci ve daha çok iltihap taşıyordu. [s2]
 
-Bu yeni bir fikir değil, yalnızca onun yeni bir sınanması. 2013'te Le Chatelier ve arkadaşları 292 Danimarkalı yetişkinin [s2] bağırsak bakterilerini diziledi ve bakteri geni zenginliği düşük olan kabaca dörtte birinin [s2] ötekilerden daha çok vücut yağı, daha çok insülin direnci ve daha çok iltihap taşıdığını, aralarındaki obezlerin de zaman içinde daha çok kilo aldığını buldu [s2]. 2018'de Zmora ve arkadaşları sağlıklı gönüllülere aynı 11 suşlu probiyotiği verdi [s3] ve onun bağırsak mukozasında tutunup tutunmamasının kişiye özgü olduğunu ve her kişinin başladığı konak ile mikrobiyom özelliklerinden öngörülebildiğini buldu [s3]. Seul çalışması eksik parçayı ekliyor: o başlangıç noktasına göre bölünmüş, plasebo kontrollü bir sonuç.
+Zmora ve arkadaşları 11 canlı suşu inceledi. Bağırsak mukozasına yerleşme kişiden kişiye değişiyordu. Lim ve arkadaşları ise etkisizleştirilmiş hücreler kullandı. Bu çalışmalar bir kişinin ağırlığındaki değişimin nasıl öngörüleceğini ortaya koymadı. [s3][s1]
 
 ## Gösterilmeyen şey
 

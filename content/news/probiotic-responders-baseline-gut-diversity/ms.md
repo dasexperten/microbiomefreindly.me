@@ -1,7 +1,7 @@
 ---
 title: "Apa kaitan kepelbagaian mikrob usus dengan penurunan berat?"
 meta: "Kehilangan lemak tidak jelas berbeza secara keseluruhan. Dalam kumpulan kurang pelbagai mikrob usus, berat turun lebih banyak dengan sediaan berbanding plasebo."
-kicker: "Penyambut probiotik"
+kicker: "Kepelbagaian mikrob usus"
 type: news
 topic: gut
 lang: ms
@@ -15,13 +15,13 @@ seo:
   pulled: "2026-09-17 — not reached within the report budget"
 author: magnus-larsen
 voice: greger
-answer: "Kepelbagaian usus permulaan anda, cadang satu kajian. Dalam ujian rawak buta ganda 12 minggu ke atas 120 orang dewasa berlebihan berat badan (Gut Microbes, 2026), Lactiplantibacillus plantarum LRCC5282 yang mati haba tidak mengubah apa-apa secara purata. Hanya orang yang ususnya paling kurang pelbagai kehilangan lebih berat, BMI dan leptin berbanding plasebo: penemuan subkumpulan, bukan kesan terbukti."
+answer: "Daripada 120 peserta, 101 dimasukkan dalam analisis: 49 menerima sediaan dan 52 menerima plasebo. Kehilangan lemak tidak berbeza secara signifikan antara kumpulan. Dalam subkumpulan dengan kepelbagaian awal lebih rendah, penurunan berat purata lebih besar dengan sediaan. Hasil ini tidak dapat meramalkan perubahan berat seseorang."
 keyFacts:
-  - fact: "Keputusan seluruh kumpulan: berat turun 1.33 kg dengan paraprobiotik berbanding 0.94 kg dengan plasebo, bukan perbezaan yang bererti, dan lemak badan melalui DXA tidak berbeza."
+  - fact: "Berat badan turun secara purata sebanyak 1.33 kg dengan sediaan dan 0.94 kg dengan plasebo. Perbezaan antara kumpulan tidak signifikan secara statistik bagi perubahan berat badan mahupun hasil utama, iaitu perubahan jumlah jisim lemak badan yang diukur dengan DXA."
     source: s1
   - fact: "Subkumpulan kepelbagaian rendah: berat turun 1.98 kg berbanding 0.95 kg dengan plasebo, BMI 0.74 berbanding 0.31 mata, leptin darah 2.07 berbanding 0.24 ng/mL."
     source: s1
-  - fact: "Penyambut berkepelbagaian rendah menunjukkan asetat dan butirat najis yang lebih tinggi pada minggu ke-12 berbanding kedua-dua subkumpulan plasebo, ditambah lebih banyak Christensenellaceae, Faecalibacterium dan Alistipes."
+  - fact: "Pada minggu ke-12, kepekatan asetat dan butirat dalam najis lebih tinggi dalam subkumpulan dengan kepelbagaian lebih rendah yang menerima sediaan berbanding kedua-dua subkumpulan plasebo."
     source: s1
   - fact: "Titik akhir utama, iaitu jumlah lemak badan yang diukur dengan DXA, tidak dicapai dalam kumpulan keseluruhan mahupun dalam mana-mana subkumpulan kepelbagaian."
     source: s1
@@ -68,13 +68,13 @@ gates:
 status: published
 ---
 
-Dua orang membeli probiotik yang sama. Seorang turun beberapa kilogram lalu bersumpah dengannya; seorang lagi tidak merasakan apa-apa lalu memfailkan seluruh kategori itu sebagai minyak ular. Kedua-duanya bercakap benar, dan satu ujian yang diterbitkan dalam *Gut Microbes* pada 2026 [s1] menunjukkan bagaimana. Ia jawapan terbitan yang paling jelas yang pernah saya lihat bagi soalan "kenapa ia berkesan untuk kawan saya dan tidak untuk saya".
+Daripada 120 orang dewasa yang menyertai kajian, 101 menamatkan percubaan mengikut protokol. Antaranya, 49 orang menerima sediaan bakteria yang dinyahaktifkan dengan haba dan 52 orang menerima plasebo. [s1]
 
 ## Ujian itu, dengan namanya
 
 Lim dan rakan-rakan di Pusat R&D LOTTE di Seoul merekrut 120 orang dewasa berlebihan berat badan [s1], yang ditakrifkan sebagai indeks jisim badan antara 25 dan 30 [s1], di tiga buah hospital Korea [s1]. Mereka dirawakkan, secara buta ganda, kepada 12 minggu [s1] satu paket sehari yang mengandungi sama ada plasebo atau sediaan *Lactiplantibacillus plantarum* LRCC5282 yang mati haba [s1], iaitu spesies yang dahulu difailkan di bawah [*Lactobacillus*](/bacteria/lactobacillus/). Mati haba ialah perkataan yang penting. Sel itu dinyahaktifkan pada 90 °C selama 30 minit [s1], jadi ini "paraprobiotik": tiada apa-apa di sini bergantung pada bakteria hidup yang menetap dalam usus anda. Titik akhir utamanya, yang ditetapkan sebelum ujian bermula, ialah perubahan jumlah lemak badan pada imbasan DXA [s1].
 
-Merentas seluruh kumpulan itu, jawapannya tiada apa-apa. Lemak badan tidak berbeza antara lengan [s1]. Berat turun 1.33 kg dengan paraprobiotik dan 0.94 kg dengan plasebo [s1], satu jurang yang jauh di dalam ruang kebetulan. Tiada ukuran klinikal lain yang memisahkan kumpulan itu [s1].
+Berat badan turun secara purata sebanyak 1.33 kg dengan sediaan dan 0.94 kg dengan plasebo. Perbezaan antara kumpulan tidak signifikan secara statistik bagi perubahan berat badan mahupun hasil utama, iaitu perubahan jumlah jisim lemak badan yang diukur dengan DXA. [s1]
 
 ## Kemudian mereka membelah bilik itu
 
@@ -84,11 +84,11 @@ Dalam separuh berkepelbagaian rendah, gambarannya berubah. Berat turun 1.98 kg 
 
 Dalam separuh berkepelbagaian tinggi, dengan paket yang sama, hanya perbezaan yang berselerak muncul, tanpa corak yang padu [s1].
 
-## Kenapa usus yang padat mengabaikan pendatang baharu
+## Apakah yang dikaji oleh pasukan lain?
 
-Mekanismenya ekologi dahulu, baru biokimia. Komuniti usus yang pelbagai mempunyai setiap nic yang sudah diduduki: seratnya sudah ada tuan, lapisan lendirnya sudah ada tuan, asid hempedunya sudah pun diproses. Satu isyarat dari luar, walaupun dinding sel bakteria yang mati, menemui sedikit sahaja kerusi kosong. Komuniti yang sudah menipis pula ada ruang untuk bergerak.
+Pada 292 orang dewasa Denmark, orang yang kekayaan gen bakteria ususnya rendah membawa lebih banyak lemak badan, lebih banyak rintangan insulin dan lebih banyak keradangan berbanding orang yang kekayaannya tinggi. [s2]
 
-Ini bukan idea baharu, hanya ujian baharu terhadapnya. Pada 2013, Le Chatelier dan rakan-rakan menjujuk bakteria usus 292 orang dewasa Denmark [s2] dan mendapati bahawa lebih kurang satu daripada empat orang yang kekayaan gen bakterianya rendah [s2] membawa lebih banyak lemak badan, lebih banyak rintangan insulin dan lebih banyak keradangan berbanding yang lain, dan bahawa yang obes antara mereka menambah lebih banyak berat badan sepanjang masa [s2]. Pada 2018, Zmora dan rakan-rakan memberikan sukarelawan yang sihat probiotik 11 strain yang sama [s3] dan mendapati bahawa sama ada ia berpaut pada lapisan usus bergantung pada individu dan boleh diramal daripada ciri perumah serta mikrobiom yang dimiliki setiap orang pada permulaannya [s3]. Ujian di Seoul menambah kepingan yang hilang: satu hasil terkawal plasebo yang dibelah mengikut titik permulaan itu.
+Zmora dan rakan-rakan mengkaji 11 strain hidup. Keupayaan strain itu untuk mendiami lapisan mukosa usus berbeza antara individu. Lim dan rakan-rakan menggunakan sel yang dinyahaktifkan. Kedua-dua kajian itu belum mengesahkan cara meramalkan perubahan berat badan seseorang. [s3][s1]
 
 ## Apa yang tidak ditunjukkan
 

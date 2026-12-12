@@ -1,7 +1,7 @@
 ---
 title: "Diversité du microbiote et perte de poids : quel lien ?"
 meta: "Pas de différence nette de perte de graisse au total. Si le microbiote était moins diversifié, le poids a plus baissé avec la préparation qu’avec le placebo."
-kicker: "Répondeurs aux probiotiques"
+kicker: "Diversité du microbiote"
 type: news
 topic: gut
 lang: fr
@@ -15,13 +15,13 @@ seo:
   pulled: "2026-09-17"
 author: magnus-larsen
 voice: greger
-answer: "Votre diversité intestinale de départ, suggère une étude. Dans un essai randomisé de 12 semaines chez 120 adultes en surpoids (Gut Microbes, 2026), Lactiplantibacillus plantarum LRCC5282 tué par la chaleur n'a rien changé en moyenne. Seuls les intestins les moins variés ont perdu plus de poids, d'IMC et de leptine que sous placebo — résultat de sous-groupe, pas effet prouvé."
+answer: "Sur 120 participants, 101 ont été analysés : 49 sous préparation et 52 sous placebo. La perte de masse grasse ne différait pas significativement entre groupes. Dans le sous-groupe de moindre diversité initiale, le poids moyen a davantage baissé sous préparation. On ne peut en déduire la variation de poids d’une personne."
 keyFacts:
-  - fact: "Résultat sur l'ensemble du groupe : le poids a baissé de 1,33 kg sous paraprobiotique contre 0,94 kg sous placebo, différence non significative, et la masse grasse mesurée par DXA n'a pas différé."
+  - fact: "Le poids a baissé en moyenne de 1,33 kg sous préparation et de 0,94 kg sous placebo. La variation du poids et celle de la masse grasse totale mesurée par DXA, critère principal, ne différaient pas significativement entre les groupes."
     source: s1
   - fact: "Sous-groupe à faible diversité : le poids a baissé de 1,98 kg contre 0,95 kg sous placebo, l'IMC de 0,74 contre 0,31 point, la leptine sanguine de 2,07 contre 0,24 ng/mL."
     source: s1
-  - fact: "Les répondeurs à faible diversité avaient plus d'acétate et de butyrate fécaux à la semaine 12 que l'un ou l'autre des sous-groupes placebo, plus davantage de Christensenellaceae, de Faecalibacterium et d'Alistipes."
+  - fact: "À la semaine 12, les concentrations fécales d’acétate et de butyrate étaient plus élevées dans le sous-groupe de faible diversité sous préparation que dans les deux sous-groupes sous placebo."
     source: s1
   - fact: "Le critère principal, la masse grasse totale mesurée par DXA, n'a été atteint ni dans l'ensemble du groupe ni dans l'un ou l'autre des sous-groupes de diversité."
     source: s1
@@ -68,13 +68,13 @@ gates:
 status: published
 ---
 
-Deux personnes achètent le même probiotique. L'une perd quelques kilos et ne jure plus que par lui ; l'autre ne sent rien et range toute la catégorie au rayon des remèdes de charlatan. Toutes les deux disent vrai, et un essai publié dans *Gut Microbes* en 2026 [s1] montre comment. C'est la réponse publiée la plus nette que j'aie vue à la question « pourquoi cela a-t-il marché pour mon amie et pas pour moi ».
+Sur les 120 adultes inclus, 101 ont terminé l’essai conformément au protocole. Parmi eux, 49 ont reçu la préparation de bactéries inactivées par la chaleur et 52 le placebo. [s1]
 
 ## L'essai, nommé
 
 Lim et ses collègues, au centre de R&D de LOTTE à Séoul, ont recruté 120 adultes en surpoids [s1], définis par un indice de masse corporelle compris entre 25 et 30 [s1], dans trois hôpitaux coréens [s1]. Ils ont été répartis au hasard, en double aveugle, pour 12 semaines [s1] d'un sachet quotidien contenant soit un placebo, soit une préparation tuée par la chaleur de *Lactiplantibacillus plantarum* LRCC5282 [s1], une espèce autrefois classée sous [*Lactobacillus*](/bacteria/lactobacillus/). Tuée par la chaleur est le mot important. Les cellules ont été inactivées à 90 °C pendant 30 minutes [s1] : il s'agit donc d'un « paraprobiotique », et rien ici ne dépend de bactéries vivantes qui s'installeraient dans votre intestin. Le critère principal, fixé avant le début de l'essai, était la variation de la masse grasse totale à l'examen DXA [s1].
 
-Sur l'ensemble du groupe, la réponse a été : rien. La masse grasse n'a pas différé entre les bras [s1]. Le poids a baissé de 1,33 kg sous paraprobiotique et de 0,94 kg sous placebo [s1], un écart bien à l'intérieur du hasard. Aucune autre mesure clinique n'a séparé les groupes [s1].
+Le poids a baissé en moyenne de 1,33 kg sous préparation et de 0,94 kg sous placebo. La variation du poids et celle de la masse grasse totale mesurée par DXA, critère principal, ne différaient pas significativement entre les groupes. [s1]
 
 ## Puis ils ont coupé la salle en deux
 
@@ -84,11 +84,11 @@ Dans la moitié à faible diversité, le tableau a changé. Le poids a baissé d
 
 Dans la moitié à forte diversité, avec le même sachet, seules des différences éparses sont apparues, sans motif cohérent [s1].
 
-## Pourquoi un intestin bondé ignore un nouveau venu
+## Qu’ont étudié les autres équipes ?
 
-Le mécanisme relève de l'écologie avant la biochimie. Une communauté intestinale diverse a toutes ses niches occupées : les fibres sont déjà prises, la couche de mucus est déjà prise, les acides biliaires sont déjà traités. Un signal venu du dehors, même des parois de cellules bactériennes mortes, trouve peu de places libres. Une communauté clairsemée, elle, a de la marge.
+Chez 292 adultes danois, les personnes dont l'intestin avait une faible richesse en gènes bactériens portaient plus de masse grasse, plus d'insulinorésistance et plus d'inflammation que celles à richesse élevée. [s2]
 
-Ce n'est pas une idée neuve, seulement un nouveau test de cette idée. En 2013, Le Chatelier et ses collègues ont séquencé les bactéries intestinales de 292 adultes danois [s2] et ont trouvé que celles et ceux, environ un sur quatre, dont la richesse en gènes bactériens était faible [s2] portaient plus de masse grasse, plus d'insulinorésistance et plus d'inflammation que les autres, et que les obèses parmi eux prenaient davantage de poids avec le temps [s2]. En 2018, Zmora et ses collègues ont donné à des volontaires en bonne santé le même probiotique à 11 souches [s3] et ont trouvé que son installation sur la paroi intestinale dépendait de la personne et se prédisait à partir des caractéristiques de l'hôte et du microbiome dont chacun partait [s3]. L'essai de Séoul ajoute la pièce manquante : une issue contrôlée par placebo, séparée selon ce point de départ.
+Zmora et ses collègues ont étudié onze souches vivantes. La colonisation de la muqueuse intestinale variait selon les personnes. Lim et ses collègues ont utilisé des cellules inactivées. Aucune des deux études n’a permis de prédire la variation du poids d’une personne. [s3][s1]
 
 ## Ce qui n'a pas été montré
 
