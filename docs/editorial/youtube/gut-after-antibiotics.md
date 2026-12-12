@@ -26,9 +26,9 @@
 
 ## Descriptions for Studio
 
-**English.** What can a stool sample tell us about recovery after antibiotics? Follow the website link on the @MicrobiomeFriendlyMe channel, choose Ask Magnus and open “Yes, but not all of it: your gut after antibiotics”. [Article](https://microbiomefriendly.me/ask/can-i-rebuild-my-gut-after-antibiotics) · [Palleja and colleagues, Nature Microbiology](https://pubmed.ncbi.nlm.nih.gov/30349083/)
+**English.** What can a stool sample tell us about recovery after antibiotics? Follow the website link on the @MicrobiomeFriendlyMe channel, choose Ask Magnus and open “Do gut bacteria recover after antibiotics?”. [Article](https://microbiomefriendly.me/ask/can-i-rebuild-my-gut-after-antibiotics) · [Palleja and colleagues, Nature Microbiology](https://pubmed.ncbi.nlm.nih.gov/30349083/)
 
-**Русский.** Как исследователи проверяли, восстановились ли кишечные бактерии? Откройте сайт из профиля @MicrobiomeFriendlyMe, выберите RU, затем «Спросите Магнуса». Статья называется «Да, но не весь: кишечник после антибиотиков». [Статья](https://microbiomefriendly.me/ru/ask/can-i-rebuild-my-gut-after-antibiotics) · [Исследование](https://pubmed.ncbi.nlm.nih.gov/30349083/)
+**Русский.** Как исследователи проверяли, восстановились ли кишечные бактерии? Откройте сайт из профиля @MicrobiomeFriendlyMe, выберите RU, затем «Спросите Магнуса». Статья называется «Как восстанавливается микробиота после антибиотиков?». [Статья](https://microbiomefriendly.me/ru/ask/can-i-rebuild-my-gut-after-antibiotics) · [Исследование](https://pubmed.ncbi.nlm.nih.gov/30349083/)
 
 ## Edit notes
 

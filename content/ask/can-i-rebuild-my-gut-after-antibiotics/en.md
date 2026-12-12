@@ -1,5 +1,5 @@
 ---
-title: "Yes, but not all of it: your gut after antibiotics"
+title: "Do gut bacteria recover after antibiotics?"
 meta: "After antibiotics, gut bacteria in 12 men neared their starting mix in six weeks. At six months, nine original species were still undetectable in most men."
 kicker: "Ask Magnus"
 type: ask
@@ -10,7 +10,7 @@ date: 2026-09-04
 asOf: 2026-09-04
 author: magnus-larsen
 voice: greger
-answer: "Mostly, yes. In 12 healthy men given three antibiotics for four days (Nature Microbiology, 2018), the gut community returned close to baseline within about 1.5 months, but nine species present in all of them beforehand were still undetectable in most of them at day 180. Recovery is real, incomplete, and slower in some people than in others."
+answer: "In 12 healthy men given three antibiotics for four days (Nature Microbiology, 2018), the gut community returned close to baseline within about 1.5 months, but nine species present in all of them beforehand were still undetectable in most of them at day 180. Recovery is real, incomplete, and slower in some people than in others."
 keyFacts:
   - fact: "After a 4-day course of meropenem, gentamicin and vancomycin, the gut microbiota of 12 healthy men returned to near-baseline composition within about 1.5 months."
     source: s1
