@@ -16,9 +16,9 @@ keyFacts:
     source: s3
   - fact: "An expert panel convened by ISAPP puts the ceiling at up to 10¹¹ lactic acid bacteria in a single serving of a live yoghurt or kefir."
     source: s2
-  - fact: "In a 17-week randomised Stanford study, 18 adults eating a target of six servings of fermented food a day gained gut microbial diversity and dropped 19 of 93 measured inflammatory serum proteins, including IL-6, IL-10 and IL-12b."
+  - fact: "In the group of 18 adults who increased fermented food intake, gut microbial diversity rose and levels of 19 of 93 measured serum proteins fell. These were group-level observations."
     source: s1
-  - fact: "The diversity gain was not primarily due to the microbes in the food: overlap between new gut ASVs and fermented-food ASVs peaked at 5.4% early on, and at later time points was no different from the high-fibre arm."
+  - fact: "Early in the intervention, up to 5.4% of the newly detected sequence variants in stool also appeared in the fermented foods the researchers sampled."
     source: s1
   - fact: "Heat-treated or pasteurised fermented vegetables, fermented sausage, soy sauce, vinegar, some kombuchas, baked bread, wine and most beers reach the eater with no living microorganisms."
     source: s2
@@ -26,13 +26,13 @@ keyFacts:
     source: s5
 faq:
   - q: "Do I really need six servings a day?"
-    a: "That is what was tested, not a proven minimum. The Stanford arm ramped up over four weeks and averaged 6.3 servings a day, and that is the dose with a controlled human result behind it. The trial had no smaller-dose arm, so a smaller amount is untested there rather than shown to fail."
+    a: "The study set a target of six servings a day. Participants averaged 6.3 servings at the end of the maintenance phase. The trial did not determine a minimum effective amount."
   - q: "Is pasteurised sauerkraut pointless?"
-    a: "Not pointless, but it is a different food for this purpose. Heat removes the live organisms entirely, and the live organisms are what the trial was feeding people. The acids and aromas fermentation created survive the jar; the ecology does not. If you are buying for the microbes, buy from the chiller and check the label says live or unpasteurised."
+    a: "Sourdough ferments before it is baked. Heating can inactivate the cultures while acids produced during fermentation still contribute to flavour. The trial did not compare matched portions of live and pasteurised food."
   - q: "Is a fermented food the same as a probiotic?"
     a: "No, and the ISAPP panel says so plainly: probiotic applies only to well-defined, characterised live microorganisms with a demonstrated health benefit, so the two terms cannot be used interchangeably. Most fermented foods have never had their communities characterised to that standard."
   - q: "Does kombucha count?"
-    a: "Only if it is live. Kombucha was one of the foods in the Stanford diet, but the same expert panel lists some kombuchas among the heat-treated products that reach the eater with no living microorganisms. The bottle has to tell you, and many do not."
+    a: "Kombucha is fermented. Some products undergo heat treatment after fermentation, so the presence of live cultures depends on how the drink was processed."
   - q: "Will this fix my gut?"
     a: "Nothing here supports that claim. Thirty-six healthy adults over a 17-week protocol is a mechanism study; its primary outcome, a cytokine response score, was not significant for either arm; and the large survey across 6,811 people found differences its own authors call subtle. This is a reasonable habit with early evidence, not a treatment."
 sources:
@@ -68,10 +68,6 @@ images:
   og: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-og-en.jpg"
   preview: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-preview.webp"
   previewAlt: "Illustration: chains of round cells, long rods and large budding yeasts among tiny bubbles in a live ferment"
-  plate: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-plate-en.webp"
-  plateLines: "First — live cells come with the food · Then — they pass through, few stay · So — 19 inflammatory proteins fell"
-  hero: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-hero.webp"
-  heroAlt: "Illustration: bacteria from a live ferment drift across the gut lining; of twenty, one takes a place, acids seep into the mucus, and the resident bacteria end up more varied"
 referral:
   product: ""
   mayaLog: ""
@@ -102,27 +98,23 @@ Two things happened. Gut microbial alpha diversity rose on three measures — ob
 
 The high-fibre arm did neither: diversity did not move cohort-wide [s1], and none of the 19 cytokines that fell in the fermented arm changed in the fibre arm [s1]. And the caveat, out loud, because the paper says it: the study's primary outcome, a cytokine response score, was not significant for either arm [s1]. The headline result here is a secondary one.
 
-## Why diversity rose, when the microbes did not stay
+## What did the food and stool samples share?
 
-This is the finding that should change how you think about the jar. The Stanford team sequenced the foods as well as the stool, asking whether the new organisms in people's guts were ones they had eaten. Mostly they were not: overlap between new gut ASVs and fermented-food ASVs peaked at 5.4% early in the intervention and, later, was no different in the fermented arm than in the fibre arm [s1]. The authors conclude the diversity increase was not primarily due to consumed microbes, but to shifts in, or new acquisitions to, the resident community [s1].
+Early in the intervention, up to 5.4% of the newly detected sequence variants in stool also appeared in the fermented foods the researchers sampled. [s1]
 
-Mechanistically that is the more interesting story. A fermented food is not only cells; it is everything the cells made while the jar sat there — organic acids, peptides, broken-down sugars — arriving daily in a gut whose residents respond to that chemistry. Which of those does the work, nobody has isolated. What the trial rules out is the picture the marketing runs on: swallow bacteria, bacteria move in, diversity goes up.
+This overlap compares two sets of samples. It cannot tell us how many microbes from a meal survived or settled in the gut. The researchers did not separately test the effects of live cultures and compounds produced during fermentation. [s1]
 
-## What pasteurisation takes out
+## What happens during heating?
 
-The live half, entirely. The ISAPP panel is explicit that heat-treated or pasteurised fermented vegetables, fermented sausage, soy sauce, vinegar and some kombuchas contain no living microorganisms by the time they are eaten [s2]. Leavened bread is baked after fermentation, which kills the organisms outright; wine and most beers go through steps that remove the live microorganisms; coffee and chocolate beans are roasted [s2].
-
-So shelf-stable sauerkraut and the refrigerated jar are not the same food for this purpose. Both were fermented; only one is alive. What fermentation built into the flavour survives the heat; the ecology does not.
+Sourdough ferments before it is baked. Heating can inactivate the cultures while acids produced during fermentation still contribute to flavour. The trial did not compare matched portions of live and pasteurised food. [s2][s1]
 
 ## The one benefit that really is the swallowed cells
 
 One exception runs the other way. People who cannot digest lactose tolerate it in yoghurt, and the reason is the swallowed bacteria: their lactase is protected inside the cells, survives the stomach, and works in the small intestine as the pH rises and transit slows [s5]. Commercial yoghurts do this about equally well because they all carry roughly 10⁸ bacteria per mL [s5]. Europe's approved health claim for lactose digestion is written around live yoghurt cultures [s2]; heat the yoghurt and the cells go, and the lactase sheltered inside them goes too.
 
-## What a week looks like
+## How much did participants eat?
 
-Six servings a day is what was tested [s1], and it is a lot. It is also the only amount with a controlled trial behind it, so treat it as the tested dose, not the minimum useful one — the trial had no smaller-dose arm [s1].
-
-A week that reaches it: a 6 oz pot of live yoghurt or kefir at breakfast [s1], a quarter-cup of kimchi or sauerkraut with lunch and with dinner [s1], and something fermented beside two other meals. Rotate rather than repeat: the four carry different organisms in different numbers [s2][s3], and the trial fed a mixture, not a product.
+The study set a target of six servings a day. Participants averaged 6.3 servings at the end of the maintenance phase. The trial did not determine a minimum effective amount. [s1]
 
 The observational picture is more modest. Taylor and colleagues compared stool from 6,811 people in the American Gut Project [s4] and found differences between consumers and non-consumers that were statistically significant but, in their own word, subtle [s4], with an enrichment of conjugated linoleic acid among consumers [s4]. Real. Small. Not proof of cause.
 
@@ -130,4 +122,4 @@ The observational picture is more modest. Taylor and colleagues compared stool f
 
 It does not tell you fermented food treats anything: 36 healthy adults over a 17-week protocol [s1] is a mechanism study with a missed primary endpoint [s1]. It does not tell you a capsule reproduces the effect; nobody knows which part of the food is responsible. And it does not tell you your jar holds what the study's jars held — the counts swing by orders of magnitude between brands and shelf lives [s3].
 
-What it does tell you is short enough to carry to the shop. Buy it cold, buy it live, eat it most days, vary what you eat. A dull instruction resting on an interesting finding: the bacteria you swallow matter less than what they leave behind.
+The study measured changes associated with the diet as a whole. A study that varies the live cultures separately from the rest of the food would be needed to establish their contribution. [s1]
