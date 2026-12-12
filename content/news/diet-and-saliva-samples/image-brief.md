@@ -8,6 +8,8 @@ The study followed the same people through five successive phases. The scientist
 
 Lisa selected Keana.jpg from the portal’s [character reference library](https://pub-1d1b12958f2d4ea380276bd8d0a1ff02.r2.dev/refs/characters/Keana.jpg). The scene illustrates keeping track of a diet over time. Keana, in a light blue linen shirt, sits on the left at a kitchen table and writes in a food diary over breakfast. The planned empty field on the right is a pale matte wall. Measure the actual accepted frame for final placement.
 
+## Localized wording and alt text
+
 - en card question: What changed in saliva?
 - ru card question: Что изменилось в слюне?
 - en card alt: What changed in saliva? A woman writes in a food diary at breakfast.
