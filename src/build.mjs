@@ -37,9 +37,8 @@ const ORIGIN = process.env.PORTAL_ORIGIN || 'https://microbiomefriendly.me';
 const BRAND = 'Microbiome Friendly';
 const BUILD_DATE = process.env.BUILD_DATE || new Date().toISOString().slice(0, 10);
 const AUTHOR = {
-  name: 'Magnus Larsen', slug: 'magnus-larsen', role: 'Microbiologist · Science Blogger',
+  name: 'Magnus Larsen', slug: 'magnus-larsen',
   avatar: 'https://org.dasexperten.com/assets/agents/magnus-larsen.png',
-  url: `${ORIGIN}/about`,
 };
 /* the product site, moved off the apex when the portal took it (Owner 2026-09-03) */
 const BRAND_SITE = 'https://formulas.microbiomefriendly.me';
@@ -129,6 +128,33 @@ const outPath = (url) => join(DIST, url.endsWith('/') ? `${url}index.html` : `${
 const abs = (u) => `${ORIGIN}${u}`;
 /* One rule for the 2x sibling: file names now carry a locale (…-card-ru.webp), so a per-slot regex
  * would miss them and ship a 404 inside srcset. Derive, then prove the file is on disk (§0b). */
+// One author identity across translations, with a profile in the reader's language.
+function authorProfile(lang) {
+  return {
+    '@type': 'Person', '@id': abs(aboutUrl(LOCALES.default)) + '#' + AUTHOR.slug,
+    name: AUTHOR.name, jobTitle: UI[lang].authorRole, url: abs(aboutUrl(lang)), image: AUTHOR.avatar,
+  };
+}
+
+function scholarlyCitation(source) {
+  const identifiers = [];
+  const alternateUrls = new Set();
+  for (const [propertyID, value, link] of [
+    ['DOI', source.doi, 'https://doi.org/'],
+    ['PMID', source.pmid, 'https://pubmed.ncbi.nlm.nih.gov/'],
+  ]) {
+    if (!value) continue;
+    identifiers.push({ '@type': 'PropertyValue', propertyID, value: String(value) });
+    const url = link + value + (propertyID === 'PMID' ? '/' : '');
+    if (url !== source.url) alternateUrls.add(url);
+  }
+  return {
+    '@type': 'ScholarlyArticle', name: source.name, url: source.url,
+    identifier: identifiers.length ? identifiers : undefined,
+    sameAs: alternateUrls.size ? [...alternateUrls] : undefined,
+  };
+}
+
 const at2x = (u) => u.replace(/\.webp$/, '@2x.webp');
 const hasAsset = (u) => typeof u === 'string' && u.startsWith('/assets/') && existsSync(join(ROOT, 'src', u));
 const srcsetFor = (u, w1, w2) => (hasAsset(at2x(u)) ? ` srcset="${attr(u)} ${w1}w, ${attr(at2x(u))} ${w2}w"` : '');
@@ -483,9 +509,9 @@ function articlePage(lang, c, doc, alternates, clusters) {
     '@id': abs(url), headline: fm.title.slice(0, 110), description: fm.meta, inLanguage: LOCALES.meta[lang].html,
     datePublished: fm.date, dateModified: fm.asOf || fm.date, image: images,
     mainEntityOfPage: abs(url),
-    author: { '@type': 'Person', name: AUTHOR.name, jobTitle: AUTHOR.role, url: AUTHOR.url, image: AUTHOR.avatar },
+    author: authorProfile(lang),
     publisher: PUBLISHER, audio: audio?.schema, video: articleVideo(body, lang, url, cfuFilm ? audio?.schema.transcript : undefined),
-    citation: sources.map((s) => ({ '@type': 'ScholarlyArticle', name: s.name, url: s.url, ...(s.doi ? { sameAs: `https://doi.org/${s.doi}` } : {}) })),
+    citation: sources.map(scholarlyCitation),
     ...(fm.entity?.latin ? { about: { '@type': 'Thing', name: fm.entity.latin, sameAs: [fm.entity.ncbiTaxId ? `https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?id=${fm.entity.ncbiTaxId}` : null, fm.entity.wikidata ? `https://www.wikidata.org/wiki/${fm.entity.wikidata}` : null].filter(Boolean) } } : {}),
   }, {
     '@context': 'https://schema.org', '@type': 'BreadcrumbList',
@@ -701,7 +727,7 @@ function notFoundPage(lang) {
 function aboutPage(lang, alternates) {
   const t = UI[lang];
   const bodyHtml = `<section class="section"><div class="wrap wrap--narrow"><div class="kicker">${esc(t.siteName)}</div><h1 class="h1">${esc(t.aboutTitle)}</h1><div class="prose" style="margin-top:22px"><p class="lead">${esc(t.aboutText)}</p><div class="byline" style="margin-top:22px"><img src="${AUTHOR.avatar}" alt="${AUTHOR.name}" width="40" height="40"><span><strong>${AUTHOR.name}</strong> · ${esc(t.authorRole)}</span><a href="mailto:biome@dasexperten.com">biome@dasexperten.com</a></div><p>${esc(t.disclaimer)}</p><p><a href="${BRAND_SITE}" rel="noopener">${esc(t.brandSite)} →</a></p></div></div></section>`;
-  const ld = [{ '@context': 'https://schema.org', '@type': 'Person', name: AUTHOR.name, jobTitle: AUTHOR.role, url: abs(aboutUrl(lang)), image: AUTHOR.avatar, email: 'biome@dasexperten.com', worksFor: PUBLISHER }];
+  const ld = [{ '@context': 'https://schema.org', ...authorProfile(lang), email: 'biome@dasexperten.com', worksFor: PUBLISHER }];
   return layout({ lang, title: `${t.aboutTitle} · ${BRAND}`, desc: t.aboutText, url: aboutUrl(lang), alternates, bodyHtml, jsonld: ld, current: 'about', type: 'about' });
 }
 
@@ -860,12 +886,20 @@ function build() {
   // llms.txt per locale (GEO_BRIEF §4)
   for (const l of liveLangs) {
     const t = UI[l];
-    const lines = [`# ${BRAND} — ${t.tagline}`, '', `> ${t.aboutText}`, '', `Author: ${AUTHOR.name}, ${AUTHOR.role}. Facts checked: see "as of" on each page. Language: ${LOCALES.meta[l].name}.`, ''];
+    const lines = [
+      `# ${BRAND} — ${t.tagline}`, '', `> ${t.aboutText}`, '',
+      `${t.author} · [${AUTHOR.name}](${abs(aboutUrl(l))}) · ${t.authorRole}`,
+      `[${t.nav.evidence}](${abs(evidenceUrl(l))}) · ${LOCALES.meta[l].native}`, '',
+    ];
     for (const type of TYPES) {
       const rows = clusters.filter((c) => c.type === type && c.langs[l]);
       if (!rows.length) continue;
       lines.push(`## ${type === 'bacteria' ? t.encyclopedia : t.nav[type === 'hubs' ? 'topics' : type]}`, '');
-      for (const c of rows) lines.push(`- [${c.langs[l].fm.title}](${abs(pageUrl(l, c.type, c.slug))}): ${c.langs[l].fm.meta || ''}`);
+      for (const c of rows) {
+        const { title, meta, asOf } = c.langs[l].fm;
+        const checked = asOf ? ` · ${t.asOf} ${asOf}` : '';
+        lines.push(`- [${title}](${abs(pageUrl(l, c.type, c.slug))}): ${meta || ''}${checked}`);
+      }
       lines.push('');
     }
     const media = HOME_MEDIA[l];

@@ -32,6 +32,7 @@ const words = (s) => String(s || '').trim().split(/\s+/).filter((w) => w && /[\p
 const norm2 = (x) => String(x || '').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, '');
 
 /* ---------- source checks ---------- */
+const publishedSources = new Map();
 const NEWLY_GATED = new Set(['ask', 'myth', 'routine']); // gated for the first time 2026-09-16
 for (const type of ['news', 'bacteria', 'hubs', 'ask', 'myth', 'routine']) {
   const dir = join(CONTENT, type); if (!existsSync(dir)) continue;
@@ -51,6 +52,9 @@ for (const type of ['news', 'bacteria', 'hubs', 'ask', 'myth', 'routine']) {
       let fm; try { fm = yaml.load(m[1], { schema: yaml.CORE_SCHEMA }) || {}; } catch (e) { fail(rel, `yaml: ${e.message}`); continue; }
       const body = m[2] || '';
       if (fm.status !== 'published') { console.log(`skip ${rel}: status ${fm.status || 'missing'}`); continue; }
+      const folder = lang === LOCALES.default ? '' : lang + '/';
+      const file = type === 'hubs' ? `topics/${slug}/index.html` : `${type}/${slug}.html`;
+      publishedSources.set(folder + file, fm.sources || []);
       if (fm.slug && fm.slug !== slug) fail(rel, `slug "${fm.slug}" != folder "${slug}"`);
       if (fm.lang && fm.lang !== lang) fail(rel, `lang "${fm.lang}" != file "${lang}"`);
       const tl = (fm.title || '').length; const tcap = CJK.has(lang) ? 32 : CYR.has(lang) ? 55 : 60;
@@ -176,6 +180,33 @@ if (existsSync(join(DIST, 'build-manifest.json'))) {
           || publisher.url !== 'https://formulas.microbiomefriendly.me'
           || !publisher.sameAs?.includes('https://www.youtube.com/@MicrobiomeFriendlyMe')) fail(rel, 'publisher identity missing or inconsistent');
     }
+    if (article || pageType === 'Person') {
+      const lang = rel.split('/')[0];
+      const base = man.liveLangs.includes(lang) ? '/' + lang : '';
+      const person = article?.author ?? nodes.find(n => n['@type'] === 'Person');
+      if (person?.url !== man.origin + base + '/about' || person?.['@id'] !== man.origin + '/about#magnus-larsen')
+        fail(rel, 'incorrect author profile or language');
+    }
+    if (publishedSources.has(rel)) {
+      const refs = publishedSources.get(rel);
+      if (article?.citation?.length !== refs.length) fail(rel, 'citation count differs from article');
+      for (const [index, ref] of refs.entries()) {
+        const entry = article?.citation?.[index];
+        if (!entry || entry.url !== ref.url || entry.name !== ref.name) {
+          fail(rel, 'citation mismatch at ' + ref.id);
+          continue;
+        }
+        const links = new Set([entry.url, ...(entry.sameAs || [])]);
+        if (links.size !== 1 + (entry.sameAs?.length || 0)) fail(rel, 'repeated citation URL at ' + ref.id);
+        for (const [key, value, url] of [
+          ['DOI', ref.doi, `https://doi.org/${ref.doi}`],
+          ['PMID', ref.pmid, `https://pubmed.ncbi.nlm.nih.gov/${ref.pmid}/`],
+        ]) {
+          if (value && (!links.has(url) || !entry.identifier?.some(id => id.propertyID === key && id.value === String(value))))
+            fail(rel, 'citation missing ' + key + ' at ' + ref.id);
+        }
+      }
+    }
     const expectedAudio = audioPages.get(rel);
     if (audioCount !== Number(Boolean(expectedAudio)) || /<audio\b/.test(html) !== Boolean(expectedAudio)) fail(rel, 'unexpected audio coverage');
     if (expectedAudio) {
@@ -207,6 +238,9 @@ if (existsSync(join(DIST, 'build-manifest.json'))) {
       const headings = map.split('\n').filter(line => line.startsWith('## '));
       if (new Set(headings).size !== headings.length || headings.includes('## undefined')) fail(rel, 'invalid llms.txt headings');
       const $ = parseHtml(html);
+      for (const route of ['about', 'evidence/']) {
+        if (!map.includes(`](${new URL(route, canon).href})`)) fail(rel, 'llms.txt missing local ' + route);
+      }
       if (!map.includes('](https://www.youtube.com/@MicrobiomeFriendlyMe)')) fail(rel, 'llms.txt missing official channel');
       for (const link of $('#media li a').toArray()) {
         const url = new URL($(link).attr('href'), canon).href;
