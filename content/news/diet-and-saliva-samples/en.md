@@ -21,6 +21,8 @@ gates:
 status: "published"
 ---
 
+[Watch the short film on YouTube: 5.2% of what?](https://www.youtube.com/shorts/6dOBZar3GPU)
+
 ## Eleven people, five phases
 
 For three months the volunteers ate their usual food. Then came three months with extra sucrose, three with more dairy and three with more vegetable purée. At the end, everyone returned to their usual diet for another three months. Saliva samples collected along the way let researchers compare the mix of microbes at different points in the same person’s life. Eleven people completed the study. Figure 3 includes eight samples from the first phase and eleven from each later phase. [s1]
