@@ -34,9 +34,9 @@ referral:
   benefitGate: ""
 gates:
   marketolog: "Editorial comparison of three hooks. Chosen for precision: Why one probiotic trial reports two numbers for BMI (5/5). What happened in the placebo group? (4/5, too broad). Can a probiotic change a child’s BMI? (2/5, suggests a treatment answer)."
-  segmentCheck: "Pending"
+  segmentCheck: "PASS, 7/8 on first reading in an editorial simulation using the eight fixed profiles, with no respondents recruited. Anna, Sergei, Dima, Svetlana, Mikhail, Larisa and Volodya distinguished the last-visit comparison from the model using all visits. Tamara Ivanovna needed a second pass at the adjusted q value. No superficial or failed retellings. The spoken version reinforces the distinction in its closing lines."
   factCheck: "verified 2026-12-12 against Supplementary Figure 1a, Figure 2b and participant flow"
-  register: "Pending Roberta"
+  register: "English editorial review complete for article, FAQ and speech. Group-level results are explicit, the two analyses are described separately, and the narration closes in everyday language. Roberta’s EN publication sign-off is pending."
 status: draft
 ---
 
@@ -44,7 +44,7 @@ Imagine reading that children who took a probiotic saw their body mass index fal
 
 ## What did the researchers see?
 
-Body mass index, or BMI, relates weight to height. Both groups saw BMI fall. In Supplementary Figure 1a, the researchers compared how much it had fallen from the first visit to the third month. The probiotic group had the larger drop. For that comparison they reported p = 0.049, just below the study’s cutoff of 0.05. [s1]
+Body mass index, or BMI, relates weight to height. At the group level, BMI fell in both arms of the trial. In Supplementary Figure 1a, the researchers compared how much it had fallen from the first visit to the third month. The probiotic group had the larger drop. For that comparison they reported p = 0.049, just below the study’s cutoff of 0.05. [s1]
 
 ## What did the earlier visits add?
 
@@ -54,4 +54,4 @@ In Figure 2b, the researchers used a separate statistical model that kept each c
 
 ## What should you look for in the paper?
 
-Read the two figures with different questions in mind. The supplementary figure asks how much BMI dropped in each group by the last visit. The main figure shows how BMI tracked over time in each group. At month three, the first comparison met the study’s statistical cutoff and the adjusted model did not. To judge the size of the difference, look at the BMI measurements themselves. [s1]
+Read the two figures with different questions in mind. The supplementary figure compares the drops in BMI in the two groups by the last visit. The main figure shows how BMI tracked over time in each group. At month three, the first comparison met the study’s statistical cutoff and the adjusted model did not. To judge the size of the difference, look at the BMI measurements themselves. [s1]
