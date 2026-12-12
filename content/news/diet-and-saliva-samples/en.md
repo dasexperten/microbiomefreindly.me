@@ -9,7 +9,8 @@ slug: "diet-and-saliva-samples"
 date: "2026-12-12"
 asOf: "2026-12-12"
 author: "magnus-larsen"
-answer: "The researchers saw modest differences among saliva samples from different dietary phases. The overall test left room for chance, and everyone ate the diets in the same order. The study leaves open how much any one food changed the microbes in a person’s mouth."
+answer: "The researchers saw modest differences among saliva samples from different dietary phases. The overall difference did not reach statistical significance, and everyone ate the diets in the same order. The study leaves open how much any one food changed the microbes in a person’s mouth."
+keyFacts: [{"fact": "Figure 3 includes eight samples from the first dietary phase and eleven from each of the next four.", "source": "s1"}]
 faq: [{"q": "What does 5.2% refer to?", "a": "The share of variation in microbial composition across samples that the analysis attributed to dietary phase. [s1]"}]
 sources: [{"id":"s1","name":"Bartsch et al., Journal of Oral Microbiology, 2026","url":"https://doi.org/10.1080/20002297.2026.2765037","doi":"10.1080/20002297.2026.2765037","pmid":"43141922"},{"id":"s2","name":"Hall et al., npj Biofilms and Microbiomes, 2017","url":"https://pubmed.ncbi.nlm.nih.gov/28649403/","doi":"10.1038/s41522-016-0011-0","pmid":"28649403"}]
 images: {}
