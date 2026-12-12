@@ -13,7 +13,8 @@ For an English film, Aram Russian can appear as a third speaker for an explanati
 
 ## Reference cuts
 
-| Film | Final cut |
-| --- | --- |
-| Diet and saliva samples | [English](diet-and-saliva-samples-en-voice.mp4) · [Russian](diet-and-saliva-samples-ru-voice.mp4) |
-| Probiotic stool test | [English](probiotic-stool-test-approved-en.mp4) · [Russian](probiotic-stool-test-approved-ru.mp4) |
+| Film | Final MP4 | YouTube Studio |
+| --- | --- | --- |
+| Diet and saliva samples | [English](diet-and-saliva-samples-en-voice.mp4) · [Russian](diet-and-saliva-samples-ru-voice.mp4) | [English](https://studio.youtube.com/video/6dOBZar3GPU/edit) · [Russian](https://studio.youtube.com/video/lonsrsTkt2A/edit) |
+| Probiotic stool test | [English](probiotic-stool-test-approved-en.mp4) · [Russian](probiotic-stool-test-approved-ru.mp4) | [English](https://studio.youtube.com/video/Ff34a2XYsJg/edit) · [Russian](https://studio.youtube.com/video/OjaVKWCbxU8/edit) |
+| Gum bleeding and plaque | [English](gum-study-en.mp4) · [Russian](gum-study-ru.mp4) | [English](https://studio.youtube.com/video/uVzTB8n4g9s/edit) · [Russian](https://studio.youtube.com/video/Gl6mSLUMQ-g/edit) |

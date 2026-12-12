@@ -26,6 +26,9 @@ At each visit, dentists checked the volunteers' gums and teeth. In the group tak
 Study by Babina and colleagues (2024)
 https://doi.org/10.3390/dj12070222
 
+Article
+https://microbiomefriendly.me/news/probiotic-gum-bleeding-plaque
+
 ### Russian title
 
 Что изменилось раньше — кровоточивость дёсен или зубной налёт?
@@ -36,3 +39,6 @@ https://doi.org/10.3390/dj12070222
 
 Исследование Ксении Бабиной и коллег (2024)
 https://doi.org/10.3390/dj12070222
+
+Статья
+https://microbiomefriendly.me/ru/news/probiotic-gum-bleeding-plaque
