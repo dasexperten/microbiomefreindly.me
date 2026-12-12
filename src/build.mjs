@@ -562,6 +562,13 @@ function watchPage(lang, film, articleHtml, articleUrl) {
   const pmids = film === 'sourdough' ? ['33398112'] : ['20145608', '18813028'];
   const sources = $('section.sources');
   const rows = sources.find('li');
+  video.isBasedOn = { '@id': article['@id'] };
+  video.citation = pmids.map(pmid => {
+    const matches = article.citation.filter(ref => ref.identifier?.some(id =>
+      id.propertyID === 'PMID' && id.value === pmid));
+    if (matches.length !== 1) throw new Error(`Expected one citation for PMID ${pmid} in ${articleUrl}`);
+    return matches[0];
+  });
   const cited = pmids.map(pmid => {
     const row = rows.has(`a[href="https://pubmed.ncbi.nlm.nih.gov/${pmid}/"]`);
     if (row.length !== 1) throw new Error(`Missing film source PMID ${pmid} in ${articleUrl}`);
