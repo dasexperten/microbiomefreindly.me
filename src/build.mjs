@@ -709,7 +709,10 @@ function build() {
   const BRAND_PATHS = ['products', 'quiz', 'science', 'journal', 'standard', 'strains', 'akkermagic', 'akkermansia', 'glp1', 'faq', 'terms', 'privacy'];
   const brandRedirects = BRAND_PATHS.flatMap(slug => ['', '/ru'].flatMap(prefix => {
     const path = `${prefix}/${slug}`;
-    return ['', '.html'].map(suffix => `${path}${suffix} ${BRAND_SITE}${path} 301`);
+    // The formulas site has no Russian GLP-1 article yet.
+    const target = path === '/ru/glp1' ? '/glp1' : path;
+    const status = target === path ? 301 : 302;
+    return ['', '.html'].map(suffix => `${path}${suffix} ${BRAND_SITE}${target} ${status}`);
   })).join('\n');
   writeFileSync(join(DIST, '_redirects'), `/index.html / 301\n${brandRedirects}\n`);
   // manifest for check.mjs

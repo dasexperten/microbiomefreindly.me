@@ -17,7 +17,9 @@ export function checkRoutes(dist, manifest, locales, files, fail) {
       const path = `${prefix}/${slug}`;
       for (const suffix of ['', '.html']) {
         const rule = redirects.get(path + suffix);
-        if (rule?.target !== 'https://formulas.microbiomefriendly.me' + path || rule.status !== '301')
+        const englishFallback = path === '/ru/glp1';
+        const target = 'https://formulas.microbiomefriendly.me' + (englishFallback ? '/glp1' : path);
+        if (rule?.target !== target || rule.status !== (englishFallback ? '302' : '301'))
           fail('_redirects', 'missing or incorrect legacy redirect for ' + path + suffix);
       }
     }
