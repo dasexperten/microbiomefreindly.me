@@ -105,8 +105,6 @@ status: published
 
 Тесто на закваске бродит до выпечки. Нагрев может инактивировать закваску, а образовавшиеся при брожении кислоты по-прежнему влияют на вкус. В исследовании не сравнивали одинаковые порции одного продукта до и после пастеризации. [s2][s1]
 
-<script type="module" src="/assets/js/film-anchor.js"></script>
-
 <figure class="article-film" id="film">
 <video controls playsinline preload="none" width="1280" height="720" aria-labelledby="sourdough-title" poster="/media/sourdough/poster.jpg">
 <source src="/media/sourdough/ru.mp4" type="video/mp4">

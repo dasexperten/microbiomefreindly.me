@@ -105,8 +105,6 @@ This overlap compares two sets of samples. It cannot tell us how many microbes f
 
 Sourdough ferments before it is baked. Heating can inactivate the cultures while acids produced during fermentation still contribute to flavour. The trial did not compare matched portions of live and pasteurised food. [s2][s1]
 
-<script type="module" src="/assets/js/film-anchor.js"></script>
-
 <figure class="article-film" id="film">
 <video controls playsinline preload="none" width="1280" height="720" aria-labelledby="sourdough-title" poster="/media/sourdough/poster.jpg">
 <source src="/media/sourdough/en.mp4" type="video/mp4">

@@ -6,6 +6,7 @@
  * Run: node src/check.mjs   (after node src/build.mjs)
  */
 import { readFileSync, existsSync, readdirSync, statSync } from 'node:fs';
+import { createHash } from 'node:crypto';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import yaml from 'js-yaml';
@@ -128,10 +129,16 @@ if (existsSync(join(DIST, 'build-manifest.json'))) {
   }
   for (const file of audioPages.keys()) if (!existsSync(join(DIST, file))) fail(file, 'audio page missing');
   for (const file of filmPages.keys()) if (!existsSync(join(DIST, file))) fail(file, 'film page missing');
+  const anchorPath = '/assets/js/film-anchor.js';
+  const anchorHash = createHash('sha256').update(readFileSync(join(DIST, anchorPath))).digest('hex').slice(0, 12);
   const renderedFiles = walk(DIST);
   checkRoutes(DIST, man, LOCALES, renderedFiles, fail);
   for (const p of renderedFiles) {
     const html = readFileSync(p, 'utf8'); const rel = p.slice(DIST.length + 1).replace(/\\/g, '/');
+    const scripts = [...html.matchAll(/<script\b[^>]*\bsrc="([^"]*film-anchor\.js[^"]*)"/g)].map(match => match[1]);
+    const needsAnchor = filmPages.has(rel) || audioPages.has(rel);
+    if (scripts.length !== Number(needsAnchor) || scripts.some(src => src !== `${anchorPath}?v=${anchorHash}`))
+      fail(rel, 'incorrect media anchor script URL or count');
     const h1 = (html.match(/<h1\b/g) || []).length; if (h1 !== 1) fail(rel, `${h1} <h1>`);
     if (/(^|\/)404\.html$/.test(rel)) continue;  // Error pages have their own metadata and navigation checks.
     if (!/<link rel="canonical" href="[^"]+">/.test(html)) fail(rel, 'no canonical');

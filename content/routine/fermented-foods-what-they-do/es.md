@@ -110,8 +110,6 @@ Esa coincidencia no permite saber cuántos microbios de la comida sobrevivieron 
 
 El chucrut pasteurizado sigue siendo un alimento fermentado. El calor puede inactivar los cultivos vivos. En Stanford no se comparó el chucrut antes y después de la pasteurización. [s2][s1]
 
-<script type="module" src="/assets/js/film-anchor.js"></script>
-
 <figure class="article-film" id="film">
 <video controls playsinline preload="none" width="1280" height="720" aria-labelledby="sourdough-title" poster="/media/sourdough/poster.jpg">
 <source src="/media/sourdough/en.mp4" type="video/mp4">
