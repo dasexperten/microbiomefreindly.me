@@ -70,10 +70,6 @@ images:
   og: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-og.jpg"
   preview: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-preview.webp"
   previewAlt: "Illustration : des chaînettes de cellules rondes, de longs bâtonnets et de grosses levures en bourgeonnement parmi de minuscules bulles, dans un ferment vivant"
-  plate: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-plate-fr.webp"
-  plateLines: "D'abord — les cellules vivantes arrivent avec l'aliment · Ensuite — elles passent, peu restent · Résultat — 19 protéines inflammatoires ont baissé"
-  hero: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-hero.webp"
-  heroAlt: "Illustration : des bactéries issues d'un ferment vivant dérivent le long de la muqueuse intestinale ; sur vingt, une prend place, des acides s'infiltrent dans le mucus, et les bactéries résidentes finissent plus variées"
 referral:
   product: ""
   mayaLog: ""

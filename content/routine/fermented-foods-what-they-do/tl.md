@@ -70,10 +70,6 @@ images:
   og: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-og.jpg"
   preview: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-preview.webp"
   previewAlt: "Ilustrasyon: mga kadena ng bilog na selula, mahahabang rod at malalaking umuusbong na yeast sa gitna ng maliliit na bula sa buhay na ferment"
-  plate: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-plate-tl.webp"
-  plateLines: "Una — dumarating ang buhay na selula kasama ng pagkain · Tapos — dumadaan sila, kakaunti ang natitira · Kaya — bumaba ang 19 inflammatory protein"
-  hero: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-hero.webp"
-  heroAlt: "Ilustrasyon: lumulutang sa lining ng bituka ang bacteria mula sa buhay na ferment; sa dalawampu, isa ang kumukuha ng puwesto, tumatagos ang asido sa mucus, at nagiging mas iba-iba ang nakatirang bacteria"
 referral:
   product: ""
   mayaLog: ""

@@ -70,10 +70,6 @@ images:
   og: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-og.jpg"
   preview: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-preview.webp"
   previewAlt: "Ilustracja: łańcuszki okrągłych komórek, długie pałeczki i duże pączkujące drożdże wśród drobnych pęcherzyków w żywym fermencie"
-  plate: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-plate-pl.webp"
-  plateLines: "Najpierw — z jedzeniem przychodzą żywe komórki · Potem — przechodzą dalej, mało zostaje · Efekt — spadło 19 białek zapalnych"
-  hero: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-hero.webp"
-  heroAlt: "Ilustracja: bakterie z żywego fermentu przepływają nad wyściółką jelita; z dwudziestu jedna zajmuje miejsce, kwasy wsiąkają w śluz, a stali mieszkańcy okazują się bardziej różnorodni"
 referral:
   product: ""
   mayaLog: ""

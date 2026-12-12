@@ -70,10 +70,6 @@ images:
   og: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-og.jpg"
   preview: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-preview.webp"
   previewAlt: "Minh họa: những chuỗi tế bào tròn, các que dài và nấm men lớn đang nảy chồi giữa vô số bọt li ti trong một mẻ lên men sống"
-  plate: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-plate-vi.webp"
-  plateLines: "Đầu tiên — tế bào sống theo thức ăn vào · Sau đó — chúng đi qua, ít kẻ ở lại · Kết quả — 19 protein viêm giảm xuống"
-  hero: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-hero.webp"
-  heroAlt: "Minh họa: vi khuẩn từ một mẻ lên men sống trôi qua niêm mạc ruột; trong hai mươi con thì một con chiếm được chỗ, các axit thấm vào lớp chất nhầy, và đám vi khuẩn cư trú cuối cùng trở nên đa dạng hơn"
 referral:
   product: ""
   mayaLog: ""

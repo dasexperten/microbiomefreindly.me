@@ -70,10 +70,6 @@ images:
   og: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-og.jpg"
   preview: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-preview.webp"
   previewAlt: "イラスト：生きた発酵の中、細かな泡にまじって球菌の連なり、長い桿菌、出芽した大きな酵母が並ぶ"
-  plate: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-plate-ja.webp"
-  plateLines: "まず — 食べ物と一緒に生きた菌が入る · 次に — ほとんどは通り過ぎる · 結果 — 炎症のタンパク質が19種下がった"
-  hero: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-hero.webp"
-  heroAlt: "イラスト：生きた発酵食品から来た細菌が腸粘膜を漂う。二十のうち一つが居場所を得て、酸が粘液にしみこみ、もとからいる細菌の顔ぶれが豊かになる"
 referral:
   product: ""
   mayaLog: ""

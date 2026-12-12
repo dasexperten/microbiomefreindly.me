@@ -70,10 +70,6 @@ images:
   og: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-og.jpg"
   preview: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-preview.webp"
   previewAlt: "Ilustrasi: rantai sel bulat, batang panjang dan yis besar yang bertunas antara gelembung halus dalam tapaian yang hidup"
-  plate: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-plate-ms.webp"
-  plateLines: "Mula-mula — sel hidup datang bersama makanan · Kemudian — ia lalu sahaja, sedikit yang tinggal · Hasilnya — 19 protein keradangan menurun"
-  hero: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-hero.webp"
-  heroAlt: "Ilustrasi: bakteria daripada tapaian hidup hanyut merentasi lapisan usus; daripada dua puluh, satu mengambil tempat, asid meresap ke dalam lendir, dan bakteria penghuni akhirnya lebih pelbagai"
 referral:
   product: ""
   mayaLog: ""

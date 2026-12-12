@@ -70,10 +70,6 @@ images:
   og: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-og.jpg"
   preview: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-preview.webp"
   previewAlt: "Ilustración: cadenas de células redondas, bacilos largos y levaduras grandes en gemación entre burbujas diminutas de un fermento vivo"
-  plate: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-plate-es.webp"
-  plateLines: "Primero — las células vivas llegan con la comida · Luego — pasan de largo y pocas se quedan · Resultado — bajaron 19 proteínas de inflamación"
-  hero: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-hero.webp"
-  heroAlt: "Ilustración: bacterias de un fermento vivo pasan sobre la mucosa intestinal; de veinte, una ocupa un lugar, los ácidos se filtran en el moco y las bacterias residentes acaban siendo más variadas"
 referral:
   product: ""
   mayaLog: ""

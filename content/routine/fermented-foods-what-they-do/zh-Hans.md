@@ -71,10 +71,6 @@ images:
   og: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-og.jpg"
   preview: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-preview.webp"
   previewAlt: "插图：活的发酵液里，成串的圆形细胞、长杆菌和正在出芽的大酵母，混在细小的气泡之间"
-  plate: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-plate-zh-hans.webp"
-  plateLines: "首先 — 活细胞随食物进来 · 然后 — 它们大多路过，很少留下 · 结果 — 19 种炎症蛋白下降"
-  hero: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-hero.webp"
-  heroAlt: "插图：来自活发酵食品的细菌漂过肠黏膜；二十个里有一个占住位置，酸渗进黏液，原住的细菌最终变得更多样"
 referral:
   product: ""
   mayaLog: ""

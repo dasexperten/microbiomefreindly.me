@@ -70,10 +70,6 @@ images:
   og: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-og.jpg"
   preview: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-preview.webp"
   previewAlt: "رسم توضيحي: سلاسل من خلايا مستديرة وعصيات طويلة وخمائر كبيرة تتبرعم بين فقاعات دقيقة في تخمير حي"
-  plate: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-plate-ar.webp"
-  plateLines: "أولاً — خلايا حية تأتي مع الطعام · ثم — تعبر ولا يبقى منها إلا القليل · النتيجة — انخفضت 19 بروتيناً التهابياً"
-  hero: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-hero.webp"
-  heroAlt: "رسم توضيحي: بكتيريا من تخمير حي تعبر فوق بطانة الأمعاء؛ من كل عشرين واحدة تجد لها مكاناً، والأحماض تتسرب في المخاط، فتصير البكتيريا المقيمة أكثر تنوعاً"
 referral:
   product: ""
   mayaLog: ""

@@ -70,10 +70,6 @@ images:
   og: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-og.jpg"
   preview: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-preview.webp"
   previewAlt: "Illustration: Ketten runder Zellen, lange Stäbchen und große sprossende Hefen zwischen winzigen Bläschen in einem lebendigen Ferment"
-  plate: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-plate-de.webp"
-  plateLines: "Zuerst — lebende Zellen kommen mit dem Essen · Dann — sie ziehen durch, wenige bleiben · Ergebnis — 19 Entzündungseiweiße fielen"
-  hero: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-hero.webp"
-  heroAlt: "Illustration: Bakterien aus einem lebendigen Ferment treiben über die Darmschleimhaut; von zwanzig findet eine einen Platz, Säuren sickern in den Schleim, und die ansässigen Bakterien werden vielfältiger"
 referral:
   product: ""
   mayaLog: ""

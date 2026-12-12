@@ -70,10 +70,6 @@ images:
   og: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-og.jpg"
   preview: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-preview.webp"
   previewAlt: "Ilustração: cadeias de células redondas, bacilos longos e leveduras grandes brotando entre bolhinhas num fermentado vivo"
-  plate: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-plate-pt-br.webp"
-  plateLines: "Primeiro — células vivas vêm com o alimento · Depois — elas passam, poucas ficam · Resultado — 19 proteínas inflamatórias caíram"
-  hero: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-hero.webp"
-  heroAlt: "Ilustração: bactérias de um fermentado vivo passam pela mucosa do intestino; de vinte, uma se fixa, ácidos escorrem pelo muco e as bactérias residentes acabam mais variadas"
 referral:
   product: ""
   mayaLog: ""

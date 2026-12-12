@@ -70,10 +70,6 @@ images:
   og: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-og.jpg"
   preview: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-preview.webp"
   previewAlt: "İllüstrasyon: canlı bir fermentte minik kabarcıkların arasında yuvarlak hücre zincirleri, uzun çubuklar ve tomurcuklanan iri mayalar"
-  plate: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-plate-tr.webp"
-  plateLines: "Önce — canlı hücreler besinle gelir · Sonra — içinden geçip giderler, azı kalır · Sonuç — 19 iltihap proteini düştü"
-  hero: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-hero.webp"
-  heroAlt: "İllüstrasyon: canlı bir fermentten gelen bakteriler bağırsak astarı boyunca süzülüyor; yirmisinden biri bir yer tutuyor, asitler mukusa sızıyor ve yerleşik bakteriler daha çeşitli hâle geliyor"
 referral:
   product: ""
   mayaLog: ""

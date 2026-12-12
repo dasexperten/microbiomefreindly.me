@@ -70,10 +70,6 @@ images:
   og: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-og.jpg"
   preview: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-preview.webp"
   previewAlt: "Ілюстрація: ланцюжки круглих клітин, довгі палички й великі дріжджі, що брунькуються, серед дрібних бульбашок у живому ферменті"
-  plate: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-plate-uk.webp"
-  plateLines: "Спершу — живі клітини приходять з їжею · Потім — вони проходять наскрізь, лишаються одиниці · Підсумок — 19 запальних білків упали"
-  hero: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-hero.webp"
-  heroAlt: "Ілюстрація: бактерії з живого ферменту пливуть над слизовою кишківника; з двадцяти одна займає місце, кислоти просочуються у слиз, і місцеві бактерії стають різноманітнішими"
 referral:
   product: ""
   mayaLog: ""

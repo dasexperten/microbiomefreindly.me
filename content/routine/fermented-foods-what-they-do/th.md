@@ -70,10 +70,6 @@ images:
   og: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-og.jpg"
   preview: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-preview.webp"
   previewAlt: "ภาพประกอบ: สายเซลล์กลม แท่งยาว และยีสต์ตัวใหญ่ที่กำลังแตกหน่อ อยู่ท่ามกลางฟองอากาศจิ๋วในของหมักที่ยังมีชีวิต"
-  plate: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-plate-th.webp"
-  plateLines: "ก่อนอื่น — เซลล์ที่มีชีวิตมากับอาหาร · จากนั้น — ส่วนใหญ่ผ่านไป เหลืออยู่ไม่กี่ตัว · ผลลัพธ์ — โปรตีนอักเสบลดลง 19 ชนิด"
-  hero: "/assets/img/mbf/routine/fermented-foods-what-they-do/fermented-foods-what-they-do-hero.webp"
-  heroAlt: "ภาพประกอบ: แบคทีเรียจากของหมักที่ยังมีชีวิตลอยผ่านเยื่อบุลำไส้ ในยี่สิบตัวมีหนึ่งตัวที่ได้ที่อยู่ กรดซึมเข้าไปในเมือก และแบคทีเรียประจำถิ่นก็หลากหลายขึ้นในตอนท้าย"
 referral:
   product: ""
   mayaLog: ""
