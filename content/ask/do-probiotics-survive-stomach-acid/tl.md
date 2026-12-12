@@ -27,7 +27,7 @@ keyFacts:
     source: s3
   - fact: "Sa probiotic na may labing-isang strain na ibinigay sa malulusog na boluntaryo, buhay ang mga strain pagkatapos dumaan sa bituka, pero ang pagtira sa mucosa ay depende sa tao, sa bahagi at sa strain, at hindi ito mahihinuha mula sa dumi."
     source: s4
-  - fact: "Sa 21 pormulasyon ng probiotic na ibinebenta sa buong mundo, lubhang nagkakaiba-iba ang kakayahang mabuhay sa ginayang likido ng tiyan at bituka; sa apat sa kanila ay nakaligtas ang mga mikroorganismo sa parehong maasim at alkalinong yugto."
+  - fact: "Sa apat sa 21 produkto, tumugma sa etiketa ang mga uri ng mikrobyo at ang bilang ng mga buhay na mikrobyo. May mga mikrobyo mula sa apat na produktong ito na nabuhay sa parehong kondisyong ginaya sa laboratoryo, ang sa sikmura at ang sa bituka."
     source: s5
 faq:
   - q: "Iinumin ko ba ang probiotic kasabay ng pagkain o sa walang laman na tiyan?"

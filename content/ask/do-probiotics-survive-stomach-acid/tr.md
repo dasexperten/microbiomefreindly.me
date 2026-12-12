@@ -27,7 +27,7 @@ keyFacts:
     source: s3
   - fact: "Sağlıklı gönüllülere verilen on bir suşlu bir probiyotikte suşlar bağırsak geçişinden sonra canlıydı, ama mukozaya yerleşme kişiye, bölgeye ve suşa özgüydü ve dışkıdan çıkarsanamıyordu."
     source: s4
-  - fact: "Dünya çapında satılan 21 probiyotik formülasyonunda, yapay mide ve bağırsak sıvılarında sağ kalım son derece değişkendi; bunların dördündeki mikroorganizmalar hem asitli hem de bazik aşamayı atlattı."
+  - fact: "21 ürünün dördünde hem saptanan mikroorganizma türleri hem de canlı mikroorganizma sayısı etiketteki bilgilerle uyumluydu. Bu dört üründeki mikroorganizmalar, mide ve bağırsak koşullarını taklit eden iki laboratuvar ortamında da canlı kalabildi."
     source: s5
 faq:
   - q: "Probiyotiği yemekle mi, aç karnına mı almalıyım?"

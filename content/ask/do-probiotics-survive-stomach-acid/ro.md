@@ -27,7 +27,7 @@ keyFacts:
     source: s3
   - fact: "Într-un probiotic cu unsprezece tulpini dat unor voluntari sănătoși, tulpinile erau viabile după trecerea prin tubul digestiv, dar colonizarea mucoasei ținea de persoană, de regiune și de tulpină și nu putea fi dedusă din scaun."
     source: s4
-  - fact: "Din 21 de preparate probiotice vândute în toată lumea, supraviețuirea în fluide gastrice și intestinale simulate a fost foarte variabilă; microorganismele din patru dintre ele au trecut și de etapa acidă, și de cea alcalină."
+  - fact: "La patru dintre cele 21 de produse, atât speciile de microorganisme identificate, cât și numărul de microorganisme vii au corespuns etichetei. Microorganisme din aceste patru produse au supraviețuit în ambele medii de laborator care simulau stomacul și intestinul."
     source: s5
 faq:
   - q: "Să iau probioticul cu mâncare sau pe stomacul gol?"

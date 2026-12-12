@@ -27,7 +27,7 @@ keyFacts:
     source: s3
   - fact: "Với một chế phẩm lợi khuẩn mười một chủng cho người tình nguyện khỏe mạnh, các chủng vẫn sống sau khi đi qua ruột, nhưng việc cư trú trên niêm mạc phụ thuộc vào từng người, từng đoạn ruột và từng chủng, và không suy ra được từ phân."
     source: s4
-  - fact: "Trên 21 chế phẩm lợi khuẩn bán khắp thế giới, khả năng sống sót trong dịch dạ dày và dịch ruột mô phỏng rất khác nhau; vi sinh vật của bốn trong số đó qua được cả chặng axit lẫn chặng kiềm."
+  - fact: "Ở 4 trong số 21 sản phẩm, cả loại vi sinh vật và số lượng vi sinh vật sống đều khớp với thông tin trên nhãn. Vi sinh vật từ bốn sản phẩm này sống sót trong cả hai môi trường mô phỏng dạ dày và ruột trong phòng thí nghiệm."
     source: s5
 faq:
   - q: "Tôi nên uống lợi khuẩn cùng bữa ăn hay lúc đói?"

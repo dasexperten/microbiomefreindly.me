@@ -27,7 +27,7 @@ keyFacts:
     source: s3
   - fact: "Bei einem Probiotikum aus elf Stämmen, das gesunden Freiwilligen gegeben wurde, waren die Stämme nach der Darmpassage lebensfähig, doch die Besiedlung der Schleimhaut hing von Person, Darmabschnitt und Stamm ab und ließ sich aus dem Stuhl nicht erschließen."
     source: s4
-  - fact: "Über 21 weltweit verkaufte Probiotikaformulierungen hinweg war die Überlebensfähigkeit in nachgestellter Magen- und Darmflüssigkeit sehr unterschiedlich; bei vieren überstanden die Mikroorganismen sowohl die saure als auch die alkalische Stufe."
+  - fact: "Bei vier von 21 Produkten entsprachen die gefundenen Mikroorganismen und die Zahl der lebensfähigen Keime den Angaben auf dem Etikett. Mikroorganismen aus diesen vier Produkten überlebten sowohl im simulierten Magen- als auch im simulierten Darmmilieu."
     source: s5
 faq:
   - q: "Soll ich ein Probiotikum zum Essen oder nüchtern nehmen?"

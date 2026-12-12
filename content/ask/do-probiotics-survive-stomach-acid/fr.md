@@ -27,7 +27,7 @@ keyFacts:
     source: s3
   - fact: "Dans un probiotique à onze souches donné à des volontaires en bonne santé, les souches étaient vivantes après le passage intestinal, mais la colonisation de la muqueuse dépendait de la personne, de la région et de la souche, et ne pouvait pas se déduire des selles."
     source: s4
-  - fact: "Sur 21 formulations probiotiques vendues dans le monde, la survie dans des liquides gastriques et intestinaux simulés était très variable ; les micro-organismes de quatre d'entre elles ont survécu à l'étape acide comme à l'étape alcaline."
+  - fact: "Pour quatre des 21 produits, les espèces microbiennes identifiées et le nombre de micro-organismes viables correspondaient à l’étiquette. Des microbes de ces quatre produits ont survécu dans les deux milieux de laboratoire simulant l’estomac et l’intestin."
     source: s5
 faq:
   - q: "Faut-il prendre un probiotique au repas ou à jeun ?"

@@ -27,7 +27,7 @@ keyFacts:
     source: s3
   - fact: "Dalam probiotik sebelas strain yang diberi kepada sukarelawan sihat, strain itu masih hidup selepas melalui usus, tetapi penjajahan mukosa bergantung pada orang, bahagian usus dan strain, dan tidak boleh disimpulkan daripada najis."
     source: s4
-  - fact: "Merentasi 21 formulasi probiotik yang dijual di seluruh dunia, kemandirian dalam cecair gastrik dan usus tiruan sangat berbeza-beza; mikroorganisma dalam empat daripadanya bertahan pada kedua-dua peringkat berasid dan beralkali."
+  - fact: "Dalam empat daripada 21 produk, jenis mikroorganisma dan bilangan mikroorganisma hidup sepadan dengan maklumat pada label. Mikroorganisma daripada keempat-empat produk itu juga bertahan dalam kedua-dua persekitaran makmal yang meniru keadaan perut dan usus."
     source: s5
 faq:
   - q: "Patutkah saya mengambil probiotik bersama makanan atau ketika perut kosong?"

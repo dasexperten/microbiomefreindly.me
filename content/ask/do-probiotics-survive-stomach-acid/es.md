@@ -27,7 +27,7 @@ keyFacts:
     source: s3
   - fact: "En un probiótico de once cepas dado a voluntarios sanos, las cepas eran viables tras el paso por el tubo digestivo, pero la colonización de la mucosa dependía de la persona, de la región y de la cepa, y no podía deducirse de las heces."
     source: s4
-  - fact: "En 21 formulaciones probióticas vendidas en todo el mundo, la supervivencia en fluidos gástricos e intestinales simulados fue muy variable; los microorganismos de cuatro de ellas superaron tanto la fase ácida como la alcalina."
+  - fact: "En cuatro de los 21 productos, tanto los microorganismos identificados como la cantidad de microorganismos vivos coincidieron con lo indicado en la etiqueta. En esos cuatro productos hubo microbios que sobrevivieron en los dos medios de laboratorio que simulaban el estómago y el intestino."
     source: s5
 faq:
   - q: "¿Tomo el probiótico con comida o en ayunas?"

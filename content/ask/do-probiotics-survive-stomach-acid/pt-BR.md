@@ -27,7 +27,7 @@ keyFacts:
     source: s3
   - fact: "Num probiótico de onze cepas dado a voluntários saudáveis, as cepas estavam vivas depois da passagem pelo intestino, mas a colonização da mucosa variava por pessoa, por região e por cepa, e não dava para deduzi-la das fezes."
     source: s4
-  - fact: "Entre 21 formulações de probiótico vendidas pelo mundo, a sobrevivência em fluidos gástricos e intestinais simulados foi muito variável; os microrganismos de quatro delas passaram tanto pela etapa ácida quanto pela alcalina."
+  - fact: "Em quatro dos 21 produtos, os microrganismos identificados e a quantidade de microrganismos vivos correspondiam ao rótulo. Nesses quatro produtos, houve microrganismos que sobreviveram nos dois meios de laboratório que simulavam o estômago e o intestino."
     source: s5
 faq:
   - q: "Devo tomar probiótico com comida ou em jejum?"

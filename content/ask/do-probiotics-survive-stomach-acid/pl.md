@@ -27,7 +27,7 @@ keyFacts:
     source: s3
   - fact: "W jedenastoszczepowym probiotyku podanym zdrowym ochotnikom szczepy były żywe po przejściu przez jelito, ale zasiedlenie śluzówki zależało od osoby, odcinka i szczepu i nie dawało się wywnioskować ze stolca."
     source: s4
-  - fact: "W 21 preparatach probiotycznych sprzedawanych na świecie przeżywalność w sztucznych płynach żołądkowych i jelitowych była bardzo zmienna; drobnoustroje z czterech z nich przeżyły i etap kwaśny, i zasadowy."
+  - fact: "W czterech z 21 produktów zarówno gatunki drobnoustrojów, jak i liczba żywych komórek zgadzały się z informacjami na etykiecie. Drobnoustroje z tych czterech produktów przeżyły w obu środowiskach laboratoryjnych, które naśladowały warunki w żołądku i w jelicie."
     source: s5
 faq:
   - q: "Brać probiotyk z jedzeniem czy na czczo?"
