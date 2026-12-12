@@ -1,6 +1,6 @@
 ---
 title: "Same capsule, opposite result: what makes a probiotic work"
-meta: "120 overweight adults, 12 weeks: heat-killed L. plantarum did nothing on average. Only the least varied guts lost weight. Why that is a lead, not proof."
+meta: "Body fat loss did not differ significantly from placebo overall. The group with lower gut diversity at baseline lost more weight with treatment than placebo."
 kicker: "Probiotic responders"
 type: news
 topic: gut
