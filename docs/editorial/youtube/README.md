@@ -9,7 +9,7 @@ Use the same voices as the earlier documentaries. The reference recordings below
 | Russian | Левитан | Questions and conclusions | `gd_levitanA_ref.wav` |
 | Russian | Кириллов | Factual narration | `kirillov_ref.wav` |
 
-For an English film, Aram Russian can appear as a third speaker for an explanation. Select **Aram Russian** from **My Voices** in ElevenLabs. In the saliva film he explains what the 5.2% estimate measures, from 00:20.8 to 00:27.6. The main narration stays with Male B and Female B.
+For an English film, Aram Russian can appear as a third speaker for an explanation. Select **Aram Russian** from **My Voices** in ElevenLabs. In the saliva film he explains what the 5.2% estimate measures, from 00:20.8 to 00:27.6. The main narration stays with Male B and Female B. [Listen to the English explanation from the final mix](aram-russian-explanation.wav).
 
 ## Reference cuts
 
