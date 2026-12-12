@@ -9,6 +9,7 @@ import { readFileSync, existsSync, readdirSync, statSync } from 'node:fs';
 import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import yaml from 'js-yaml';
+import { checkRoutes } from './check-routes.mjs';
 import { load as parseHtml } from 'cheerio/slim';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
@@ -118,9 +119,12 @@ if (existsSync(join(DIST, 'build-manifest.json'))) {
   ]);
   for (const file of audioPages.keys()) if (!existsSync(join(DIST, file))) fail(file, 'audio page missing');
   for (const file of filmPages.keys()) if (!existsSync(join(DIST, file))) fail(file, 'film page missing');
-  for (const p of walk(DIST)) {
+  const renderedFiles = walk(DIST);
+  checkRoutes(DIST, man, LOCALES, renderedFiles, fail);
+  for (const p of renderedFiles) {
     const html = readFileSync(p, 'utf8'); const rel = p.slice(DIST.length + 1).replace(/\\/g, '/');
     const h1 = (html.match(/<h1\b/g) || []).length; if (h1 !== 1) fail(rel, `${h1} <h1>`);
+    if (/(^|\/)404\.html$/.test(rel)) continue;  // Error pages have their own metadata and navigation checks.
     if (!/<link rel="canonical" href="[^"]+">/.test(html)) fail(rel, 'no canonical');
     const canon = html.match(/<link rel="canonical" href="([^"]+)">/)?.[1]; const og = html.match(/<meta property="og:url" content="([^"]+)">/)?.[1];
     if (canon && og && canon !== og) fail(rel, 'canonical != og:url');
@@ -203,7 +207,7 @@ if (existsSync(join(DIST, 'build-manifest.json'))) {
     const bad = [...prose.matchAll(/(\d[\d.,]*) (%|CFU|mg|ml|weeks?|days?|months?)\b/g)];
     if (bad.length) fail(rel, `number split from unit by a plain space: "${bad[0][0]}"`);
   }
-  console.log(`rendered: ${walk(DIST).length} html pages · locales live: ${man.liveLangs.join(' ')}`);
+  console.log(`rendered: ${renderedFiles.length} html pages · locales live: ${man.liveLangs.join(' ')}`);
 }
 console.log(`check: ${fails} FAIL · ${warns} WARN`);
 process.exit(fails ? 1 : 0);

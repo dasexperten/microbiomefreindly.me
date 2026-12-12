@@ -45,6 +45,7 @@ const PUBLISHER = {
 const CSS_V = createHash('sha1').update(readFileSync(join(ROOT, 'src/assets/css/portal.css'))).digest('hex').slice(0, 10);
 const LOCALES = JSON.parse(readFileSync(join(ROOT, 'src/i18n/locales.json'), 'utf8'));
 const UI = JSON.parse(readFileSync(join(ROOT, 'src/i18n/ui.json'), 'utf8'));
+const NOT_FOUND = JSON.parse(readFileSync(join(ROOT, 'src/i18n/not-found.json'), 'utf8'));
 const TYPES = ['news', 'bacteria', 'ask', 'myth', 'routine', 'hubs'];
 const TOPICS = ['gut', 'oral', 'immunity', 'enzymes', 'metabolic', 'skin', 'brain'];
 
@@ -512,6 +513,27 @@ ${hubs.length ? `<section class="section"><div class="wrap"><div class="kicker">
   return layout({ lang, title: `${t.siteName} — ${t.tagline}`, desc: t.aboutText, url: homeUrl(lang), alternates, bodyHtml, jsonld: ld, current: 'home', type: 'home' });
 }
 
+function notFoundPage(lang) {
+  const t = UI[lang];
+  const { html, dir } = LOCALES.meta[lang];
+  const [title, hint] = NOT_FOUND[lang];
+  return `<!DOCTYPE html>
+<html lang="${html}" dir="${dir}">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>404 · ${esc(title)} · ${BRAND}</title>
+  <link rel="stylesheet" href="/assets/css/portal.css?v=${CSS_V}">
+  <link rel="stylesheet" href="/assets/css/not-found.css">
+</head>
+<body><main class="wrap not-found">
+  <img src="/assets/img/logo-mark.png" width="72" height="60" alt="${attr(t.siteName)}">
+  <p class="kicker">404</p><h1 class="h1">${esc(title)}</h1>
+  <p class="lead">${esc(hint)}</p>
+  <nav><a href="${homeUrl(lang)}">${esc(t.home)}</a><a href="${typeUrl(lang, 'news')}">${esc(t.nav.news)}</a></nav>
+</main></body></html>`;
+}
+
 function aboutPage(lang, alternates) {
   const t = UI[lang];
   const bodyHtml = `<section class="section"><div class="wrap wrap--narrow"><div class="kicker">${esc(t.siteName)}</div><h1 class="h1">${esc(t.aboutTitle)}</h1><div class="prose" style="margin-top:22px"><p class="lead">${esc(t.aboutText)}</p><div class="byline" style="margin-top:22px"><img src="${AUTHOR.avatar}" alt="${AUTHOR.name}" width="40" height="40"><span><strong>${AUTHOR.name}</strong> · ${esc(t.authorRole)}</span><a href="mailto:biome@dasexperten.com">biome@dasexperten.com</a></div><p>${esc(t.disclaimer)}</p><p><a href="${BRAND_SITE}" rel="noopener">${esc(t.brandSite)} →</a></p></div></div></section>`;
@@ -536,10 +558,11 @@ function evidencePage(lang, clusters, alternates) {
   const sweeps = readSweeps();
   const takenBy = new Map();   // doi or pmid → the article that used it
   for (const c of clusters) {
-    const doc = c.langs[lang] || c.langs[LOCALES.default];
+    const articleLang = c.langs[lang] ? lang : LOCALES.default;
+    const doc = c.langs[articleLang];
     for (const src of (doc && doc.fm.sources) || []) {
       const key = (src.doi || src.pmid || src.url || '').toLowerCase();
-      if (key) takenBy.set(key, { type: c.type, slug: c.slug, title: doc.fm.title });
+      if (key) takenBy.set(key, { type: c.type, slug: c.slug, title: doc.fm.title, lang: articleLang });
     }
   }
   const rows = sweeps.map((sw) => {
@@ -552,7 +575,7 @@ function evidencePage(lang, clusters, alternates) {
     const skipped = items.filter((i) => !i.used);
     return `<section class="section--tight"><h2 class="h2">${esc(sw.asOf || sw.file)}</h2>
       <p class="muted">${esc(t.evidenceCount.replace('{found}', String(items.length)).replace('{written}', String(written.length)))}</p>
-      ${written.length ? `<h3 class="h3" style="margin-top:22px">${esc(t.evidenceWritten)}</h3><ul class="ev-list">${written.map((i) => `<li><a href="${pageUrl(lang, i.used.type, i.used.slug)}">${esc(i.used.title)}</a><span class="muted"> — ${esc(i.journal || i.row || '')}</span><br><a class="ev-src" href="${attr(i.url)}" rel="noopener nofollow">${esc(i.title)}</a></li>`).join('')}</ul>` : ''}
+      ${written.length ? `<h3 class="h3" style="margin-top:22px">${esc(t.evidenceWritten)}</h3><ul class="ev-list">${written.map((i) => `<li><a href="${pageUrl(i.used.lang, i.used.type, i.used.slug)}"${i.used.lang !== lang ? ' hreflang="en" lang="en"' : ''}>${esc(i.used.title)}${i.used.lang !== lang ? ' (English)' : ''}</a><span class="muted"> — ${esc(i.journal || i.row || '')}</span><br><a class="ev-src" href="${attr(i.url)}" rel="noopener nofollow">${esc(i.title)}</a></li>`).join('')}</ul>` : ''}
       ${skipped.length ? `<h3 class="h3" style="margin-top:22px">${esc(t.evidenceSkipped)}</h3><ul class="ev-list ev-list--quiet">${skipped.slice(0, 40).map((i) => `<li><a class="ev-src" href="${attr(i.url)}" rel="noopener nofollow">${esc(i.title)}</a><span class="muted"> — ${esc(i.journal || i.row || '')}${i.date ? ' · ' + esc(String(i.date).slice(0, 10)) : ''}</span></li>`).join('')}</ul>` : ''}
       ${(sw.gaps || []).length ? `<p class="notice" style="margin-top:18px">${esc(t.evidenceGaps)}: ${sw.gaps.map((g) => esc(g.row)).join(', ')}</p>` : ''}
     </section>`;
@@ -602,6 +625,7 @@ function build() {
   // chrome pages exist for every locale that has at least one article (plus en)
   for (const lang of liveLangs) {
     const alts = liveLangs.map((l) => ({ lang: l, url: homeUrl(l) }));
+    write(prefix(lang) + '/404', notFoundPage(lang));
     write(homeUrl(lang), homePage(lang, clusters, alts)); push(lang, homeUrl(lang), BUILD_DATE);
     write(aboutUrl(lang), aboutPage(lang, liveLangs.map((l) => ({ lang: l, url: aboutUrl(l) })))); push(lang, aboutUrl(lang), BUILD_DATE);
     write(evidenceUrl(lang), evidencePage(lang, clusters, liveLangs.map((l) => ({ lang: l, url: evidenceUrl(l) })))); push(lang, evidenceUrl(lang), BUILD_DATE);
@@ -641,7 +665,8 @@ function build() {
     mkdirSync(dirname(p), { recursive: true }); writeFileSync(p, lines.join('\n'));
   }
   // Cloudflare Pages headers / redirects
-  writeFileSync(join(DIST, '_headers'), `/*\n  X-Content-Type-Options: nosniff\n  X-Frame-Options: SAMEORIGIN\n  Referrer-Policy: strict-origin-when-cross-origin\n  Permissions-Policy: geolocation=(), microphone=(), camera=()\n\n/media/baseline-diversity/*\n  Content-Type: audio/mp4\n  Cache-Control: public, max-age=3600, must-revalidate\n\n/assets/img/*\n  Cache-Control: public, max-age=31536000, immutable\n\n/assets/flags/*\n  Cache-Control: public, max-age=31536000, immutable\n\n/assets/css/*\n  Cache-Control: public, max-age=0, must-revalidate\n`);
+  const audioHeaders = ['en', 'ru'].map(lang => `/media/baseline-diversity/${lang}.mp4\n  Content-Type: audio/mp4\n  Cache-Control: public, max-age=3600, must-revalidate`).join('\n\n');
+  writeFileSync(join(DIST, '_headers'), `/*\n  X-Content-Type-Options: nosniff\n  X-Frame-Options: SAMEORIGIN\n  Referrer-Policy: strict-origin-when-cross-origin\n  Permissions-Policy: geolocation=(), microphone=(), camera=()\n\n${audioHeaders}\n\n/assets/img/*\n  Cache-Control: public, max-age=31536000, immutable\n\n/assets/flags/*\n  Cache-Control: public, max-age=31536000, immutable\n\n/assets/css/*\n  Cache-Control: public, max-age=0, must-revalidate\n`);
   /* the product site's own pages, moved to formulas. on 2026-09-03 — never a path the portal serves */
   const BRAND_PATHS = ['products', 'quiz', 'science', 'journal', 'standard', 'strains', 'akkermagic', 'akkermansia', 'glp1', 'faq', 'terms', 'privacy'];
   const brandRedirects = BRAND_PATHS.flatMap((x) => [

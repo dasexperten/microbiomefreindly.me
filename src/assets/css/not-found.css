@@ -1,0 +1,13 @@
+.not-found { max-width: 52rem; padding-block: clamp(24px, 7vh, 80px); }
+.not-found img { margin-block-end: clamp(40px, 8vh, 88px); }
+.not-found h1 { overflow-wrap: anywhere; }
+.not-found nav { display: flex; flex-wrap: wrap; gap: 8px 24px; }
+.not-found nav a {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  color: var(--teal);
+  text-decoration: underline;
+  text-underline-offset: .18em;
+}
+.not-found a:focus-visible { outline: 2px solid var(--navy); outline-offset: 4px; }

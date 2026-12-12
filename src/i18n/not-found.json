@@ -1,0 +1,20 @@
+{
+  "en": ["Page not found", "Check the address or use one of the links below."],
+  "es": ["Página no encontrada", "Comprueba la dirección o utiliza uno de los enlaces de abajo."],
+  "vi": ["Không tìm thấy trang", "Hãy kiểm tra địa chỉ hoặc chọn một trong các liên kết bên dưới."],
+  "ru": ["Страница не найдена", "Проверьте адрес или воспользуйтесь одной из ссылок ниже."],
+  "de": ["Seite nicht gefunden", "Prüfen Sie die Adresse oder folgen Sie einem der Links unten."],
+  "pt-BR": ["Página não encontrada", "Confira o endereço ou use um dos links abaixo."],
+  "ar": ["لم يتم العثور على الصفحة", "تحقّق من العنوان أو استخدم أحد الرابطين أدناه."],
+  "uk": ["Сторінку не знайдено", "Перевірте адресу або перейдіть за одним із посилань нижче."],
+  "pl": ["Nie znaleziono strony", "Sprawdź adres lub skorzystaj z jednego z poniższych linków."],
+  "tl": ["Hindi mahanap ang pahina", "Tingnan kung tama ang address o pumili ng link sa ibaba."],
+  "ms": ["Halaman tidak ditemukan", "Semak alamat atau gunakan salah satu pautan di bawah."],
+  "fr": ["Page introuvable", "Vérifiez l’adresse ou suivez l’un des liens ci-dessous."],
+  "ro": ["Pagina nu a fost găsită", "Verifică adresa sau folosește unul dintre linkurile de mai jos."],
+  "th": ["ไม่พบหน้านี้", "ตรวจสอบที่อยู่หรือเลือกหนึ่งในลิงก์ด้านล่าง"],
+  "tr": ["Sayfa bulunamadı", "Adresi kontrol edin veya aşağıdaki bağlantılardan birini kullanın."],
+  "zh-Hans": ["找不到页面", "请检查网址，或使用下方的链接。"],
+  "ja": ["ページが見つかりません", "アドレスを確認するか、下のリンクからお進みください。"],
+  "ko": ["페이지를 찾을 수 없습니다", "주소를 확인하거나 아래 링크를 이용해 주세요."]
+}
