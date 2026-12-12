@@ -78,3 +78,50 @@ Cảnh bánh mì trong lò được trích và biên tập từ «Close-up Foota
 ## Production photographs
 
 Nutrition, Food Safety & Health. Both photographs are dedicated to the public domain under CC0. The films use crops of [the sliced loaf](https://commons.wikimedia.org/wiki/File:Sliced_loaf_of_sourdough_bread.jpg) and [the loaf on a cooling rack](https://commons.wikimedia.org/wiki/File:Sourdough_bread_on_cooling_rack.jpg).
+
+## YouTube chapters
+
+Use the chapter list for the language of the description. The Spanish and Vietnamese lists follow the English soundtrack.
+
+### [English](https://microbiomefriendly.me/watch/sourdough)
+
+```text
+00:00 What the holes in a loaf reveal
+00:16 How yeasts and bacteria raise the dough
+00:30 Where the sour flavor comes from
+00:52 What happens in the oven
+01:04 Why the bread still counts as fermented
+01:20 Are live cultures left in the slice?
+```
+
+### [Русский](https://microbiomefriendly.me/ru/watch/sourdough)
+
+```text
+00:00 О чём говорят поры в мякише
+00:14 Как дрожжи и бактерии поднимают тесто
+00:26 Откуда берётся кислинка
+00:44 Почему хлеб остаётся ферментированным после выпечки
+01:07 Остались ли в хлебе живые культуры?
+```
+
+### [Español](https://microbiomefriendly.me/es/watch/sourdough)
+
+```text
+00:00 Qué revelan los huecos de la miga
+00:16 Cómo hacen subir la masa las levaduras y las bacterias
+00:30 De dónde viene el sabor ácido
+00:52 Qué ocurre en el horno
+01:04 Por qué el pan sigue siendo un alimento fermentado
+01:20 ¿Quedan cultivos vivos en la rebanada?
+```
+
+### [Tiếng Việt](https://microbiomefriendly.me/vi/watch/sourdough)
+
+```text
+00:00 Những lỗ nhỏ trong ruột bánh cho biết gì?
+00:16 Nấm men và vi khuẩn giúp bột nở thế nào?
+00:30 Vị chua đến từ đâu?
+00:52 Điều gì xảy ra trong lò nướng?
+01:04 Vì sao bánh mì vẫn là thực phẩm lên men?
+01:20 Trong lát bánh còn vi sinh vật sống không?
+```

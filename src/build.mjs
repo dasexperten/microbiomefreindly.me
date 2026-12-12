@@ -24,6 +24,13 @@ import { load as parseHtml } from 'cheerio/slim';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const CONTENT = join(ROOT, 'content');
+const CHAPTERS = JSON.parse(readFileSync(join(ROOT, 'src/film-chapters.json'), 'utf8'));
+const CHAPTER_LABEL = {
+  en: ['Film chapters', 'Watch by chapter'], ru: ['Главы фильма', 'Смотреть по главам'],
+  es: ['Capítulos de la película', 'Ver por capítulos'], vi: ['Các chương của phim', 'Xem theo chương'],
+};
+const CHAPTER_SCRIPT = '/assets/js/film-chapters.js';
+const CHAPTER_VERSION = createHash('sha256').update(readFileSync(join(ROOT, 'src', CHAPTER_SCRIPT))).digest('hex').slice(0, 12);
 const WATCH_COPY = JSON.parse(readFileSync(join(ROOT, 'src/watch-copy.json'), 'utf8'));
 const DIST = join(ROOT, 'dist');
 const ORIGIN = process.env.PORTAL_ORIGIN || 'https://microbiomefriendly.me';
@@ -424,7 +431,12 @@ function articlePage(lang, c, doc, alternates, clusters) {
   const audio = articleAudio(lang, c, doc, url);
   const rendered = renderBody(doc.body, sources, lang, figs);
   const cfuFilm = ['en', 'ru', 'es', 'vi'].includes(lang) && ARTICLE_AUDIO.get(`${c.type}/${c.slug}`) === 'cfu';
-  const body = cfuFilm ? insertCfuFilm(rendered, lang, fm.title) : rendered;
+  let body = cfuFilm ? insertCfuFilm(rendered, lang, fm.title) : rendered;
+  const watchFilm = WATCH_ARTICLES[`${c.type}/${c.slug}`];
+  if (WATCH_COPY[watchFilm]?.[lang]) {
+    body = body.replace(/(<figure class="article-film" id="film">[\s\S]*?)(<\/figcaption>)/,
+      `$1<br><a class="film-channel" href="${watchUrl(lang, watchFilm)}#chapters">${CHAPTER_LABEL[lang][1]}</a>$2`);
+  }
   const facts = (fm.keyFacts || []).length
     ? `<section class="facts"><h2>${esc(t.keyFacts)}</h2><ul>${fm.keyFacts.map((k) => `<li>${nbspNumbers(esc(k.fact))}${k.source ? `<sup><a href="#${k.source}">${sources.findIndex((s) => s.id === k.source) + 1}</a></sup>` : ''}</li>`).join('')}</ul></section>` : '';
   const faq = (fm.faq || []).length
@@ -506,6 +518,16 @@ function watchPage(lang, film, articleHtml, articleUrl) {
   const url = watchUrl(lang, film);
   const video = { ...article.video, '@context': 'https://schema.org', '@id': abs(url) + '#film',
     mainEntityOfPage: abs(url), name: title, description };
+  const entries = CHAPTERS[film][lang];
+  const duration = Number(video.duration.slice(2, -1));
+  if (!entries.length || entries[0][0] !== 0) throw new Error(`Missing opening chapter: ${url}`);
+  video.hasPart = entries.map(([startOffset, name], i) => {
+    const endOffset = entries[i + 1]?.[0] ?? duration;
+    if (!Number.isInteger(startOffset) || startOffset < 0 || startOffset >= endOffset || endOffset > duration || !name?.trim())
+      throw new Error(`Invalid chapter at ${startOffset}: ${url}`);
+    return { '@type': 'Clip', name, startOffset, endOffset, url: abs(url) + '?t=' + startOffset };
+  });
+  const chapterLinks = video.hasPart.map(clip => `<li><a href="${url}?t=${clip.startOffset}" data-start="${clip.startOffset}"><time datetime="PT${clip.startOffset}S">${mediaClock(clip.startOffset)}</time> ${esc(clip.name)}</a></li>`);
   const note = { en: 'English audio · Captions available', ru: 'Русская озвучка · Доступны субтитры',
     es: 'Audio en inglés · Subtítulos en español', vi: 'Thuyết minh tiếng Anh · Phụ đề tiếng Việt' }[lang];
   const label = { en: 'Read the article', ru: 'Читать статью', es: 'Leer el artículo', vi: 'Đọc bài viết' }[lang];
@@ -525,6 +547,9 @@ function watchPage(lang, film, articleHtml, articleUrl) {
   const bodyHtml = `<section class="article"><div class="wrap wrap--narrow"><div class="prose">
     <h1 class="h2" id="watch-title">${esc(title)}</h1>
     <figure class="article-film" id="film">${$.html(player)}<figcaption>${clock} · ${note}</figcaption></figure>
+    <details class="film-chapters" id="chapters"><summary>${CHAPTER_LABEL[lang][0]}</summary>
+    <ol>${chapterLinks.join('')}</ol></details>
+    <script type="module" src="${CHAPTER_SCRIPT}?v=${CHAPTER_VERSION}"></script>
     <p>${esc(description)}</p>${$.html(transcript)}
     <p><a href="${articleUrl}">${label} · ${esc($('h1').text())}</a></p>
     <p><a href="${CHANNEL_URL}">${HOME_MEDIA[lang].subscribe}</a></p>

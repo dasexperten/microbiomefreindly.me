@@ -242,6 +242,20 @@ if (existsSync(join(DIST, 'build-manifest.json'))) {
       const sourceVideo = articlePage('script[type="application/ld+json"]').toArray()
         .map(el => JSON.parse(articlePage(el).text())).find(obj => obj.video).video;
       const player = $('main video');
+      const chapters = JSON.parse(readFileSync(join(ROOT, 'src/film-chapters.json'), 'utf8'))[slug][lang];
+      const links = $('#chapters li a');
+      const articleLink = articlePage('#film figcaption a').filter((_, el) => articlePage(el).attr('href') === new URL(canon).pathname + '#chapters');
+      if (articleLink.length !== 1 || !$('#chapters > summary').text() || links.length !== chapters.length || v.hasPart?.length !== chapters.length)
+        fail(rel, 'missing article link, chapters or Clip metadata');
+      for (const [i, [start, name]] of chapters.entries()) {
+        const link = links.eq(i);
+        const clip = v.hasPart?.[i];
+        const end = chapters[i + 1]?.[0] ?? Number(v.duration.slice(2, -1));
+        if (!link.text().endsWith(' ' + name) || link.attr('data-start') !== String(start)
+            || new URL(link.attr('href'), canon).href !== canon + '?t=' + start
+            || clip?.['@type'] !== 'Clip' || clip.name !== name || clip.startOffset !== start || clip.endOffset !== end
+            || clip.url !== canon + '?t=' + start) fail(rel, 'incorrect chapter ' + i);
+      }
       const expectedPmids = slug === 'sourdough' ? ['33398112'] : ['20145608', '18813028'];
       const sourceRows = $('main .sources li');
       if (sourceRows.length !== expectedPmids.length || expectedPmids.some(pmid =>
