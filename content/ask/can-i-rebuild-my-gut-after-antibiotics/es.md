@@ -1,6 +1,6 @@
 ---
 title: "Restaurar la flora intestinal: sí, pero no del todo"
-meta: "Doce hombres sanos, tres antibióticos de último recurso, seis meses de muestras: la comunidad volvió casi a su punto de partida en 1,5 meses. Nueve especies no."
+meta: "A las seis semanas, la microbiota de 12 hombres se parecía a la inicial. A los seis meses aún no se detectaban nueve especies en la mayoría de ellos."
 kicker: "Magnus responde"
 type: ask
 topic: gut

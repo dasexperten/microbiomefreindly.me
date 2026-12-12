@@ -1,6 +1,6 @@
 ---
 title: "Ile trwa odbudowa flory bakteryjnej jelit? Półtora miesiąca"
-meta: "Ile trwa odbudowa flory bakteryjnej jelit: dwunastu mężczyzn, trzy antybiotyki, pół roku próbek — skład wrócił w 1,5 miesiąca. Dziewięciu gatunków nie."
+meta: "Po sześciu tygodniach skład mikrobioty jelitowej 12 mężczyzn był bliski wyjściowemu. Po pół roku u większości z nich nadal nie wykrywano dziewięciu gatunków."
 kicker: "Magnus odpowiada"
 type: ask
 topic: gut

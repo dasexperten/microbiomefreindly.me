@@ -1,6 +1,6 @@
 ---
 title: "Combien de temps pour reconstituer la flore intestinale"
-meta: "Douze hommes, trois antibiotiques de dernier recours, six mois de prélèvements : la flore intestinale revient en 1,5 mois. Neuf espèces, non."
+meta: "Chez 12 hommes, le microbiote se rapprochait de son état initial en six semaines. À six mois, neuf espèces restaient indétectables chez la plupart d’entre eux."
 kicker: "Magnus répond"
 type: ask
 topic: gut

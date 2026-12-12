@@ -1,6 +1,6 @@
 ---
 title: "Antibiyotik sonrası bağırsak florası nasıl düzelir?"
-meta: "Antibiyotik sonrası bağırsak florası nasıl düzelir? On iki sağlıklı erkek, üç antibiyotik, altı ay örnek: topluluk 1,5 ayda yaklaştı, dokuz tür gelmedi."
+meta: "12 erkeğin bağırsak mikrobiyotası altı haftada başlangıçtaki bileşimine yaklaştı. Altı ay sonra katılımcıların çoğunda dokuz tür hâlâ saptanamadı."
 kicker: "Magnus yanıtlıyor"
 type: ask
 topic: gut

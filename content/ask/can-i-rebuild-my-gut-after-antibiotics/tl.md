@@ -1,6 +1,6 @@
 ---
 title: "Ang effect ng antibiotics sa gut: oo, pero hindi lahat"
-meta: "Ang effect ng antibiotics sa gut: 12 malusog na lalaki, tatlong antibiotics, anim na buwang sampol — bumalik ang komunidad sa 1.5 buwan. Hindi ang siyam."
+meta: "Pagkalipas ng anim na linggo, halos katulad na ng dati ang mga bakterya sa bituka ng 12 lalaki. Sa ikaanim na buwan, siyam na uri pa rin ang di nakita sa karamihan."
 kicker: "Sumasagot si Magnus"
 type: ask
 topic: gut

@@ -1,6 +1,6 @@
 ---
 title: "Dá para repor a flora intestinal depois do antibiótico?"
-meta: "Dá para repor a flora intestinal? Doze homens, três antibióticos, seis meses de amostras: a comunidade voltou perto do início em 1,5 mês. Nove espécies, não."
+meta: "Em seis semanas, a microbiota de 12 homens se aproximou da composição inicial. Aos seis meses, nove espécies ainda não eram detectadas na maioria deles."
 kicker: "Magnus responde"
 type: ask
 topic: gut

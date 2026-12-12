@@ -1,6 +1,6 @@
 ---
 title: "Cara pulihkan usus selepas antibiotik, dan apa yang tidak"
-meta: "Cara pulihkan usus selepas antibiotik: dua belas lelaki sihat, enam bulan sampel — komuniti pulih hampir ke garis dasar dalam 1.5 bulan. Sembilan spesies tidak."
+meta: "Selepas enam minggu, komposisi bakteria usus 12 lelaki menghampiri keadaan asal. Selepas enam bulan, sembilan spesies masih tidak dikesan pada kebanyakan mereka."
 kicker: "Magnus menjawab"
 type: ask
 topic: gut

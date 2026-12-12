@@ -1,6 +1,6 @@
 ---
 title: "Darmflora aufbauen nach Antibiotika: ja, aber nicht alles"
-meta: "Zwölf gesunde Männer, drei Reserveantibiotika, sechs Monate Proben: Die Gemeinschaft war nach 1,5 Monaten fast wieder am Ausgangspunkt. Neun Arten nicht."
+meta: "Bei 12 Männern ähnelte die Darmflora nach sechs Wochen wieder dem Ausgangsbefund. Nach sechs Monaten waren neun Arten bei den meisten weiter nicht nachweisbar."
 kicker: "Magnus antwortet"
 type: ask
 topic: gut

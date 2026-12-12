@@ -1,6 +1,6 @@
 ---
 title: "Uống kháng sinh nhiều bị gì: ruột bạn có trở lại không"
-meta: "Uống kháng sinh nhiều bị gì? Mười hai người, sáu tháng lấy mẫu: quần thể trở lại gần mức nền sau 1,5 tháng. Chín loài thì không trở lại."
+meta: "Sau sáu tuần, hệ vi khuẩn đường ruột của 12 nam giới gần giống lúc đầu. Sau sáu tháng, vẫn chưa phát hiện lại chín loài ở phần lớn người tham gia."
 kicker: "Magnus trả lời"
 type: ask
 topic: gut

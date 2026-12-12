@@ -1,6 +1,6 @@
 ---
 title: "În cât timp se reface flora intestinală după antibiotice"
-meta: "În cât timp se reface flora intestinală după antibiotice: la doisprezece bărbați, aproape la start în 1,5 luni — dar nouă specii lipseau la 180 de zile."
+meta: "După șase săptămâni, microbiota celor 12 bărbați semăna cu cea inițială. După șase luni, nouă specii erau încă nedetectabile la majoritatea participanților."
 kicker: "Magnus răspunde"
 type: ask
 topic: gut
