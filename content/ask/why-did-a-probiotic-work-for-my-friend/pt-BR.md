@@ -143,6 +143,6 @@ Quatro coisas, e nenhuma delas precisa de laboratório.
 
 Em qual metade você está. O ensaio de 2026 cortou os grupos usando um composto de cinco índices de diversidade, ordenados dentro de cada braço de tratamento e divididos na mediana daquele braço [s1] — uma fronteira que nenhum exame de fezes de consumidor reproduz. E não posso te dizer que algum produto de prateleira vai fazer por você o que uma *L. plantarum* morta fez por duas dúzias de adultos na Coreia.
 
-O que eu posso te dizer é que um resultado nulo no grupo inteiro — nada separando quem tomou de quem não tomou — pode esconder uma minoria que de fato respondeu, e que um relato entusiasmado pode esconder uma maioria que não sentiu nada. A sua amiga é um ponto de dado. Você também. Nenhuma das duas está mentindo.
+O resultado em um dos subgrupos levanta uma questão para um novo estudo. Os relatos de duas pessoas não bastam para saber quem se beneficiou da preparação ou por quê. [s1]
 
 — Magnus

@@ -143,6 +143,6 @@ Apat na bagay, at wala sa kanilang nangangailangan ng laboratoryo.
 
 Kung nasaang kalahati ka. Hinati ng pagsubok noong 2026 ang mga grupo nito gamit ang halo ng limang diversity index, iniranggo sa loob ng bawat braso ng paggamot at hinati sa median ng brasong iyon [s1] — hangganang walang komersiyal na stool test ang nakakagaya. At hindi ko masasabi sa iyo na may produkto sa istante na gagawin sa iyo ang ginawa ng patay na *L. plantarum* sa dalawang dosenang adulto sa Korea.
 
-Ang masasabi ko ay ito: ang walang resultang lumalabas sa buong grupo — walang anumang naghihiwalay sa mga uminom nito at sa mga hindi — ay puwedeng magtago ng minoryang tunay na tumugon, at ang makinang na kuwento ay puwedeng magtago ng mayoryang walang naramdaman. Isang punto ng datos ang kaibigan mo. Ganoon din ikaw. Wala sa inyong dalawa ang nagsisinungaling.
+Ang resulta sa isang mas maliit na grupo ay nagbubukas ng tanong na dapat suriin sa panibagong pag-aaral. Hindi sapat ang karanasan ng dalawang tao para malaman kung sino ang natulungan ng preparasyon o kung bakit. [s1]
 
 — Magnus

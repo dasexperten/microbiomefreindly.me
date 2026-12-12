@@ -143,6 +143,6 @@ Empat perkara, dan tiada satu pun memerlukan makmal.
 
 Anda berada di separuh yang mana. Kajian 2026 itu memotong kumpulannya menggunakan gabungan lima indeks kepelbagaian, disusun dalam setiap lengan rawatan dan dibelah pada median lengan itu [s1] — satu sempadan yang tiada ujian najis komersial dapat menghasilkan semula. Dan saya tidak boleh beritahu anda bahawa mana-mana produk di rak akan melakukan untuk anda apa yang dilakukan oleh *L. plantarum* yang sudah mati kepada dua dozen orang dewasa di Korea.
 
-Apa yang saya boleh beritahu anda ialah hasil nol merentasi satu kumpulan penuh — tiada apa-apa langsung memisahkan orang yang mengambilnya daripada orang yang tidak — boleh menyembunyikan segelintir yang benar-benar memberi respons, dan satu cerita yang bersinar boleh menyembunyikan majoriti yang tidak merasa apa-apa. Kawan anda satu titik data. Begitu juga anda. Tiada seorang pun daripada anda berdusta.
+Dapatan dalam satu subkumpulan menimbulkan persoalan untuk dikaji dalam percubaan baharu. Pengalaman dua orang sahaja tidak cukup untuk menentukan siapa yang mendapat manfaat daripada sediaan itu atau sebabnya. [s1]
 
 — Magnus

@@ -143,6 +143,6 @@ Cuatro cosas, y ninguna necesita laboratorio.
 
 En qué mitad estás. El ensayo de 2026 cortó sus grupos con un compuesto de cinco índices de diversidad, ordenados dentro de cada brazo de tratamiento y partidos por la mediana de ese brazo [s1], una frontera que ninguna prueba de heces comercial reproduce. Y no puedo decirte que ningún producto de un estante vaya a hacer por ti lo que un *L. plantarum* muerto hizo por un par de decenas de adultos en Corea.
 
-Lo que sí puedo decirte es que un resultado nulo en un grupo entero —nada en absoluto que separe a quienes lo tomaron de quienes no— puede esconder a una minoría que sí respondió, y que una anécdota entusiasta puede esconder a una mayoría que no sintió nada. Tu amiga es un dato. Tú también. Ninguna de las dos miente.
+El resultado en uno de los subgrupos plantea una pregunta para un nuevo ensayo. Las experiencias de dos personas no bastan para saber a quién le ayudó el preparado ni por qué. [s1]
 
 — Magnus

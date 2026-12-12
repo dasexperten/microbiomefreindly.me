@@ -143,6 +143,6 @@ Dört şey ve hiçbiri laboratuvar gerektirmiyor.
 
 Hangi yarıda olduğunuzu. 2026 çalışması gruplarını beş çeşitlilik göstergesinden oluşan bir bileşikle, her tedavi kolu içinde sıralayıp o kolun ortancasından bölerek ayırdı [s1] — hiçbir ticari dışkı testinin yeniden üretemeyeceği bir sınır. Ve raftaki herhangi bir ürünün, ölü bir *L. plantarum*'un Kore'de yirmi küsur yetişkine yaptığını size de yapacağını söyleyemem.
 
-Söyleyebileceğim şu: bir grubun tamamında hiçbir şey çıkmaması — alanlarla almayanlar arasında hiçbir farkın olmaması — gerçekten yanıt vermiş bir azınlığı gizleyebilir; parlak bir anlatı da hiçbir şey hissetmemiş bir çoğunluğu gizleyebilir. Arkadaşınız bir veri noktası. Siz de öyle. İkiniz de yalan söylemiyorsunuz.
+Bir alt grupta gözlenen sonuç, yeni bir çalışmada sınanacak bir soruyu gündeme getiriyor. İki kişinin deneyimi, bu ürünün kime neden yarar sağladığını belirlemeye yetmez. [s1]
 
 — Magnus

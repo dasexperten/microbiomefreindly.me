@@ -138,6 +138,6 @@ Four things, and none of them need a laboratory.
 
 Which half you are in. The 2026 trial cut its groups using a composite of five diversity indices, ranked within each treatment arm and split at that arm's median [s1] — a boundary no consumer stool test reproduces. And I cannot tell you that any product on a shelf will do for you what a dead *L. plantarum* did for two dozen adults in Korea.
 
-What I can tell you is that a null result across a whole group — nothing at all separating the people who took it from the people who did not — can hide a minority who genuinely responded, and a glowing anecdote can hide a majority who felt nothing. Your friend is one data point. So are you. Neither of you is lying.
+The subgroup finding raises a question for a new trial. Two people’s experiences alone cannot tell us who benefited from the preparation or why. [s1]
 
 — Magnus
