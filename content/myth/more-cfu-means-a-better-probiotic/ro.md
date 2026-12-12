@@ -1,6 +1,6 @@
 ---
-title: "Probiotice bune: mai multe UFC nu înseamnă mai bine"
-meta: "Probiotice bune nu înseamnă UFC multe: un număr mai mare de bacterii vii pe doză vinde, dar dublarea a ajutat o dată, iar de 100× mai mult, nimic."
+title: "Un probiotic cu mai multe UFC este mai eficient?"
+meta: "Un studiu a urmărit câți adulți au făcut diaree. Altul a măsurat cât a durat diareea la copii."
 kicker: "Verificăm mitul"
 type: myth
 topic: gut
@@ -15,11 +15,11 @@ seo:
   pulled: "2026-09-17"
 author: magnus-larsen
 voice: greger
-answer: "Parțial adevărat. Doza contează, dar doar pentru o tulpină și un rezultat anume. Într-un studiu, 100 de miliarde de UFC au bătut 50 de miliarde la diareea asociată antibioticelor; în altul, un salt de o sută de ori la același organism n-a schimbat nimic la copii cu diaree acută. Numărul de pe etichetă spune cantitatea, nu dovada."
+answer: "La adulții care au primit doza mai mare dintr-un amestec de două tulpini, diareea a apărut mai rar. La copiii care aveau deja diaree, cercetătorii nu au constatat o diferență semnificativă statistic între dozele unui alt preparat."
 keyFacts:
   - fact: "Într-un studiu randomizat, dublu-orb, de stabilire a dozei, pe 255 de pacienți internați, două capsule pe zi dintr-un amestec de Lactobacillus acidophilus CL1285 și Lactobacillus casei LBC80R (100 de miliarde de unități formatoare de colonii, UFC) au coborât diareea asociată antibioticelor la 15,5 %, față de 28,2 % la o capsulă (50 de miliarde de UFC) și 44,1 % la placebo."
     source: s2
-  - fact: "La 559 de copii indieni cu diaree apoasă acută, Lactobacillus rhamnosus GG la 10¹⁰ UFC și la 10¹² UFC au bătut amândouă rehidratarea orală singură — și nu s-au deosebit între ele."
+  - fact: "Toți cei 559 de copii au primit soluție de rehidratare orală. Două grupuri au primit și LGG de două ori pe zi, câte 10¹⁰ sau 10¹² UFC la fiecare administrare. În ambele grupuri, diareea a durat mai puțin decât în grupul care a primit doar soluția."
     source: s3
   - fact: "La 75 de oameni cu colită ulcerativă ușoară până la moderată, care au primit Lactobacillus rhamnosus GG ca singur tratament timp de o lună, la 1,2 × 10¹⁰ UFC pe zi sau la dublul acestei cantități, nu a apărut nicio diferență de eficacitate sau de siguranță între cele două doze."
     source: s4
@@ -31,9 +31,9 @@ keyFacts:
     source: s1
 faq:
   - q: "Deci merită vreodată să plătesc pentru un număr mai mare de UFC?"
-    a: "Uneori, și doar când un studiu pe acea tulpină o spune. Exemplul cel mai limpede este un amestec de spital la care dublarea dozei zilnice de la 50 de miliarde la 100 de miliarde de UFC a înjumătățit aproximativ diareea asociată antibioticelor și a tăiat diareea asociată cu Clostridioides difficile de la 9,4 % la 1,2 % [s2]. Acesta este un amestec, un context, un rezultat. Este o dovadă despre acel produs, nu o regulă despre raft."
-  - q: "De ce n-ar face nimic o doză de o sută de ori mai mare?"
-    a: "Pentru că pasul limitant nu este de obicei câte celule înghiți. Este câte supraviețuiesc stomacului și bilei — toleranța la condiții gastrointestinale simulate diferă de la o tulpină la alta [s7] —, dacă tulpina are vreun mecanism pentru rezultatul care te interesează și dacă propria ta comunitate de acasă o lasă să se așeze. Odată ce au ajuns destule celule cât să declanșeze efectul, cele în plus nu mai au ce să declanșeze — exact ce a găsit un studiu pe 559 de copii, când 10¹⁰ UFC și 10¹² UFC din același organism nu au arătat nicio diferență semnificativă la niciun rezultat măsurat [s3]."
+    a: "Uneori, și doar când un studiu pe acea tulpină o spune. Exemplul cel mai limpede este un amestec de spital la care dublarea dozei zilnice de la 50 de miliarde la 100 de miliarde de UFC a înjumătățit aproximativ diareea asociată antibioticelor și a tăiat diareea asociată cu Clostridioides difficile de la 9,4 % la 1,2 % [s2]. Este o dovadă despre acel produs, nu o regulă despre raft."
+  - q: "Ce a arătat o doză de o sută de ori mai mare?"
+    a: "Diferența dintre doze nu a fost semnificativă statistic. Rezultatul nu demonstrează echivalența dozelor și nu explică mecanismul. [s3]"
   - q: "Un produs cu mai multe tulpini e mai bun decât unul cu mai puține?"
     a: "Nu ca regulă. O sinteză a 65 de studii randomizate, pe 10.863 de oameni și opt indicații, a comparat tulpini unice cu amestecuri care conțineau aceeași tulpină, iar în cele mai multe cazuri cele două au fost echivalente [s6]. Acolo unde au diferit, a fost în ambele direcții: Lactobacillus rhamnosus GG singur a fost mai protector împotriva enterocolitei necrozante decât două amestecuri care îl conțineau și ele, în timp ce GG împreună cu Bifidobacterium lactis Bb12 a bătut GG singur la eradicarea lui Helicobacter pylori. Numărul de tulpini, ca și numărul de celule, este o specificație — nu un rezultat."
   - q: "Numărul de UFC de pe cutie înseamnă UFC-urile pe care le înghit?"
@@ -87,11 +87,7 @@ images:
   cardAlt: "Mai multe UFC înseamnă mai bine? — un bărbat cu mâinile goale la raionul de legume, târziu dimineața"
   og: "/assets/img/mbf/myth/more-cfu-means-a-better-probiotic/more-cfu-means-a-better-probiotic-og-ro.jpg"
   preview: "/assets/img/mbf/myth/more-cfu-means-a-better-probiotic/more-cfu-means-a-better-probiotic-preview.webp"
-  previewAlt: "Ilustrație: un grup mic de bacterii în formă de bastonaș, lângă o mulțime de o sută de ori mai mare din aceleași bastonașe, pe mucus neted"
-  plate: "/assets/img/mbf/myth/more-cfu-means-a-better-probiotic/more-cfu-means-a-better-probiotic-plate-ro.webp"
-  plateLines: "Întâi — dublarea dozei a ajutat o dată · Apoi — aceeași tulpină, mult mai multă · Rezultat — de 100 de ori mai mult n-a schimbat nimic"
-  hero: "/assets/img/mbf/myth/more-cfu-means-a-better-probiotic/more-cfu-means-a-better-probiotic-hero.webp"
-  heroAlt: "Ilustrație: bacterii probiotice în formă de bastonaș pe mucusul intestinal; un grup dublat lasă mucoasa mai liniștită, dar o mulțime de o sută de ori mai mare nu schimbă nimic"
+  previewAlt: "Ilustrație cu două grupuri de bacterii în formă de bastonaș."
 referral:
   product: ""
   mayaLog: ""
@@ -104,27 +100,23 @@ gates:
 status: published
 ---
 
-Treci prin orice raion de suplimente și treci printr-o cursă a înarmării. Fiecare cutie poartă un număr de UFC, el urcă de la un sezon la altul, este tipărit mai mare decât numele tulpinii de care aparține și este singurul lucru de pe cutie pe care un cumpărător îl poate compara fără o diplomă în biologie. Exact de aceea ajunge să fie comparat — și exact de aceea induce în eroare.
-
-**Verdict: parțial adevărat.** Doza este reală și, în cel puțin un studiu bine făcut, mai mult din același organism chiar a dat un rezultat mai bun. Dar doza folositoare este o însușire a unei anumite tulpini îndreptate spre un anumit rezultat. În afara acestei perechi, o cifră UFC mai mare este o specificație, nu un beneficiu.
+Un studiu a urmărit câți adulți au făcut diaree. Altul a măsurat cât a durat diareea la copii. [s2] [s3]
 
 ## Unde mai mult chiar a fost mai bine
 
-Cel mai puternic argument pentru mit este un studiu randomizat, dublu-orb, controlat cu placebo, de stabilire a dozei, pe 255 de pacienți adulți internați care începeau antibiotice [s2]. Ambele brațe active au primit același amestec de *Lactobacillus acidophilus* CL1285 și *Lactobacillus casei* LBC80R; toată lumea a înghițit două capsule pe zi, iar singura variabilă era dacă organismele se aflau într-una dintre ele sau în amândouă. Fiecare capsulă activă conținea 50 de miliarde de UFC, deci brațul cu doză mare lua 100 de miliarde de UFC pe zi [s2]. Diareea asociată antibioticelor a apărut la 15,5 % din grupul cu 100 de miliarde, la 28,2 % din grupul cu 50 de miliarde și la 44,1 % din grupul placebo [s2]. Pentru diareea asociată cu *Clostridioides difficile*, distanța a fost și mai mare: 1,2 %, 9,4 % și 23,8 % [s2].
+Cel mai puternic argument pentru mit este un studiu randomizat, dublu-orb, controlat cu placebo, de stabilire a dozei, pe 255 de pacienți adulți internați care începeau antibiotice [s2]. Ambele brațe active au primit același amestec de *Lactobacillus acidophilus* CL1285 și *Lactobacillus casei* LBC80R. Toți luau două capsule pe zi. În funcție de grup, primeau două capsule cu probiotic, una cu probiotic și una cu placebo sau două cu placebo. Fiecare capsulă activă conținea 50 de miliarde de UFC, deci brațul cu doză mare lua 100 de miliarde de UFC pe zi [s2]. Diareea asociată antibioticelor a apărut la 15,5 % din grupul cu 100 de miliarde, la 28,2 % din grupul cu 50 de miliarde și la 44,1 % din grupul placebo [s2]. Pentru diareea asociată cu *Clostridioides difficile*, distanța a fost și mai mare: 1,2 %, 9,4 % și 23,8 % [s2].
 
 Aceasta este o relație doză–răspuns adevărată. Este și răspunsul la o singură întrebare — acest amestec, această pereche de doze, această complicație, în spital. Nimic din el nu dă voie la o lege generală despre probiotice.
 
-## Unde mai mult n-a schimbat nimic
+## Ce a arătat o doză de o sută de ori mai mare?
 
-Fă același experiment pe altă tulpină și alt rezultat și curba se aplatizează. La 559 de copii indieni internați cu diaree apoasă acută, trei brațe au comparat soluția de rehidratare orală singură cu rehidratarea plus *Lactobacillus rhamnosus* GG la 10¹⁰ UFC sau la 10¹² UFC de două ori pe zi [s3]. Amândouă brațele cu probiotic au scurtat diareea, au tăiat nevoia de perfuzii și au scurtat spitalizarea față de control. Între cele două doze — o diferență de o sută de ori — nu a existat absolut nicio diferență semnificativă [s3].
+Toți cei 559 de copii au primit soluție de rehidratare orală. Două grupuri au primit și *Lactobacillus rhamnosus* GG de două ori pe zi, câte 10¹⁰ sau 10¹² UFC la fiecare administrare. În ambele grupuri, diareea a durat mai puțin decât în grupul care a primit doar soluția. [s3]
 
-Aceeași curbă plată a apărut și în boala inflamatorie intestinală. Șaptezeci și cinci de oameni cu colită ulcerativă ușoară până la moderată au început un studiu randomizat deschis cu *Lactobacillus rhamnosus* GG ca singur tratament timp de o lună, la 1,2 × 10¹⁰ UFC pe zi sau la dublul acestei cantități [s4]. Ambele grupuri de doză s-au ameliorat semnificativ față de propria stare de plecare, iar nici eficacitatea, nici siguranța nu le-au despărțit una de alta [s4]. Nu a existat braț placebo, așa că ameliorarea aceea nu este o dovadă că probioticul a cauzat-o — dar comparația dintre cele două doze este miezul, iar dozele nu au diferit.
+Diferența dintre doze nu a fost semnificativă statistic. Rezultatul nu demonstrează echivalența dozelor și nu explică mecanismul. [s3]
 
-O sută de ori nu este o eroare de rotunjire. Când o sută de ori nu cumpără nimic, pasul limitant nu a fost niciodată numărul.
+Șaptezeci și cinci de oameni cu colită ulcerativă ușoară până la moderată au început un studiu randomizat deschis cu *Lactobacillus rhamnosus* GG ca singur tratament timp de o lună, la 1,2 × 10¹⁰ UFC pe zi sau la dublul acestei cantități [s4]. Ambele grupuri de doză s-au ameliorat semnificativ față de propria stare de plecare, iar nici eficacitatea, nici siguranța nu le-au despărțit una de alta [s4]. Nu a existat braț placebo, așa că ameliorarea aceea nu este o dovadă că probioticul a cauzat-o — dar comparația dintre cele două doze este miezul, iar dozele nu au diferit.
 
 ## De ce doza o dau tulpina și boala, nu numărul
-
-Celulele înghițite sunt rareori gâtuitura. Supraviețuirea prin acidul gastric și prin bilă este, iar toleranța la condiții gastrointestinale simulate diferă de la o tulpină la alta chiar și între produse vândute sub același nume de specie [s7]. La fel este și dacă tulpina poartă vreun mecanism pentru lucrul pe care îl vrei — o adezină, o bacteriocină, un semnal imunitar. La fel este și dacă propria ta comunitate de acasă lasă un nou-venit să se așeze. Odată ce au ajuns destule celule cât să tragă de manetă, celulele în plus nu mai au o a doua manetă de tras.
 
 De aceea literatura ajunge mereu la tulpină, nu la număr. O sinteză sistematică a 228 de studii randomizate a găsit că eficacitatea probioticelor este și specifică tulpinii, și specifică bolii: în interiorul unei singure specii, unele tulpini au prevenit limpede diareea asociată antibioticelor la adulți, în timp ce altele nu au arătat nimic, iar tulpini unice au variat puternic ca efect de la o boală la alta [s5]. Adunarea pe gen — felul în care adună un raft și cea mai mare parte a textelor de reclamă — îngroapă asta.
 

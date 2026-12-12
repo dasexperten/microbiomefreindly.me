@@ -1,4 +1,12 @@
-# Image brief — More CFU is better? Not when 100× changed nothing
+# CFU research update · December 12, 2026
+
+Retain the original question card and the illustrative groups of rods. Use the current localized article front matter for all public descriptions. The older diagram and hero below are retired across all editions. Do not reuse them.
+
+The [adult trial](https://pubmed.ncbi.nlm.nih.gov/20145608/) measured incidence during antibiotic treatment. The [pediatric trial](https://pubmed.ncbi.nlm.nih.gov/18813028/) compared two doses of LGG alongside oral rehydration. The difference between doses was statistically nonsignificant. Neither trial established a mechanism involving the intestinal lining. Any replacement illustration must keep the populations and outcomes separate.
+
+## Historical production record · superseded
+
+### Image brief — More CFU is better? Not when 100× changed nothing
 
 As of: 2026-09-04
 From: Magnus Larsen → Roberta (prompt) → Lisa (generation, Grok or Codex) → Marika (acceptance)

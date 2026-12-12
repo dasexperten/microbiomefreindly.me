@@ -1,6 +1,6 @@
 ---
-title: "En güçlü probiyotik mi? 100 kat hiçbir şey değiştirmedi"
-meta: "En güçlü probiyotik mi? Büyük KOB sayısı — doz başına daha çok canlı bakteri — probiyotik satar; denemeler katılmıyor: yüz kat hiçbir şey değiştirmedi."
+title: "Daha yüksek KOB sayısı probiyotiğin etkisini artırır mı?"
+meta: "Bir çalışmada kaç yetişkinin ishal olduğu, diğerinde ise çocuklarda ishalin ne kadar sürdüğü ölçüldü."
 kicker: "Mit kontrolü"
 type: myth
 topic: gut
@@ -15,11 +15,11 @@ seo:
   pulled: "2026-09-17"
 author: magnus-larsen
 voice: greger
-answer: "Kısmen doğru. Doz önemlidir, ama yalnızca tek bir suşun ve tek bir sonucun içinde. Bir çalışmada antibiyotiğe bağlı ishalde 100 milyar KOB, 50 milyarı yendi; bir başkasında aynı canlının yüz katına çıkması, akut ishali olan çocuklarda hiçbir şeyi değiştirmedi. Etiketteki sayı, kanıt hakkında değil, miktar hakkında bir iddiadır."
+answer: "İki suş içeren karışımı daha yüksek dozda alan yetişkinlerde ishal oranı daha düşüktü. İshali başlamış çocuklarda farklı bir ürünün iki dozu arasında istatistiksel olarak anlamlı bir fark saptanmadı."
 keyFacts:
   - fact: "Hastanede yatan 255 hastayla yapılan randomize çift kör doz aralığı çalışmasında, günde iki probiyotik kapsül biçiminde verilen Lactobacillus acidophilus CL1285 ve Lactobacillus casei LBC80R karışımı (100 milyar KOB) antibiyotiğe bağlı ishali %15,5'e indirdi; tek kapsülde (50 milyar KOB) bu oran %28,2, plaseboda %44,1'di."
     source: s2
-  - fact: "Akut sulu ishali olan 559 Hintli çocukta, 10¹⁰ KOB ve 10¹² KOB dozundaki Lactobacillus rhamnosus GG, tek başına ağızdan sıvı tedavisini yendi — ve birbirlerinden hiç farklı değildi."
+  - fact: "559 çocuğun tümüne ağızdan sıvı ve tuz kaybını gideren çözelti verildi. İki grup ayrıca günde iki kez, her seferinde 10¹⁰ veya 10¹² KOB LGG aldı. Her iki grupta da ishal yalnızca çözelti alan gruba göre daha kısa sürdü."
     source: s3
   - fact: "Hafif–orta ülseratif koliti olan ve bir ay boyunca tek tedavi olarak günde 1,2 × 10¹⁰ KOB ya da bunun iki katı Lactobacillus rhamnosus GG verilen 75 kişide, iki doz arasında etkinlik ya da güvenlik farkı görünmedi."
     source: s4
@@ -31,9 +31,9 @@ keyFacts:
     source: s1
 faq:
   - q: "Yani daha yüksek bir KOB sayısına para vermeye hiç değer mi?"
-    a: "Bazen ve yalnızca o suşun bir denemesi öyle diyorsa. En net örnek, günlük dozun 50 milyardan 100 milyar KOB'a çıkarılmasının antibiyotiğe bağlı ishali kabaca yarıya indirdiği ve Clostridioides difficile ile ilişkili ishali %9,4'ten %1,2'ye düşürdüğü hastane karışımıdır [s2]. Bu tek bir karışım, tek bir ortam, tek bir sonuçtur. O ürün hakkında bir kanıttır, raf hakkında bir kural değil."
-  - q: "Yüz kat büyük bir doz neden hiçbir şey yapmasın?"
-    a: "Çünkü sınırlayıcı adım genellikle kaç hücre yuttuğunuz değildir. Kaç hücrenin mideden ve safradan sağ çıktığıdır — yapay mide–bağırsak koşullarına dayanıklılık suştan suşa değişir [s7] — suşun önemsediğiniz sonuç için bir mekanizması olup olmadığıdır ve kendi yerleşik topluluğunuzun ona yerleşme izni verip vermediğidir. Etkiyi tetiklemeye yetecek kadar hücre vardığında, fazlasının tetikleyecek bir şeyi kalmaz — 559 çocukla yapılan bir denemede aynı canlının 10¹⁰ KOB ve 10¹² KOB dozlarının ölçülen hiçbir sonuçta anlamlı fark göstermemesinin nedeni de budur [s3]."
+    a: "Bazen ve yalnızca o suşun bir denemesi öyle diyorsa. En net örnek, günlük dozun 50 milyardan 100 milyar KOB'a çıkarılmasının antibiyotiğe bağlı ishali kabaca yarıya indirdiği ve Clostridioides difficile ile ilişkili ishali %9,4'ten %1,2'ye düşürdüğü hastane karışımıdır [s2]. O ürün hakkında bir kanıttır, raf hakkında bir kural değil."
+  - q: "Dozlar arasında yüz kat fark olunca ne gözlendi?"
+    a: "İki doz arasındaki fark istatistiksel olarak anlamlı değildi. Bu bulgu dozların eşdeğer olduğunu kanıtlamaz ve etki mekanizmasını açıklamaz. [s3]"
   - q: "Daha çok suş içeren bir ürün, az içerenden daha mı iyi?"
     a: "Kural olarak hayır. Sekiz endikasyonda 10.863 kişiyi kapsayan 65 randomize çalışmayı inceleyen bir derleme, tek suşları aynı suşu içeren karışımlarla karşılaştırdı ve çoğu durumda ikisi denkti [s6]. Farklılaştıkları yerde ise iki yöne birden gitti: tek başına Lactobacillus rhamnosus GG, onu da içeren iki karışımdan nekrotizan enterokolite karşı daha koruyucuydu; buna karşılık Bifidobacterium lactis Bb12 ile birleştirilen GG, Helicobacter pylori'yi arındırmada tek başına GG'yi yendi. Suş sayısı da hücre sayısı gibi bir teknik özelliktir — bir sonuç değil."
   - q: "Paketteki KOB, yuttuğum KOB mudur?"
@@ -87,11 +87,7 @@ images:
   cardAlt: "Büyük sayı daha mı iyi? — bir adam sabahın geç saatinde manav reyonunda eli boş duruyor"
   og: "/assets/img/mbf/myth/more-cfu-means-a-better-probiotic/more-cfu-means-a-better-probiotic-og-tr.jpg"
   preview: "/assets/img/mbf/myth/more-cfu-means-a-better-probiotic/more-cfu-means-a-better-probiotic-preview.webp"
-  previewAlt: "İllüstrasyon: pürüzsüz mukus üzerinde çubuk biçimli bakterilerden oluşan küçük bir küme ve yanında aynı çubuklardan yüz kat büyük bir kalabalık"
-  plate: "/assets/img/mbf/myth/more-cfu-means-a-better-probiotic/more-cfu-means-a-better-probiotic-plate-tr.webp"
-  plateLines: "Önce — dozu ikiye katlamak bir kez yaradı · Sonra — aynı suş, çok daha fazlası · Sonuç — 100 kat fazlası hiçbir şey değiştirmedi"
-  hero: "/assets/img/mbf/myth/more-cfu-means-a-better-probiotic/more-cfu-means-a-better-probiotic-hero.webp"
-  heroAlt: "İllüstrasyon: bağırsak mukusundaki çubuk biçimli probiyotik bakteriler; ikiye katlanmış bir grup astarı daha sakin bırakıyor, ama yüz kat büyük bir kalabalık onu hiç değiştirmiyor"
+  previewAlt: "Çubuk biçimli iki bakteri grubunu gösteren çizim."
 referral:
   product: ""
   mayaLog: ""
@@ -104,27 +100,23 @@ gates:
 status: published
 ---
 
-Herhangi bir takviye reyonunda yürürken bir silahlanma yarışının içinden geçiyorsunuz. Her paketin üzerinde bir koloni oluşturan birim (KOB) sayısı var, bu sayı mevsimden mevsime tırmanıyor, ait olduğu suş adından daha büyük basılıyor ve kutunun üzerinde bir alışverişçinin biyoloji diploması olmadan karşılaştırabileceği tek şey o. Tam da bu yüzden karşılaştırılıyor — ve tam da bu yüzden yanıltıyor.
-
-**Karar: kısmen doğru.** Doz gerçektir ve en az bir iyi yürütülmüş denemede aynı canlının fazlası daha iyi bir sonuç verdi. Ama işe yarayan doz, belirli bir sonuca yönelmiş belirli bir suşun özelliğidir. O eşleşmenin dışında, daha büyük bir KOB sayısı bir yarar değil, bir teknik özelliktir.
+Bir çalışmada kaç yetişkinin ishal olduğu, diğerinde ise çocuklarda ishalin ne kadar sürdüğü ölçüldü. [s2] [s3]
 
 ## Fazlasının gerçekten daha iyi olduğu yer
 
-Mitin en güçlü savunması, antibiyotiğe başlayan, hastanede yatan 255 yetişkinle yapılmış randomize, çift kör, plasebo kontrollü bir doz aralığı denemesidir [s2]. İki etkin kol da aynı *Lactobacillus acidophilus* CL1285 ve *Lactobacillus casei* LBC80R karışımını aldı; herkes günde iki kapsül yuttu ve tek değişken, bunlardan birinin mi yoksa ikisinin mi canlıları taşıdığıydı. Her etkin kapsül 50 milyar KOB içeriyordu, yani yüksek kol günde 100 milyar KOB alıyordu [s2]. Antibiyotiğe bağlı ishal, 100 milyar KOB grubunun %15,5'inde, 50 milyar KOB grubunun %28,2'sinde ve plasebonun %44,1'inde görüldü [s2]. *Clostridioides difficile* ile ilişkili ishalde ise aradaki fark daha da genişti: %1,2, %9,4 ve %23,8 [s2].
+Mitin en güçlü savunması, antibiyotiğe başlayan, hastanede yatan 255 yetişkinle yapılmış randomize, çift kör, plasebo kontrollü bir doz aralığı denemesidir [s2]. İki etkin kol da aynı *Lactobacillus acidophilus* CL1285 ve *Lactobacillus casei* LBC80R karışımını aldı. Herkes günde iki kapsül aldı. İlk gruba iki probiyotik kapsülü, ikinci gruba bir probiyotik ve bir plasebo kapsülü, üçüncü gruba ise iki plasebo kapsülü verildi. Her etkin kapsül 50 milyar KOB içeriyordu, yani yüksek kol günde 100 milyar KOB alıyordu [s2]. Antibiyotiğe bağlı ishal, 100 milyar KOB grubunun %15,5'inde, 50 milyar KOB grubunun %28,2'sinde ve plasebonun %44,1'inde görüldü [s2]. *Clostridioides difficile* ile ilişkili ishalde ise aradaki fark daha da genişti: %1,2, %9,4 ve %23,8 [s2].
 
 Bu gerçek bir doz–yanıt ilişkisidir. Aynı zamanda tek bir sorunun yanıtıdır — bu karışım, bu doz çifti, bu komplikasyon, hastanede. İçindeki hiçbir şey probiyotikler hakkında genel bir yasa çıkarmaya izin vermez.
 
-## Fazlasının hiçbir şey değiştirmediği yer
+## Dozlar arasında yüz kat fark olunca ne gözlendi?
 
-Aynı deneyi başka bir suş ve başka bir sonuçla yapın, eğri düzleşir. Akut sulu ishal nedeniyle hastaneye yatırılan 559 Hintli çocukta üç kol, tek başına ağızdan sıvı tedavisini, buna eklenen günde iki kez 10¹⁰ KOB ya da 10¹² KOB *Lactobacillus rhamnosus* GG ile karşılaştırdı [s3]. İki probiyotik kolu da kontrole karşı ishali kısalttı, damar yolu sıvı gereksinimini azalttı ve hastanede kalışı kısalttı. İki doz arasında — aradaki fark yüz kat — hiçbir anlamlı fark yoktu [s3].
+559 çocuğun tümüne ağızdan sıvı ve tuz kaybını gideren çözelti verildi. İki grup ayrıca günde iki kez, her seferinde 10¹⁰ veya 10¹² KOB *Lactobacillus rhamnosus* GG aldı. Her iki grupta da ishal yalnızca çözelti alan gruba göre daha kısa sürdü. [s3]
 
-Aynı düz eğri iltihaplı bağırsak hastalığında da çıktı. Hafif–orta ülseratif koliti olan yetmiş beş kişi, bir ay boyunca tek tedavi olarak günde 1,2 × 10¹⁰ KOB ya da bunun iki katı *Lactobacillus rhamnosus* GG aldıkları açık etiketli randomize bir denemeye başladı [s4]. İki doz grubu da kendi başlangıçlarına karşı anlamlı biçimde düzeldi ve ne etkinlik ne de güvenlik onları birbirinden ayırdı [s4]. Plasebo kolu yoktu, yani bu düzelme probiyotiğin ona yol açtığının kanıtı değil — ama asıl mesele iki doz arasındaki karşılaştırma ve dozlar birbirinden farklı çıkmadı.
+İki doz arasındaki fark istatistiksel olarak anlamlı değildi. Bu bulgu dozların eşdeğer olduğunu kanıtlamaz ve etki mekanizmasını açıklamaz. [s3]
 
-Yüz kat bir yuvarlama hatası değildir. Yüz kat hiçbir şey satın almıyorsa, sınırlayıcı adım hiçbir zaman sayı değildi.
+Hafif–orta ülseratif koliti olan yetmiş beş kişi, bir ay boyunca tek tedavi olarak günde 1,2 × 10¹⁰ KOB ya da bunun iki katı *Lactobacillus rhamnosus* GG aldıkları açık etiketli randomize bir denemeye başladı [s4]. İki doz grubu da kendi başlangıçlarına karşı anlamlı biçimde düzeldi ve ne etkinlik ne de güvenlik onları birbirinden ayırdı [s4]. Plasebo kolu yoktu, yani bu düzelme probiyotiğin ona yol açtığının kanıtı değil — ama asıl mesele iki doz arasındaki karşılaştırma ve dozlar birbirinden farklı çıkmadı.
 
 ## Dozu neden sayı değil, suş ve hastalık belirler
-
-Yutulan hücreler nadiren dar boğazdır. Dar boğaz, mide asidinden ve safradan sağ çıkmaktır; yapay mide–bağırsak koşullarına dayanıklılık, aynı tür adıyla satılan ürünler arasında bile suştan suşa değişir [s7]. Suşun istediğiniz şey için herhangi bir mekanizması olup olmadığı da öyle — bir tutunma proteini, bir bakteriyosin, bir bağışıklık sinyali. Kendi yerleşik topluluğunuzun yeni geleni yerleştirip yerleştirmeyeceği de öyle. O kolu çekmeye yetecek kadar hücre vardığında, fazladan hücrelerin çekecek ikinci bir kolu yoktur.
 
 Yazının sayıya değil, suşa inip durmasının nedeni bu. 228 randomize çalışmayı inceleyen sistematik bir derleme, probiyotik etkinliğini hem suşa hem de hastalığa özgü buldu: tek bir tür içinde bazı suşlar yetişkinlerde antibiyotiğe bağlı ishali açıkça önlerken bazıları hiçbir şey göstermedi ve tek suşların etkisi hastalıktan hastalığa keskin biçimde değişti [s5]. Cinse göre bir araya getirmek — rafın ve pazarlama metinlerinin çoğunun yaptığı gibi — bunu gömüyor.
 

@@ -1,6 +1,6 @@
 ---
-title: "¿Más UFC es mejor? Cien veces más no cambió nada"
-meta: "¿Sirve de algo una dosis mayor de UFC? Duplicarla ayudó en un ensayo hospitalario; multiplicarla por cien no cambió nada en otro."
+title: "¿Más UFC mejoran el efecto de un probiótico?"
+meta: "Dos ensayos estudiaron preguntas distintas. Uno midió cuántos adultos presentaron diarrea y el otro cuánto duró en niños."
 kicker: "Comprobación de mitos"
 type: myth
 topic: gut
@@ -15,11 +15,11 @@ seo:
   pulled: "2026-09-16 — daily report quota exhausted, measure tomorrow"
 author: magnus-larsen
 voice: greger
-answer: "En parte cierto. La dosis cuenta, pero solo dentro de una cepa y un desenlace. En un ensayo, 100 mil millones de unidades formadoras de colonias (UFC) superaron a 50 mil millones frente a la diarrea asociada a antibióticos; en otro, multiplicar por cien el mismo microorganismo no cambió nada. Un número de etiqueta habla de cantidad, no de pruebas."
+answer: "Con una mezcla de dos cepas, menos adultos presentaron diarrea con la dosis mayor. En niños que ya tenían diarrea, los investigadores no detectaron una diferencia significativa entre dos dosis de otra preparación."
 keyFacts:
   - fact: "En un ensayo aleatorizado, doble ciego y de rango de dosis con 255 pacientes hospitalizados, dos cápsulas diarias de una mezcla de Lactobacillus acidophilus CL1285 y Lactobacillus casei LBC80R (100 mil millones de UFC) bajaron la diarrea asociada a antibióticos al 15,5 % frente al 28,2 % con una sola cápsula (50 mil millones de UFC) y al 44,1 % con placebo."
     source: s2
-  - fact: "En 559 niños indios con diarrea acuosa aguda, Lactobacillus rhamnosus GG a 10¹⁰ UFC y a 10¹² UFC superaron ambas dosis a la rehidratación oral sola, y no se diferenciaron entre sí."
+  - fact: "En un ensayo con 559 niños, todos recibieron solución de rehidratación oral. Dos grupos recibieron además LGG dos veces al día, con 10¹⁰ o 10¹² UFC por toma. En ambos, la diarrea duró menos que con la rehidratación sola."
     source: s3
   - fact: "En 75 personas con colitis ulcerosa leve o moderada que tomaron Lactobacillus rhamnosus GG como tratamiento único durante un mes, a 1,2 × 10¹⁰ UFC al día o al doble, no apareció ninguna diferencia de eficacia ni de seguridad entre las dos dosis."
     source: s4
@@ -31,9 +31,9 @@ keyFacts:
     source: s1
 faq:
   - q: "¿Alguna vez vale la pena pagar por más UFC?"
-    a: "A veces, y solo cuando un ensayo de esa cepa lo dice. El ejemplo más claro es una mezcla hospitalaria en la que duplicar la dosis diaria de 50 mil millones a 100 mil millones de UFC redujo casi a la mitad la diarrea asociada a antibióticos y bajó la diarrea asociada a Clostridioides difficile del 9,4 % al 1,2 % [s2]. Es una mezcla, un entorno y un desenlace. Son pruebas sobre ese producto, no una regla para el anaquel."
-  - q: "¿Por qué una dosis cien veces mayor no haría nada?"
-    a: "Porque el paso limitante casi nunca es cuántas células tragas. Es cuántas sobreviven al estómago y a la bilis —la tolerancia a las condiciones gastrointestinales simuladas cambia de una cepa a otra [s7]—, si la cepa tiene algún mecanismo para el desenlace que te importa y si tu propia comunidad residente la deja asentarse. Una vez que llegan células suficientes para desencadenar el efecto, añadir más no tiene ya nada que desencadenar: eso es justo lo que halló un ensayo con 559 niños cuando 10¹⁰ UFC y 10¹² UFC del mismo microorganismo no mostraron ninguna diferencia significativa en ninguna medida [s3]."
+    a: "A veces, y solo cuando un ensayo de esa cepa lo dice. El ejemplo más claro es una mezcla hospitalaria en la que duplicar la dosis diaria de 50 mil millones a 100 mil millones de UFC redujo casi a la mitad la diarrea asociada a antibióticos y bajó la diarrea asociada a Clostridioides difficile del 9,4 % al 1,2 % [s2]. Son pruebas sobre ese producto, no una regla para el anaquel."
+  - q: "¿Qué ocurrió al multiplicar la dosis por cien?"
+    a: "La diferencia entre las dosis no fue estadísticamente significativa. Eso no demuestra que sean equivalentes ni explica el resultado. [s3]"
   - q: "¿Un producto con más cepas es mejor que uno con menos?"
     a: "No como regla. Una revisión de 65 ensayos aleatorizados con 10.863 personas y ocho indicaciones comparó cepas únicas frente a mezclas que llevaban esa misma cepa, y en la mayoría de los casos ambas fueron equivalentes [s6]. Cuando se diferenciaron, fue en los dos sentidos: Lactobacillus rhamnosus GG sola protegió más frente a la enterocolitis necrosante que dos mezclas que también la contenían, mientras que GG junto con Bifidobacterium lactis Bb12 superó a GG sola para erradicar Helicobacter pylori. El número de cepas, como el número de células, es una especificación, no un resultado."
   - q: "¿Las UFC del envase son las que me trago?"
@@ -87,11 +87,7 @@ images:
   cardAlt: "¿Un número más grande es mejor? — un hombre con las manos vacías en el pasillo de frutas y verduras al final de la mañana"
   og: "/assets/img/mbf/myth/more-cfu-means-a-better-probiotic/more-cfu-means-a-better-probiotic-og-es.jpg"
   preview: "/assets/img/mbf/myth/more-cfu-means-a-better-probiotic/more-cfu-means-a-better-probiotic-preview.webp"
-  previewAlt: "Ilustración: un pequeño grupo de bacterias con forma de bastón junto a una multitud de esos mismos bastones cien veces mayor, sobre moco liso"
-  plate: "/assets/img/mbf/myth/more-cfu-means-a-better-probiotic/more-cfu-means-a-better-probiotic-plate-es.webp"
-  plateLines: "Primero — duplicar la dosis ayudó una vez · Luego — la misma cepa, mucha más cantidad · Resultado — 100 × más no cambió nada"
-  hero: "/assets/img/mbf/myth/more-cfu-means-a-better-probiotic/more-cfu-means-a-better-probiotic-hero.webp"
-  heroAlt: "Ilustración: bacterias probióticas con forma de bastón sobre el moco intestinal; un grupo duplicado deja la mucosa más tranquila, pero una multitud cien veces mayor no cambia nada"
+  previewAlt: "Ilustración de dos grupos de bacterias en forma de bastón."
 referral:
   product: ""
   mayaLog: ""
@@ -104,27 +100,23 @@ gates:
 status: published
 ---
 
-Recorre cualquier pasillo de suplementos y estarás caminando por una carrera armamentista. Cada envase lleva un recuento de unidades formadoras de colonias (UFC), sube de una temporada a la siguiente, va impreso más grande que el nombre de la cepa a la que pertenece y es lo único de la caja que un comprador puede comparar sin una carrera de biología. Por eso justamente se compara, y por eso justamente engaña.
-
-**Veredicto: en parte cierto.** La dosis es real, y en al menos un ensayo bien hecho más cantidad del mismo microorganismo sí dio un resultado mejor. Pero la dosis útil es una propiedad de una cepa concreta dirigida a un desenlace concreto. Fuera de ese par, una cifra de UFC más alta es una especificación, no un beneficio.
+Dos ensayos estudiaron preguntas distintas. Uno midió cuántos adultos presentaron diarrea y el otro cuánto duró en niños. [s2] [s3]
 
 ## Dónde más sí fue mejor
 
-El mejor argumento a favor del mito es un ensayo aleatorizado, doble ciego, controlado con placebo y de rango de dosis en 255 adultos hospitalizados que empezaban un tratamiento con antibióticos [s2]. Las dos ramas activas recibieron la misma mezcla de *Lactobacillus acidophilus* CL1285 y *Lactobacillus casei* LBC80R; todos tragaban dos cápsulas al día y la única variable era si los microorganismos iban en una de ellas o en las dos. Cada cápsula activa llevaba 50 mil millones de UFC, así que la rama alta tomaba 100 mil millones de UFC diarias [s2]. La diarrea asociada a antibióticos apareció en el 15,5 % del grupo de 100 mil millones de UFC, en el 28,2 % del grupo de 50 mil millones y en el 44,1 % del placebo [s2]. Para la diarrea asociada a *Clostridioides difficile* la distancia fue todavía mayor: 1,2 %, 9,4 % y 23,8 % [s2].
+El mejor argumento a favor del mito es un ensayo aleatorizado, doble ciego, controlado con placebo y de rango de dosis en 255 adultos hospitalizados que empezaban un tratamiento con antibióticos [s2]. Las dos ramas activas recibieron la misma mezcla de *Lactobacillus acidophilus* CL1285 y *Lactobacillus casei* LBC80R. Todos tomaban dos cápsulas al día. Según el grupo, ambas contenían el probiótico, una contenía el probiótico y otra placebo, o ambas contenían placebo. Cada cápsula activa llevaba 50 mil millones de UFC, así que la rama alta tomaba 100 mil millones de UFC diarias [s2]. La diarrea asociada a antibióticos apareció en el 15,5 % del grupo de 100 mil millones de UFC, en el 28,2 % del grupo de 50 mil millones y en el 44,1 % del placebo [s2]. Para la diarrea asociada a *Clostridioides difficile* la distancia fue todavía mayor: 1,2 %, 9,4 % y 23,8 % [s2].
 
 Eso es una relación dosis-respuesta genuina. Y también es la respuesta a una sola pregunta: esta mezcla, este par de dosis, esta complicación, en el hospital. Nada de ahí autoriza una ley general sobre los probióticos.
 
-## Dónde más no cambió nada
+## ¿Qué ocurrió al multiplicar la dosis por cien?
 
-Repite el mismo experimento con otra cepa y otro desenlace y la curva se aplana. En 559 niños indios hospitalizados con diarrea acuosa aguda, tres ramas compararon la solución de rehidratación oral sola frente a la rehidratación más *Lactobacillus rhamnosus* GG a 10¹⁰ UFC o a 10¹² UFC dos veces al día [s3]. Las dos ramas con probiótico acortaron la diarrea, redujeron la necesidad de líquidos intravenosos y acortaron la estancia en el hospital frente al control. Entre las dos dosis —cien veces de diferencia— no hubo ninguna diferencia significativa [s3].
+En un ensayo con 559 niños, todos recibieron solución de rehidratación oral. Dos grupos recibieron además *Lactobacillus rhamnosus* GG dos veces al día, con 10¹⁰ o 10¹² UFC por toma. En ambos, la diarrea duró menos que con la rehidratación sola. [s3]
 
-La misma curva plana apareció en la enfermedad inflamatoria intestinal. Setenta y cinco personas con colitis ulcerosa leve o moderada entraron en un ensayo aleatorizado abierto de *Lactobacillus rhamnosus* GG como tratamiento único durante un mes, a 1,2 × 10¹⁰ UFC al día o al doble [s4]. Los dos grupos de dosis mejoraron de forma significativa respecto a su propio punto de partida, y ni la eficacia ni la seguridad los separaron entre sí [s4]. No hubo rama de placebo, así que esa mejoría no demuestra que la causara el probiótico; pero lo que importa aquí es la comparación entre las dos dosis, y las dosis no se diferenciaron.
+La diferencia entre las dosis no fue estadísticamente significativa. Eso no demuestra que sean equivalentes ni explica el resultado. [s3]
 
-Cien veces no es un error de redondeo. Cuando multiplicar por cien no compra nada, el paso limitante nunca fue el recuento.
+Setenta y cinco personas con colitis ulcerosa leve o moderada entraron en un ensayo aleatorizado abierto de *Lactobacillus rhamnosus* GG como tratamiento único durante un mes, a 1,2 × 10¹⁰ UFC al día o al doble [s4]. Los dos grupos de dosis mejoraron de forma significativa respecto a su propio punto de partida, y ni la eficacia ni la seguridad los separaron entre sí [s4]. No hubo rama de placebo, así que esa mejoría no demuestra que la causara el probiótico; pero lo que importa aquí es la comparación entre las dos dosis, y las dosis no se diferenciaron.
 
 ## Por qué la dosis la fijan la cepa y la enfermedad, no el número
-
-Las células que uno traga rara vez son el cuello de botella. Lo es sobrevivir al ácido del estómago y a la bilis, y la tolerancia a las condiciones gastrointestinales simuladas cambia de una cepa a otra incluso entre productos vendidos bajo el mismo nombre de especie [s7]. También lo es que la cepa tenga algún mecanismo para lo que tú quieres: una adhesina, una bacteriocina, una señal inmunitaria. Y también lo es que tu propia comunidad residente deje asentarse a una recién llegada. Una vez que llegan células suficientes para accionar esa palanca, las células de más no tienen ya una segunda palanca que accionar.
 
 Por eso la literatura acaba siempre en la cepa y no en el número. Una revisión sistemática de 228 ensayos aleatorizados encontró que la eficacia de los probióticos es específica de cepa y específica de enfermedad: dentro de una misma especie, unas cepas previnieron con claridad la diarrea asociada a antibióticos en adultos mientras otras no mostraron nada, y una misma cepa cambiaba mucho de efecto según la enfermedad [s5]. Agrupar por género —como agrupa el anaquel y como agrupa casi toda la publicidad— entierra eso.
 

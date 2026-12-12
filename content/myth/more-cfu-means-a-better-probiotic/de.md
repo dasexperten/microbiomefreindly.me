@@ -1,6 +1,6 @@
 ---
-title: "Mehr koloniebildende Einheiten? Das 100-Fache half nicht"
-meta: "Eine größere KBE-Zahl — mehr lebende Bakterien — verkauft Probiotika. Die Studien sagen etwas anderes: Verdoppeln half einmal, das 100-Fache änderte nichts."
+title: "Wirken Probiotika mit mehr KBE besser?"
+meta: "Eine Studie erfasste, wie viele Erwachsene Durchfall bekamen. Eine andere untersuchte, wie lange er bei Kindern dauerte."
 kicker: "Mythos-Check"
 type: myth
 topic: gut
@@ -15,11 +15,11 @@ seo:
   pulled: "2026-09-16"
 author: magnus-larsen
 voice: greger
-answer: "Teilweise richtig. Die Dosis zählt, aber nur innerhalb eines Stammes und eines Krankheitsbildes. In einer Studie schlugen 100 Milliarden KBE (koloniebildende Einheiten) die 50 Milliarden bei Durchfall durch Antibiotika; in einer anderen änderte die hundertfache Menge desselben Bakteriums bei Kindern mit akutem Durchfall gar nichts. Eine Zahl auf dem Etikett ist eine Aussage über die Menge, nicht über die Belege."
+answer: "Bei einer Mischung aus zwei Stämmen bekamen in der Gruppe mit der höheren Dosis weniger Erwachsene Durchfall. Bei Kindern mit Durchfall fand sich für ein anderes Präparat kein statistisch signifikanter Unterschied zwischen den Dosierungen."
 keyFacts:
   - fact: "In einer randomisierten Doppelblindstudie zur Dosisfindung an 255 Krankenhauspatienten senkten zwei Kapseln täglich mit einer Mischung aus Lactobacillus acidophilus CL1285 und Lactobacillus casei LBC80R (100 Milliarden KBE) den Antibiotika-assoziierten Durchfall auf 15,5 % gegenüber 28,2 % bei einer Kapsel (50 Milliarden KBE) und 44,1 % unter Placebo."
     source: s2
-  - fact: "Bei 559 indischen Kindern mit akutem wässrigem Durchfall wirkte Lactobacillus rhamnosus GG sowohl mit 10¹⁰ KBE als auch mit 10¹² KBE besser als die orale Rehydratation allein — und beide Dosen unterschieden sich nicht voneinander."
+  - fact: "Alle 559 Kinder erhielten eine orale Rehydratationslösung. Zwei Gruppen bekamen zusätzlich zweimal täglich LGG mit 10¹⁰ oder 10¹² KBE pro Gabe. In beiden Gruppen dauerte der Durchfall kürzer als mit der Lösung allein."
     source: s3
   - fact: "Bei 75 Menschen mit leichter bis mittelschwerer Colitis ulcerosa, die einen Monat lang Lactobacillus rhamnosus GG als einzige Therapie erhielten, mit 1,2 × 10¹⁰ KBE am Tag oder dem Doppelten davon, zeigte sich zwischen den beiden Dosen kein Unterschied in Wirksamkeit oder Verträglichkeit."
     source: s4
@@ -31,9 +31,9 @@ keyFacts:
     source: s1
 faq:
   - q: "Lohnt sich eine höhere KBE-Zahl denn jemals?"
-    a: "Manchmal, und nur dann, wenn eine Studie zu genau diesem Stamm es zeigt. Das klarste Beispiel ist eine Mischung aus dem Krankenhaus: Die Verdopplung der Tagesdosis von 50 auf 100 Milliarden KBE halbierte den Antibiotika-assoziierten Durchfall ungefähr und senkte den Durchfall durch Clostridioides difficile von 9,4 % auf 1,2 % [s2]. Das ist eine Mischung, ein Umfeld, ein Krankheitsbild. Es ist ein Beleg für dieses Produkt, keine Regel für das ganze Regal."
-  - q: "Warum bringt die hundertfache Dosis nichts?"
-    a: "Weil der begrenzende Schritt meist nicht die Zahl der geschluckten Zellen ist. Entscheidend ist, wie viele Magen und Galle überstehen — die Widerstandsfähigkeit gegenüber nachgestellten Bedingungen im Verdauungstrakt schwankt von Stamm zu Stamm [s7] —, ob der Stamm überhaupt einen Mechanismus für das gewünschte Ergebnis mitbringt und ob die eigene ansässige Darmflora einen Neuankömmling einziehen lässt. Sind genug Zellen angekommen, um die Wirkung auszulösen, findet jede weitere nichts mehr vor, was sie auslösen könnte — genau das fand eine Studie an 559 Kindern, in der 10¹⁰ KBE und 10¹² KBE desselben Bakteriums bei keinem gemessenen Endpunkt einen bedeutsamen Unterschied zeigten [s3]."
+    a: "Manchmal, und nur dann, wenn eine Studie zu genau diesem Stamm es zeigt. Das klarste Beispiel ist eine Mischung aus dem Krankenhaus: Die Verdopplung der Tagesdosis von 50 auf 100 Milliarden KBE halbierte den Antibiotika-assoziierten Durchfall ungefähr und senkte den Durchfall durch Clostridioides difficile von 9,4 % auf 1,2 % [s2]. Es ist ein Beleg für dieses Produkt, keine Regel für das ganze Regal."
+  - q: "Was zeigte die hundertfache Dosis?"
+    a: "Der Unterschied zwischen den Dosierungen war statistisch nicht signifikant. Das belegt weder eine gleichwertige Wirkung noch einen bestimmten Wirkmechanismus. [s3]"
   - q: "Ist ein Produkt mit mehr Stämmen besser als eines mit wenigen?"
     a: "Nicht als Regel. Eine Übersicht über 65 randomisierte Studien mit 10.863 Menschen und acht Anwendungsgebieten verglich einzelne Stämme mit Mischungen, die denselben Stamm enthielten, und meist waren beide gleichwertig [s6]. Wo sie sich unterschieden, ging es in beide Richtungen: Lactobacillus rhamnosus GG allein schützte besser vor nekrotisierender Enterokolitis als zwei Mischungen, die ihn ebenfalls enthielten, während GG zusammen mit Bifidobacterium lactis Bb12 den Helicobacter pylori besser beseitigte als GG allein. Die Zahl der Stämme ist, wie die Zahl der Zellen, eine Angabe — kein Ergebnis."
   - q: "Steckt die KBE-Zahl der Packung auch wirklich darin?"
@@ -87,11 +87,7 @@ images:
   cardAlt: "Ist die größere Zahl besser? — ein Mann mit leeren Händen im Gemüsegang am späten Vormittag"
   og: "/assets/img/mbf/myth/more-cfu-means-a-better-probiotic/more-cfu-means-a-better-probiotic-og-de.jpg"
   preview: "/assets/img/mbf/myth/more-cfu-means-a-better-probiotic/more-cfu-means-a-better-probiotic-preview.webp"
-  previewAlt: "Illustration: eine kleine Gruppe stäbchenförmiger Bakterien neben einer hundertmal größeren Menge derselben Stäbchen, auf glattem Schleim"
-  plate: "/assets/img/mbf/myth/more-cfu-means-a-better-probiotic/more-cfu-means-a-better-probiotic-plate-de.webp"
-  plateLines: "Zuerst — doppelte Dosis half einmal · Dann — derselbe Stamm, viel mehr davon · Ergebnis — 100 × mehr änderte nichts"
-  hero: "/assets/img/mbf/myth/more-cfu-means-a-better-probiotic/more-cfu-means-a-better-probiotic-hero.webp"
-  heroAlt: "Illustration: stäbchenförmige Probiotika-Bakterien auf Darmschleim; eine verdoppelte Gruppe lässt die Schleimhaut ruhiger zurück, eine hundertmal größere Menge verändert gar nichts"
+  previewAlt: "Illustration zweier Gruppen stäbchenförmiger Bakterien."
 referral:
   product: ""
   mayaLog: ""
@@ -104,27 +100,23 @@ gates:
 status: published
 ---
 
-Wer durch die Regalreihe mit den Nahrungsergänzungsmitteln geht, geht durch ein Wettrüsten. Auf jeder Packung steht eine Zahl koloniebildender Einheiten, KBE; sie klettert von Saison zu Saison, sie ist größer gedruckt als der Name des Stammes, zu dem sie gehört, und sie ist das Einzige auf der Schachtel, was sich ohne Biologiestudium vergleichen lässt. Genau deshalb wird sie verglichen — und genau deshalb führt sie in die Irre.
-
-**Fazit: teilweise richtig.** Die Dosis ist keine Erfindung, und in mindestens einer sauber durchgeführten Studie brachte mehr desselben Bakteriums tatsächlich ein besseres Ergebnis. Aber die wirksame Dosis gehört zu einem bestimmten Stamm, der auf ein bestimmtes Ziel gerichtet ist. Außerhalb dieses Paares ist eine größere KBE-Zahl eine Angabe, kein Nutzen.
+Eine Studie erfasste, wie viele Erwachsene Durchfall bekamen. Eine andere untersuchte, wie lange er bei Kindern dauerte. [s2] [s3]
 
 ## Wo mehr wirklich besser war
 
-Das stärkste Argument für den Mythos ist eine randomisierte, doppelblinde, placebokontrollierte Dosisfindungsstudie an 255 erwachsenen Krankenhauspatienten, die eine Antibiotikatherapie begannen [s2]. Beide Wirkgruppen bekamen dieselbe Mischung aus *Lactobacillus acidophilus* CL1285 und *Lactobacillus casei* LBC80R; alle schluckten zwei Kapseln am Tag, und die einzige Variable war, ob eine davon oder beide die Bakterien enthielten. Jede Wirkkapsel enthielt 50 Milliarden KBE, die höhere Gruppe nahm also täglich 100 Milliarden KBE [s2]. Antibiotika-assoziierter Durchfall trat bei 15,5 % der Gruppe mit 100 Milliarden KBE auf, bei 28,2 % der Gruppe mit 50 Milliarden KBE und bei 44,1 % unter Placebo [s2]. Beim Durchfall durch *Clostridioides difficile* war der Abstand noch größer: 1,2 %, 9,4 % und 23,8 % [s2].
+Das stärkste Argument für den Mythos ist eine randomisierte, doppelblinde, placebokontrollierte Dosisfindungsstudie an 255 erwachsenen Krankenhauspatienten, die eine Antibiotikatherapie begannen [s2]. Beide Wirkgruppen bekamen dieselbe Mischung aus *Lactobacillus acidophilus* CL1285 und *Lactobacillus casei* LBC80R. Alle nahmen täglich zwei Kapseln ein. Je nach Gruppe enthielten beide, eine oder keine der Kapseln das Probiotikum. Die übrigen Kapseln waren Placebos. Jede Wirkkapsel enthielt 50 Milliarden KBE, die höhere Gruppe nahm also täglich 100 Milliarden KBE [s2]. Antibiotika-assoziierter Durchfall trat bei 15,5 % der Gruppe mit 100 Milliarden KBE auf, bei 28,2 % der Gruppe mit 50 Milliarden KBE und bei 44,1 % unter Placebo [s2]. Beim Durchfall durch *Clostridioides difficile* war der Abstand noch größer: 1,2 %, 9,4 % und 23,8 % [s2].
 
 Das ist eine echte Dosis-Wirkungs-Beziehung. Es ist zugleich die Antwort auf eine einzige Frage — diese Mischung, dieses Dosenpaar, diese Komplikation, im Krankenhaus. Nichts daran rechtfertigt ein allgemeines Gesetz über Probiotika.
 
-## Wo mehr nichts änderte
+## Was zeigte die hundertfache Dosis?
 
-Führt man dasselbe Experiment mit einem anderen Stamm und einem anderen Ziel durch, wird die Kurve flach. Bei 559 indischen Kindern, die mit akutem wässrigem Durchfall im Krankenhaus lagen, verglichen drei Gruppen die orale Rehydratationslösung allein mit der Rehydratation plus *Lactobacillus rhamnosus* GG, zweimal täglich mit 10¹⁰ KBE oder mit 10¹² KBE [s3]. Beide Probiotikagruppen verkürzten den Durchfall, senkten den Bedarf an Infusionen und verkürzten den Krankenhausaufenthalt gegenüber der Kontrolle. Zwischen den beiden Dosen — ein Unterschied um das Hundertfache — gab es überhaupt keinen bedeutsamen Unterschied [s3].
+Alle 559 Kinder erhielten eine orale Rehydratationslösung. Zwei Gruppen bekamen zusätzlich zweimal täglich *Lactobacillus rhamnosus* GG mit 10¹⁰ oder 10¹² KBE pro Gabe. In beiden Gruppen dauerte der Durchfall kürzer als mit der Lösung allein. [s3]
 
-Dieselbe flache Kurve tauchte bei chronisch-entzündlicher Darmerkrankung auf. Fünfundsiebzig Menschen mit leichter bis mittelschwerer Colitis ulcerosa begannen eine offene randomisierte Studie mit *Lactobacillus rhamnosus* GG als einziger Therapie über einen Monat, mit 1,2 × 10¹⁰ KBE am Tag oder dem Doppelten davon [s4]. Beide Dosisgruppen besserten sich deutlich gegenüber ihrem eigenen Ausgangswert, und weder Wirksamkeit noch Verträglichkeit trennten sie voneinander [s4]. Es gab keine Placebogruppe, die Besserung ist also kein Beleg dafür, dass das Probiotikum sie verursacht hat — aber worauf es hier ankommt, ist der Vergleich der beiden Dosen, und die Dosen unterschieden sich nicht.
+Der Unterschied zwischen den Dosierungen war statistisch nicht signifikant. Das belegt weder eine gleichwertige Wirkung noch einen bestimmten Wirkmechanismus. [s3]
 
-Das Hundertfache ist kein Rundungsfehler. Wenn das Hundertfache nichts einbringt, war die Zahl nie der begrenzende Schritt.
+Fünfundsiebzig Menschen mit leichter bis mittelschwerer Colitis ulcerosa begannen eine offene randomisierte Studie mit *Lactobacillus rhamnosus* GG als einziger Therapie über einen Monat, mit 1,2 × 10¹⁰ KBE am Tag oder dem Doppelten davon [s4]. Beide Dosisgruppen besserten sich deutlich gegenüber ihrem eigenen Ausgangswert, und weder Wirksamkeit noch Verträglichkeit trennten sie voneinander [s4]. Es gab keine Placebogruppe, die Besserung ist also kein Beleg dafür, dass das Probiotikum sie verursacht hat — aber worauf es hier ankommt, ist der Vergleich der beiden Dosen, und die Dosen unterschieden sich nicht.
 
 ## Warum der Stamm und die Krankheit die Dosis bestimmen, nicht die Zahl
-
-Die geschluckten Zellen sind selten der Engpass. Das Überleben in Magensäure und Galle ist es, und die Widerstandsfähigkeit gegenüber nachgestellten Bedingungen im Verdauungstrakt schwankt von Stamm zu Stamm, selbst bei Produkten, die unter demselben Artnamen verkauft werden [s7]. Ein Engpass ist ebenso, ob der Stamm überhaupt einen Mechanismus für das mitbringt, was man will — ein Adhäsin, ein Bakteriozin, ein Signal an die Abwehr. Und ob die eigene ansässige Darmflora einen Neuankömmling überhaupt einziehen lässt. Sind genug Zellen da, um diesen Hebel umzulegen, finden weitere Zellen keinen zweiten Hebel vor.
 
 Deshalb landet die Forschung immer wieder beim Stamm und nicht bei der Zahl. Eine systematische Übersicht über 228 randomisierte Studien fand, dass die Wirkung von Probiotika sowohl stammspezifisch als auch krankheitsspezifisch ist: Innerhalb einer einzigen Art verhinderten manche Stämme den Antibiotika-assoziierten Durchfall bei Erwachsenen deutlich, während andere gar nichts zeigten, und einzelne Stämme wirkten von Krankheit zu Krankheit sehr verschieden [s5]. Wer nach Gattung zusammenfasst — so wie das Regal und die meisten Werbetexte es tun —, begräbt genau das.
 

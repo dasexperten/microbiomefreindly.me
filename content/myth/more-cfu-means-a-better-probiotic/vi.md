@@ -1,6 +1,6 @@
 ---
-title: "Nhiều CFU hơn là tốt hơn? Gấp 100 lần vẫn vậy"
-meta: "Số CFU lớn hơn — nhiều vi khuẩn sống hơn mỗi liều — bán được lợi khuẩn. Các thử nghiệm nói khác: gấp đôi từng giúp, gấp một trăm lần chẳng đổi gì."
+title: "Số CFU cao hơn có giúp men vi sinh hiệu quả hơn?"
+meta: "Một thử nghiệm theo dõi bao nhiêu người lớn bị tiêu chảy. Thử nghiệm kia đo thời gian tiêu chảy ở trẻ em."
 kicker: "Kiểm chứng lầm tưởng"
 type: myth
 topic: gut
@@ -15,11 +15,11 @@ seo:
   pulled: "2026-09-17 — not reached within the report budget"
 author: magnus-larsen
 voice: greger
-answer: "Đúng một phần. Liều có ý nghĩa, nhưng chỉ trong một chủng và một kết cục. Một thử nghiệm thấy 100 tỷ CFU (đơn vị hình thành khuẩn lạc) hơn 50 tỷ với tiêu chảy do kháng sinh; thử nghiệm khác thấy gấp một trăm lần cùng vi khuẩn đó chẳng đổi gì ở trẻ tiêu chảy cấp."
+answer: "Với hỗn hợp hai chủng, nhóm người lớn dùng liều cao hơn có tỷ lệ tiêu chảy thấp hơn. Ở trẻ đã bị tiêu chảy, các nhà nghiên cứu không thấy khác biệt có ý nghĩa thống kê giữa hai liều của một chế phẩm khác."
 keyFacts:
   - fact: "Trong một thử nghiệm ngẫu nhiên, mù đôi dò liều trên 255 bệnh nhân nội trú, hai viên nang mỗi ngày chứa hỗn hợp Lactobacillus acidophilus CL1285 và Lactobacillus casei LBC80R (100 tỷ CFU) đã hạ tiêu chảy do kháng sinh xuống 15,5 % so với 28,2 % ở một viên nang (50 tỷ CFU) và 44,1 % ở giả dược."
     source: s2
-  - fact: "Ở 559 trẻ em Ấn Độ bị tiêu chảy phân nước cấp, Lactobacillus rhamnosus GG ở mức 10¹⁰ CFU và ở mức 10¹² CFU đều tốt hơn chỉ bù nước đường uống — và hai liều không khác gì nhau."
+  - fact: "Cả 559 trẻ đều uống dung dịch bù nước và điện giải. Hai nhóm còn dùng LGG hai lần mỗi ngày, mỗi lần 10¹⁰ hoặc 10¹² CFU. Cả hai nhóm đều bị tiêu chảy trong thời gian ngắn hơn nhóm chỉ uống dung dịch bù nước."
     source: s3
   - fact: "Ở 75 người viêm loét đại tràng mức nhẹ đến trung bình dùng Lactobacillus rhamnosus GG làm liệu pháp duy nhất trong một tháng, với 1,2 × 10¹⁰ CFU mỗi ngày hoặc gấp đôi mức đó, không có khác biệt nào về hiệu quả hay độ an toàn giữa hai liều."
     source: s4
@@ -31,9 +31,9 @@ keyFacts:
     source: s1
 faq:
   - q: "Vậy số CFU cao hơn có bao giờ đáng tiền không?"
-    a: "Đôi khi, và chỉ khi một thử nghiệm về đúng chủng đó nói vậy. Ví dụ rõ nhất là một hỗn hợp dùng trong bệnh viện: tăng gấp đôi liều hằng ngày từ 50 tỷ lên 100 tỷ CFU đã giảm khoảng một nửa tiêu chảy do kháng sinh và hạ tiêu chảy liên quan Clostridioides difficile từ 9,4 % xuống 1,2 % [s2]. Đó là một hỗn hợp, một bối cảnh, một kết cục. Đó là bằng chứng về sản phẩm ấy, không phải một quy tắc cho cả kệ hàng."
-  - q: "Vì sao liều gấp một trăm lần lại chẳng làm được gì?"
-    a: "Vì bước giới hạn thường không phải số tế bào bạn nuốt vào. Quan trọng là bao nhiêu tế bào sống sót qua dạ dày và mật — khả năng chịu các điều kiện tiêu hóa mô phỏng thay đổi theo từng chủng [s7] — là chủng đó có cơ chế nào cho kết cục bạn quan tâm hay không, và là hệ vi sinh bản địa của bạn có cho kẻ mới đến trụ lại hay không. Một khi đã đủ tế bào tới nơi để kích hoạt tác dụng, những tế bào thêm vào chẳng còn gì để kích hoạt nữa — đó đúng là điều một thử nghiệm trên 559 trẻ em đã thấy, khi 10¹⁰ CFU và 10¹² CFU của cùng một vi khuẩn không cho khác biệt có ý nghĩa nào trên bất kỳ kết cục nào được đo [s3]."
+    a: "Đôi khi, và chỉ khi một thử nghiệm về đúng chủng đó nói vậy. Ví dụ rõ nhất là một hỗn hợp dùng trong bệnh viện: tăng gấp đôi liều hằng ngày từ 50 tỷ lên 100 tỷ CFU đã giảm khoảng một nửa tiêu chảy do kháng sinh và hạ tiêu chảy liên quan Clostridioides difficile từ 9,4 % xuống 1,2 % [s2]. Đó là bằng chứng về sản phẩm ấy, không phải một quy tắc cho cả kệ hàng."
+  - q: "Hai liều chênh nhau 100 lần cho kết quả gì?"
+    a: "Khác biệt giữa hai liều không có ý nghĩa thống kê. Kết quả này chưa chứng minh hai liều tương đương và cũng chưa giải thích được nguyên nhân. [s3]"
   - q: "Sản phẩm nhiều chủng có tốt hơn sản phẩm ít chủng không?"
     a: "Không phải như một quy tắc. Một tổng quan 65 thử nghiệm ngẫu nhiên trên 10.863 người và tám chỉ định đã so chủng đơn với các hỗn hợp chứa chính chủng đó, và phần lớn trường hợp hai bên tương đương [s6]. Chỗ nào chúng khác nhau thì khác theo cả hai chiều: Lactobacillus rhamnosus GG dùng một mình bảo vệ chống viêm ruột hoại tử tốt hơn hai hỗn hợp cũng chứa nó, trong khi GG kết hợp với Bifidobacterium lactis Bb12 diệt Helicobacter pylori tốt hơn GG một mình. Số chủng, cũng như số tế bào, là một thông số kỹ thuật — không phải một kết quả."
   - q: "Số CFU trên hộp có thật sự nằm trong hộp không?"
@@ -87,11 +87,7 @@ images:
   cardAlt: "Số lớn hơn là tốt hơn? — một người đàn ông tay không đứng giữa quầy rau củ vào cuối buổi sáng"
   og: "/assets/img/mbf/myth/more-cfu-means-a-better-probiotic/more-cfu-means-a-better-probiotic-og-vi.jpg"
   preview: "/assets/img/mbf/myth/more-cfu-means-a-better-probiotic/more-cfu-means-a-better-probiotic-preview.webp"
-  previewAlt: "Minh họa: một cụm nhỏ vi khuẩn hình que bên cạnh một đám cũng những que ấy nhưng lớn gấp một trăm lần, trên lớp nhầy nhẵn"
-  plate: "/assets/img/mbf/myth/more-cfu-means-a-better-probiotic/more-cfu-means-a-better-probiotic-plate-vi.webp"
-  plateLines: "Đầu tiên — liều gấp đôi từng giúp một lần · Sau đó — cùng chủng đó, nhiều hơn hẳn · Kết quả — gấp 100 lần chẳng đổi gì"
-  hero: "/assets/img/mbf/myth/more-cfu-means-a-better-probiotic/more-cfu-means-a-better-probiotic-hero.webp"
-  heroAlt: "Minh họa: vi khuẩn lợi khuẩn hình que trên lớp nhầy ruột; một nhóm được nhân đôi để lại niêm mạc yên hơn, còn một đám lớn gấp một trăm lần chẳng làm đổi khác gì cả"
+  previewAlt: "Minh họa hai nhóm vi khuẩn hình que."
 referral:
   product: ""
   mayaLog: ""
@@ -104,27 +100,23 @@ gates:
 status: published
 ---
 
-Đi dọc dãy kệ thực phẩm bổ sung là đi qua một cuộc chạy đua vũ trang. Hộp nào cũng mang một con số đơn vị hình thành khuẩn lạc, viết tắt là CFU; nó leo lên qua từng mùa, nó được in to hơn cả tên chủng mà nó thuộc về, và nó là thứ duy nhất trên hộp mà người mua so sánh được nếu không có bằng sinh học. Chính vì thế nó bị đem ra so — và cũng chính vì thế nó gây hiểu lầm.
-
-**Phán quyết: đúng một phần.** Liều không phải chuyện bịa, và trong ít nhất một thử nghiệm được làm tử tế, nhiều hơn của cùng một vi khuẩn đúng là cho kết quả tốt hơn. Nhưng liều hữu ích là thuộc tính của một chủng cụ thể nhắm vào một kết cục cụ thể. Ra khỏi cặp đôi ấy, con số CFU lớn hơn là một thông số kỹ thuật, không phải một lợi ích.
+Một thử nghiệm theo dõi bao nhiêu người lớn bị tiêu chảy. Thử nghiệm kia đo thời gian tiêu chảy ở trẻ em. [s2] [s3]
 
 ## Nơi nhiều hơn thật sự tốt hơn
 
-Lập luận mạnh nhất cho lầm tưởng này là một thử nghiệm dò liều ngẫu nhiên, mù đôi, có đối chứng giả dược trên 255 bệnh nhân nội trú người lớn bắt đầu dùng kháng sinh [s2]. Cả hai nhánh có hoạt chất đều nhận cùng hỗn hợp *Lactobacillus acidophilus* CL1285 và *Lactobacillus casei* LBC80R; ai cũng uống hai viên nang mỗi ngày, và biến số duy nhất là một viên hay cả hai viên chứa vi khuẩn. Mỗi viên có hoạt chất chứa 50 tỷ CFU, nên nhánh liều cao nhận 100 tỷ CFU mỗi ngày [s2]. Tiêu chảy do kháng sinh xuất hiện ở 15,5 % nhóm 100 tỷ CFU, 28,2 % nhóm 50 tỷ CFU và 44,1 % nhóm giả dược [s2]. Với tiêu chảy liên quan *Clostridioides difficile*, khoảng cách còn rộng hơn: 1,2 %, 9,4 % và 23,8 % [s2].
+Lập luận mạnh nhất cho lầm tưởng này là một thử nghiệm dò liều ngẫu nhiên, mù đôi, có đối chứng giả dược trên 255 bệnh nhân nội trú người lớn bắt đầu dùng kháng sinh [s2]. Cả hai nhánh có hoạt chất đều nhận cùng hỗn hợp *Lactobacillus acidophilus* CL1285 và *Lactobacillus casei* LBC80R. Mỗi người uống hai viên mỗi ngày. Tùy nhóm, họ nhận hai viên men vi sinh, một viên men vi sinh và một viên giả dược hoặc hai viên giả dược. Mỗi viên có hoạt chất chứa 50 tỷ CFU, nên nhánh liều cao nhận 100 tỷ CFU mỗi ngày [s2]. Tiêu chảy do kháng sinh xuất hiện ở 15,5 % nhóm 100 tỷ CFU, 28,2 % nhóm 50 tỷ CFU và 44,1 % nhóm giả dược [s2]. Với tiêu chảy liên quan *Clostridioides difficile*, khoảng cách còn rộng hơn: 1,2 %, 9,4 % và 23,8 % [s2].
 
 Đó là một quan hệ liều–đáp ứng thật. Nó cũng là câu trả lời cho đúng một câu hỏi — hỗn hợp này, cặp liều này, biến chứng này, trong bệnh viện. Không có gì trong đó cấp phép cho một định luật chung về lợi khuẩn.
 
-## Nơi nhiều hơn chẳng đổi gì
+## Hai liều chênh nhau 100 lần cho kết quả gì?
 
-Làm lại đúng thí nghiệm ấy với một chủng khác và một kết cục khác thì đường cong phẳng ra. Ở 559 trẻ em Ấn Độ nằm viện vì tiêu chảy phân nước cấp, ba nhánh so sánh dung dịch bù nước đường uống đơn thuần với bù nước cộng *Lactobacillus rhamnosus* GG ở mức 10¹⁰ CFU hoặc 10¹² CFU, hai lần mỗi ngày [s3]. Cả hai nhánh lợi khuẩn đều rút ngắn tiêu chảy, giảm nhu cầu truyền dịch và rút ngắn thời gian nằm viện so với đối chứng. Giữa hai liều — chênh nhau một trăm lần — hoàn toàn không có khác biệt có ý nghĩa nào [s3].
+Cả 559 trẻ đều uống dung dịch bù nước và điện giải. Hai nhóm còn dùng *Lactobacillus rhamnosus* GG hai lần mỗi ngày, mỗi lần 10¹⁰ hoặc 10¹² CFU. Cả hai nhóm đều bị tiêu chảy trong thời gian ngắn hơn nhóm chỉ uống dung dịch bù nước. [s3]
 
-Đúng đường cong phẳng ấy lại xuất hiện trong bệnh viêm ruột mạn. Bảy mươi lăm người viêm loét đại tràng mức nhẹ đến trung bình bắt đầu một thử nghiệm ngẫu nhiên nhãn mở dùng *Lactobacillus rhamnosus* GG làm liệu pháp duy nhất trong một tháng, với 1,2 × 10¹⁰ CFU mỗi ngày hoặc gấp đôi mức đó [s4]. Cả hai nhóm liều đều cải thiện có ý nghĩa so với mức nền của chính mình, và không hiệu quả lẫn độ an toàn nào tách được hai nhóm khỏi nhau [s4]. Không có nhánh giả dược, nên sự cải thiện đó không phải bằng chứng rằng lợi khuẩn gây ra nó — nhưng điều đáng nói ở đây là phép so giữa hai liều, và hai liều không khác nhau.
+Khác biệt giữa hai liều không có ý nghĩa thống kê. Kết quả này chưa chứng minh hai liều tương đương và cũng chưa giải thích được nguyên nhân. [s3]
 
-Một trăm lần không phải sai số làm tròn. Khi gấp một trăm lần chẳng mua được gì, thì con số chưa bao giờ là bước giới hạn.
+Bảy mươi lăm người viêm loét đại tràng mức nhẹ đến trung bình bắt đầu một thử nghiệm ngẫu nhiên nhãn mở dùng *Lactobacillus rhamnosus* GG làm liệu pháp duy nhất trong một tháng, với 1,2 × 10¹⁰ CFU mỗi ngày hoặc gấp đôi mức đó [s4]. Cả hai nhóm liều đều cải thiện có ý nghĩa so với mức nền của chính mình, và không hiệu quả lẫn độ an toàn nào tách được hai nhóm khỏi nhau [s4]. Không có nhánh giả dược, nên sự cải thiện đó không phải bằng chứng rằng lợi khuẩn gây ra nó — nhưng điều đáng nói ở đây là phép so giữa hai liều, và hai liều không khác nhau.
 
 ## Vì sao chủng và bệnh quyết định liều, chứ không phải con số
-
-Tế bào nuốt vào hiếm khi là nút thắt cổ chai. Việc sống sót qua axit dạ dày và mật mới là nút thắt, và khả năng chịu các điều kiện tiêu hóa mô phỏng thay đổi theo từng chủng, ngay cả giữa những sản phẩm bán dưới cùng một tên loài [s7]. Nút thắt còn là chuyện chủng đó có mang cơ chế nào cho điều bạn muốn hay không — một adhesin, một bacteriocin, một tín hiệu miễn dịch. Và là chuyện hệ vi sinh bản địa của bạn có cho một kẻ mới đến trụ lại hay không. Một khi đã đủ tế bào tới nơi để gạt cái cần ấy, những tế bào thêm vào chẳng có cái cần thứ hai nào để gạt.
 
 Đó là lý do tài liệu khoa học cứ dừng lại ở chủng chứ không ở con số. Một tổng quan hệ thống 228 thử nghiệm ngẫu nhiên thấy hiệu quả của lợi khuẩn vừa đặc hiệu theo chủng vừa đặc hiệu theo bệnh: ngay trong một loài, có chủng phòng được rõ rệt tiêu chảy do kháng sinh ở người lớn trong khi chủng khác chẳng cho thấy gì, và từng chủng đơn lẻ tác dụng rất khác nhau giữa các bệnh khác nhau [s5]. Gộp theo chi — đúng cách mà kệ hàng và phần lớn lời quảng cáo vẫn gộp — chôn vùi đúng điều đó.
 

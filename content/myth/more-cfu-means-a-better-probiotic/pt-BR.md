@@ -1,6 +1,6 @@
 ---
-title: "Mais UFC é melhor? 100× a mais não mudou nada"
-meta: "Uma contagem maior de UFC — mais bactérias vivas por dose — vende probiótico. Os ensaios discordam: dobrar ajudou uma vez, multiplicar por cem não mudou nada."
+title: "Mais UFC tornam um probiótico mais eficaz?"
+meta: "Um estudo mediu quantos adultos tiveram diarreia. Outro investigou quanto tempo a diarreia durou em crianças."
 kicker: "Checagem de mito"
 type: myth
 topic: gut
@@ -15,11 +15,11 @@ seo:
   pulled: "2026-09-17 — not reached within the report budget"
 author: magnus-larsen
 voice: greger
-answer: "Em parte verdade. A dose conta, mas só dentro de uma cepa e um desfecho. Num ensaio, 100 bilhões de UFC (unidades formadoras de colônias) superaram 50 bilhões na diarreia associada a antibióticos; em outro, multiplicar por cem o mesmo organismo não mudou nada em crianças com diarreia aguda. O número do rótulo fala de quantidade, não de evidência."
+answer: "Com uma mistura de duas cepas, a proporção de adultos que tiveram diarreia foi menor com a dose mais alta. Em crianças que já tinham diarreia, a comparação entre duas doses de outra preparação não mostrou diferença significativa."
 keyFacts:
   - fact: "Num ensaio randomizado, duplo-cego e de variação de dose com 255 pacientes internados, duas cápsulas por dia de uma mistura de Lactobacillus acidophilus CL1285 e Lactobacillus casei LBC80R (100 bilhões de UFC) baixaram a diarreia associada a antibióticos para 15,5 % contra 28,2 % com uma cápsula só (50 bilhões de UFC) e 44,1 % com placebo."
     source: s2
-  - fact: "Em 559 crianças indianas com diarreia aquosa aguda, Lactobacillus rhamnosus GG a 10¹⁰ UFC e a 10¹² UFC superaram as duas a reidratação oral sozinha — e não diferiram entre si."
+  - fact: "Todas as 559 crianças receberam solução de reidratação oral. Dois grupos também receberam LGG duas vezes por dia, com 10¹⁰ ou 10¹² UFC por dose. Em ambos os grupos, a diarreia durou menos do que com a solução isolada."
     source: s3
   - fact: "Em 75 pessoas com retocolite ulcerativa leve a moderada que tomaram Lactobacillus rhamnosus GG como tratamento único por um mês, a 1,2 × 10¹⁰ UFC por dia ou ao dobro disso, não apareceu nenhuma diferença de eficácia nem de segurança entre as duas doses."
     source: s4
@@ -31,9 +31,9 @@ keyFacts:
     source: s1
 faq:
   - q: "Então vale a pena pagar por mais UFC alguma vez?"
-    a: "Às vezes, e só quando um ensaio daquela cepa diz isso. O exemplo mais claro é uma mistura hospitalar em que dobrar a dose diária de 50 bilhões para 100 bilhões de UFC reduziu quase pela metade a diarreia associada a antibióticos e baixou a diarreia associada a Clostridioides difficile de 9,4 % para 1,2 % [s2]. É uma mistura, um cenário, um desfecho. É evidência sobre aquele produto, não uma regra para a prateleira."
-  - q: "Por que uma dose cem vezes maior não faria nada?"
-    a: "Porque o passo limitante quase nunca é quantas células você engole. É quantas sobrevivem ao estômago e à bile — a tolerância às condições gastrointestinais simuladas muda de cepa para cepa [s7] —, se a cepa tem algum mecanismo para o desfecho que te interessa e se a sua própria comunidade residente deixa ela se instalar. Assim que chegam células suficientes para disparar o efeito, acrescentar mais não tem o que disparar — que foi o que um ensaio com 559 crianças achou quando 10¹⁰ UFC e 10¹² UFC do mesmo organismo não mostraram diferença significativa em nenhuma medida [s3]."
+    a: "Às vezes, e só quando um ensaio daquela cepa diz isso. O exemplo mais claro é uma mistura hospitalar em que dobrar a dose diária de 50 bilhões para 100 bilhões de UFC reduziu quase pela metade a diarreia associada a antibióticos e baixou a diarreia associada a Clostridioides difficile de 9,4 % para 1,2 % [s2]. É evidência sobre aquele produto, não uma regra para a prateleira."
+  - q: "O que mudou com uma dose cem vezes maior?"
+    a: "A diferença entre as doses não foi estatisticamente significativa. Isso não demonstra equivalência nem explica o mecanismo envolvido. [s3]"
   - q: "Um produto com mais cepas é melhor que um com menos?"
     a: "Não como regra. Uma revisão de 65 ensaios randomizados com 10.863 pessoas em oito indicações comparou cepas isoladas com misturas que continham a mesma cepa e, na maioria dos casos, as duas foram equivalentes [s6]. Quando diferiram, foi nos dois sentidos: Lactobacillus rhamnosus GG sozinha protegeu mais contra a enterocolite necrosante do que duas misturas que também a continham, enquanto GG junto de Bifidobacterium lactis Bb12 superou GG sozinha para erradicar Helicobacter pylori. Número de cepas, como número de células, é uma especificação — não um resultado."
   - q: "A UFC da embalagem é a UFC que eu engulo?"
@@ -87,11 +87,7 @@ images:
   cardAlt: "Número maior é melhor? — um homem de mãos vazias no corredor de frutas e verduras no fim da manhã"
   og: "/assets/img/mbf/myth/more-cfu-means-a-better-probiotic/more-cfu-means-a-better-probiotic-og-pt-br.jpg"
   preview: "/assets/img/mbf/myth/more-cfu-means-a-better-probiotic/more-cfu-means-a-better-probiotic-preview.webp"
-  previewAlt: "Ilustração: um pequeno grupo de bactérias em bastonete ao lado de uma multidão dos mesmos bastonetes cem vezes maior, sobre muco liso"
-  plate: "/assets/img/mbf/myth/more-cfu-means-a-better-probiotic/more-cfu-means-a-better-probiotic-plate-pt-br.webp"
-  plateLines: "Primeiro — dobrar a dose ajudou uma vez · Depois — a mesma cepa, muito mais dela · Resultado — 100× a mais não mudou nada"
-  hero: "/assets/img/mbf/myth/more-cfu-means-a-better-probiotic/more-cfu-means-a-better-probiotic-hero.webp"
-  heroAlt: "Ilustração: bactérias probióticas em bastonete sobre o muco do intestino; um grupo dobrado deixa a mucosa mais calma, mas uma multidão cem vezes maior não muda nada"
+  previewAlt: "Ilustração de dois grupos de bactérias em forma de bastonete."
 referral:
   product: ""
   mayaLog: ""
@@ -104,27 +100,23 @@ gates:
 status: published
 ---
 
-Ande por qualquer corredor de suplementos e você estará andando dentro de uma corrida armamentista. Toda embalagem traz uma contagem de unidades formadoras de colônias (UFC), ela sobe de uma temporada para a outra, vem impressa maior que o nome da cepa a que pertence e é a única coisa da caixa que um consumidor consegue comparar sem um diploma de biologia. É exatamente por isso que ela é comparada — e exatamente por isso que ela engana.
-
-**Veredicto: em parte verdade.** A dose é real e, em pelo menos um ensaio bem conduzido, mais do mesmo organismo de fato produziu um resultado melhor. Mas a dose útil é uma propriedade de uma cepa específica mirando um desfecho específico. Fora desse par, um número de UFC maior é uma especificação, não um benefício.
+Um estudo mediu quantos adultos tiveram diarreia. Outro investigou quanto tempo a diarreia durou em crianças. [s2] [s3]
 
 ## Onde mais foi mesmo melhor
 
-O argumento mais forte a favor do mito é um ensaio randomizado, duplo-cego, controlado por placebo e de variação de dose com 255 adultos internados que começavam antibióticos [s2]. Os dois braços ativos receberam a mesma mistura de *Lactobacillus acidophilus* CL1285 e *Lactobacillus casei* LBC80R; todo mundo engolia duas cápsulas por dia, e a única variável era se os organismos estavam numa delas ou nas duas. Cada cápsula ativa trazia 50 bilhões de UFC, então o braço alto tomava 100 bilhões de UFC por dia [s2]. A diarreia associada a antibióticos apareceu em 15,5 % do grupo de 100 bilhões de UFC, em 28,2 % do grupo de 50 bilhões e em 44,1 % do placebo [s2]. Para a diarreia associada a *Clostridioides difficile* a distância foi ainda maior: 1,2 %, 9,4 % e 23,8 % [s2].
+O argumento mais forte a favor do mito é um ensaio randomizado, duplo-cego, controlado por placebo e de variação de dose com 255 adultos internados que começavam antibióticos [s2]. Os dois braços ativos receberam a mesma mistura de *Lactobacillus acidophilus* CL1285 e *Lactobacillus casei* LBC80R. Todos tomavam duas cápsulas por dia. Conforme o grupo, eram duas de probiótico, uma de probiótico e outra de placebo ou duas de placebo. Cada cápsula ativa trazia 50 bilhões de UFC, então o braço alto tomava 100 bilhões de UFC por dia [s2]. A diarreia associada a antibióticos apareceu em 15,5 % do grupo de 100 bilhões de UFC, em 28,2 % do grupo de 50 bilhões e em 44,1 % do placebo [s2]. Para a diarreia associada a *Clostridioides difficile* a distância foi ainda maior: 1,2 %, 9,4 % e 23,8 % [s2].
 
 Isso é uma relação dose-resposta genuína. E é também a resposta a uma pergunta só: esta mistura, este par de doses, esta complicação, no hospital. Nada ali autoriza uma lei geral sobre probióticos.
 
-## Onde mais não mudou nada
+## O que mudou com uma dose cem vezes maior?
 
-Refaça o mesmo experimento com outra cepa e outro desfecho e a curva fica plana. Em 559 crianças indianas internadas com diarreia aquosa aguda, três braços compararam a solução de reidratação oral sozinha contra a reidratação mais *Lactobacillus rhamnosus* GG a 10¹⁰ UFC ou a 10¹² UFC, duas vezes ao dia [s3]. Os dois braços com probiótico encurtaram a diarreia, reduziram a necessidade de soro na veia e encurtaram a internação em relação ao controle. Entre as duas doses — cem vezes de diferença — não houve diferença significativa nenhuma [s3].
+Todas as 559 crianças receberam solução de reidratação oral. Dois grupos também receberam *Lactobacillus rhamnosus* GG duas vezes por dia, com 10¹⁰ ou 10¹² UFC por dose. Em ambos os grupos, a diarreia durou menos do que com a solução isolada. [s3]
 
-A mesma curva plana apareceu na doença inflamatória intestinal. Setenta e cinco pessoas com retocolite ulcerativa leve a moderada entraram num ensaio randomizado aberto de *Lactobacillus rhamnosus* GG como tratamento único por um mês, a 1,2 × 10¹⁰ UFC por dia ou ao dobro disso [s4]. Os dois grupos de dose melhoraram de forma significativa em relação ao próprio ponto de partida, e nem a eficácia nem a segurança os separaram um do outro [s4]. Não havia braço de placebo, então essa melhora não é prova de que o probiótico a causou — mas o que interessa aqui é a comparação entre as duas doses, e as doses não diferiram.
+A diferença entre as doses não foi estatisticamente significativa. Isso não demonstra equivalência nem explica o mecanismo envolvido. [s3]
 
-Cem vezes não é erro de arredondamento. Quando multiplicar por cem não compra nada, o passo limitante nunca foi a contagem.
+Setenta e cinco pessoas com retocolite ulcerativa leve a moderada entraram num ensaio randomizado aberto de *Lactobacillus rhamnosus* GG como tratamento único por um mês, a 1,2 × 10¹⁰ UFC por dia ou ao dobro disso [s4]. Os dois grupos de dose melhoraram de forma significativa em relação ao próprio ponto de partida, e nem a eficácia nem a segurança os separaram um do outro [s4]. Não havia braço de placebo, então essa melhora não é prova de que o probiótico a causou — mas o que interessa aqui é a comparação entre as duas doses, e as doses não diferiram.
 
 ## Por que quem define a dose são a cepa e a doença, não o número
-
-As células engolidas raramente são o gargalo. O gargalo é sobreviver ao ácido do estômago e à bile, e a tolerância às condições gastrointestinais simuladas muda de cepa para cepa mesmo entre produtos vendidos sob o mesmo nome de espécie [s7]. Também é se a cepa carrega algum mecanismo para aquilo que você quer — uma adesina, uma bacteriocina, um sinal imunológico. E também é se a sua própria comunidade residente vai deixar uma recém-chegada se instalar. Assim que chegam células suficientes para puxar aquela alavanca, as células extras não têm uma segunda alavanca para puxar.
 
 É por isso que a literatura sempre acaba na cepa, e não no número. Uma revisão sistemática de 228 ensaios randomizados achou que a eficácia dos probióticos é específica de cepa e específica de doença: dentro de uma mesma espécie, umas cepas claramente preveniram a diarreia associada a antibióticos em adultos enquanto outras não mostraram nada, e uma mesma cepa variava muito de efeito entre doenças diferentes [s5]. Agrupar por gênero — do jeito que a prateleira agrupa e que quase toda a publicidade agrupa — enterra isso.
 
