@@ -533,20 +533,20 @@ const HOME_MEDIA = {
 
 function mediaRows(lang, clusters) {
   const media = HOME_MEDIA[lang];
-  const audioRows = media.audioLabel ? [...ARTICLE_AUDIO].map(([route, recording]) => {
+  const nativeRows = media.audioLabel ? [...ARTICLE_AUDIO].flatMap(([route, recording]) => {
     const [type, slug] = route.split('/');
     const title = recording === 'baseline-diversity' ? media.baselineTitle
       : clusters.find(c => c.type === type && c.slug === slug).langs[lang].fm.title;
     const time = mediaClock(mediaSeconds(audioMaster(recording, lang)));
-    return [`${media.audioLabel} · ${time}`, title, pageUrl(lang, type, slug) + '#audio'];
+    const url = pageUrl(lang, type, slug);
+    const audioRow = [`${media.audioLabel} · ${time}`, title, url + '#audio'];
+    if (recording !== 'cfu') return [audioRow];
+    const clock = mediaClock(mediaSeconds(join(DIST, 'media/cfu-film', lang + '.mp4')));
+    return [[`${lang === 'en' ? 'Film' : 'Фильм'} · ${clock}`, title, url + '#film'], audioRow];
   }) : [];
   return [
     [...media.film, pageUrl(lang, 'routine', 'fermented-foods-what-they-do') + '#film'],
-    ...audioRows.flatMap(row => {
-      if (!row[2].endsWith('/myth/more-cfu-means-a-better-probiotic#audio')) return [row];
-      const clock = mediaClock(mediaSeconds(join(DIST, 'media/cfu-film', lang + '.mp4')));
-      return [[`${lang === 'en' ? 'Film' : 'Фильм'} · ${clock}`, row[1], row[2].replace('#audio', '#film')], row];
-    }),
+    ...nativeRows,
     [...media.short, `https://www.youtube.com/shorts/${media.shortId}`],
   ];
 }
