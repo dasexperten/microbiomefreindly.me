@@ -1,6 +1,6 @@
 ---
-title: "Fermented foods: hindi ang kinakain mong microbes ang punto"
-meta: "Fermented foods sa pagsubok ng Stanford: 36 adulto, 17 linggo, anim na serving kada araw — tumaas ang diversity, bumaba ang 19 inflammatory protein."
+title: "Ano ang nagbago nang dumami ang pagkaing binuro?"
+meta: "Sa grupong kumain ng mas maraming pagkaing binuro, tumaas ang pagkakaiba-iba ng mga mikrobyo sa bituka. Ano ang papel ng mga buhay na kultura?"
 kicker: "Fermented foods"
 type: routine
 topic: gut
@@ -15,15 +15,15 @@ seo:
   pulled: "2026-09-17"
 author: magnus-larsen
 voice: greger
-answer: "May buhay na lactic acid bacteria ang kefir, yogurt, kimchi at sauerkraut, hanggang sandaang bilyong selula kada serving. Sa 17 linggong pagsubok ng Stanford (Cell, 2021), itinaas ng anim na serving kada araw ang diversity sa bituka at ibinaba ang 19 inflammatory na protina. Hindi tumitira ang nilulunok mong bacteria; ang nakatira ang gumagalaw. Walang laman ang pasteurisadong garapon."
+answer: "Sa grupong kumain ng mas maraming pagkaing binuro, tumaas ang pagkakaiba-iba ng mikrobyo sa bituka. Bumaba ang antas ng 19 sa 93 protinang sinukat sa serum ng dugo. Ang kabuuang pagbabago sa pagkain ang sinuri. Kailangan pang pag-aralan nang magkahiwalay ang ambag ng mga buhay na kultura at ng mga sangkap na nabubuo sa pagbuburo."
 keyFacts:
   - fact: "Ang culture sa yogurt na binibili ay mula wala pang 10⁴ hanggang 10⁹ CFU kada gramo o mL; ang komersiyal na kimchi ay may 7.14–9.23 log CFU/g ng lactic acid bacteria, samantalang ang iniulat na bilang sa sauerkraut ay mula 3.79 hanggang 8.3 log CFU/g sa iba't ibang pag-aaral."
     source: s3
   - fact: "Inilalagay ng panel ng eksperto ng ISAPP ang kisame sa hanggang 10¹¹ lactic acid bacteria sa isang serving ng buhay na yogurt o kefir."
     source: s2
-  - fact: "Sa 17 linggong randomised na pag-aaral ng Stanford, 18 adultong kumakain ng target na anim na serving ng fermented food kada araw ang nagkaroon ng dagdag na diversity ng mikrobyo sa bituka at ibinaba ang 19 sa 93 sinukat na inflammatory na protina sa dugo, kabilang ang IL-6, IL-10 at IL-12b."
+  - fact: "Sa grupong kumain ng mas maraming pagkaing binuro, tumaas ang pagkakaiba-iba ng mikrobyo sa bituka. Bumaba ang antas ng 19 sa 93 protinang sinukat sa serum ng dugo."
     source: s1
-  - fact: "Hindi pangunahing dulot ng mikrobyo sa pagkain ang dagdag na diversity: sumipa sa 5.4 % ang pagkakapatong ng bagong ASV sa bituka at ng ASV ng fermented food noong maaga, at sa mga huling punto ay hindi na ito naiba sa brasong mataas sa fiber."
+  - fact: "Sa simula ng pagbabago ng pagkain, umabot sa 5.4% ang bahagi ng mga variant ng sekuwensiya na unang nakita sa dumi at natagpuan din sa mga sampol ng pagkaing binuro."
     source: s1
   - fact: "Ang fermented na gulay na dinaanan ng init o pinasteurisa, fermented na sausage, toyo, suka, ilang kombucha, hinurnong tinapay, alak at karamihan ng beer ay nakakarating sa kumakain nang walang buhay na mikroorganismo."
     source: s2
@@ -31,13 +31,13 @@ keyFacts:
     source: s5
 faq:
   - q: "Kailangan ko ba talaga ng anim na serving kada araw?"
-    a: "Iyon ang sinubok, hindi napatunayang pinakamababa. Unti-unting tumaas ang brasong Stanford sa loob ng apat na linggo at nag-average ng 6.3 serving kada araw, at iyon ang dosis na may kontroladong resulta sa tao sa likod nito. Walang brasong mas maliit ang dosis sa pagsubok, kaya hindi nasubok doon ang mas maliit na dami sa halip na naipakitang bigo."
+    a: "Anim na serving bawat araw ang target. Sa pagtatapos ng panahong pinanatili ang dami ng pagkain, 6.3 serving kada araw ang karaniwan. Hindi tinukoy ng pag-aaral ang pinakamababang daming may epekto."
   - q: "Walang silbi ba ang pinasteurisang sauerkraut?"
-    a: "Hindi walang silbi, pero ibang pagkain ito para sa layuning ito. Tinatanggal ng init ang buhay na organismo nang tuluyan, at ang buhay na organismo ang ipinapakain sa mga tao sa pagsubok. Nakakaligtas sa garapon ang asido at ang amoy na nilikha ng fermentation; hindi ang ekolohiya. Kung bumibili ka para sa mikrobyo, bumili sa chiller at tingnan kung sinasabi ng label na buhay o hindi pinasteurisa."
+    a: "Pagkaing binuro pa rin ang pasteurized na sauerkraut. Maaaring mawalan ng aktibidad ang mga buhay na kultura kapag pinainitan. Hindi inihambing sa pag-aaral sa Stanford ang sauerkraut bago at pagkatapos ng pasteurisasyon."
   - q: "Pareho ba ang fermented food at ang probiotic?"
     a: "Hindi, at malinaw ang sinasabi ng panel ng ISAPP: para lang sa mahusay na natukoy at nailarawang buhay na mikroorganismong may naipakitang benepisyo sa kalusugan ang salitang probiotic, kaya hindi maaaring gamiting magkapalit ang dalawang termino. Karamihan ng fermented food ay hindi pa nailalarawan ang komunidad sa ganoong pamantayan."
   - q: "Kasama ba ang kombucha?"
-    a: "Kung buhay lang ito. Isa ang kombucha sa mga pagkain sa diyetang Stanford, pero inilista ng parehong panel ng eksperto ang ilang kombucha kasama ng mga produktong dinaanan ng init na nakakarating sa kumakain nang walang buhay na mikroorganismo. Kailangang sabihin ito ng bote, at marami ang hindi nagsasabi."
+    a: "Binuburo ang kombucha. Pinaiinit ito ng ilang tagagawa pagkatapos ng pagbuburo. Depende sa pagproseso kung may natitirang buhay na kultura sa inumin."
   - q: "Maaayos ba nito ang bituka ko?"
     a: "Walang sumusuporta rito sa nabanggit. Tatlumpu't anim na malusog na adulto sa loob ng 17 linggong protokol ay pag-aaral ng mekanismo; hindi makabuluhan ang pangunahing kalalabasan nito, ang iskor ng tugon ng cytokine, sa kahit aling braso; at tinawag mismo ng mga may-akda ng malaking survey sa 6,811 katao na maselan ang mga pagkakaibang nakita nila. Makatuwirang ugali ito na may paunang ebidensiya, hindi paggamot."
 sources:
@@ -94,33 +94,29 @@ Hindi bersiyon ng iisang bagay ang apat. Ang yogurt ang pinakamakitid: dalawang 
 
 ## Ang pagsubok na naglagay ng numero rito
 
-Nagpatakbo sina Wastyk, Fragiadakis at mga kasama sa Stanford ng randomised na pag-aaral sa loob ng 17 linggong protokol — 10 linggong interbensiyon sa diyeta na may tatlong linggong panimula bago nito at apat na linggong pagsubaybay pagkatapos [s1]: 36 na sa pangkalahatan ay malusog na adulto, 18 bawat braso [s1], sa diyetang mataas sa fiber o mataas sa fermented food. Isang serving ay tinukoy bilang 6 oz ng kombucha, yogurt o kefir, isang-kapat na tasa ng kimchi o sauerkraut, 2 oz ng inuming brine ng gulay [s1]. Umakyat nang unti-unti sa loob ng apat na linggo tungo sa target na anim na serving kada araw [s1], at nag-average ang brasong fermented food ng 6.3 ± 2.9 serving kada araw sa dulo ng panahon ng paghawak [s1].
+Kasama sa pagsusuri ang 36 na adulto, 18 sa bawat grupo. Dinagdagan ng isang grupo ang kanilang kinakain na fiber at ng isa naman ang mga pagkaing binuro. [s1] Isang serving ay tinukoy bilang 6 oz ng kombucha, yogurt o kefir, isang-kapat na tasa ng kimchi o sauerkraut, 2 oz ng inuming brine ng gulay [s1]. Umakyat nang unti-unti sa loob ng apat na linggo tungo sa target na anim na serving kada araw [s1], at nag-average ang brasong fermented food ng 6.3 ± 2.9 serving kada araw sa dulo ng panahon ng paghawak [s1].
 
 Dalawang bagay ang nangyari. Tumaas ang alpha diversity ng mikrobyo sa bituka sa tatlong sukat — nakitang ASV, PD whole tree at Shannon [s1] — at nanatili itong mataas sa buong apat na linggong panahon ng pagpili pagkatapos [s1]. At bumaba ang 19 sa 93 sinukat na inflammatory na protina sa dugo, kabilang ang IL-6, IL-10 at IL-12b [s1].
 
-Wala sa dalawa ang ginawa ng brasong mataas sa fiber: hindi gumalaw ang diversity sa buong kohorte [s1], at wala sa 19 cytokine na bumaba sa brasong fermented ang nagbago sa brasong fiber [s1]. At ang babala, nang malakas, dahil sinasabi ito ng papel: hindi makabuluhan ang pangunahing kalalabasan ng pag-aaral, ang iskor ng tugon ng cytokine, sa kahit aling braso [s1]. Pangalawahin ang pangunahing resulta rito.
+Ang pangunahing sukatan ay ang marka ng tugon ng mga cytokine. Sa alinmang grupo, hindi umabot sa antas ng statistical significance ang pagbabago sa markang ito. Sinuri rin ang pagkakaiba-iba ng mikrobyo at ang mga indibidwal na protina bilang karagdagang mga sukatan. [s1]
 
-## Bakit tumaas ang diversity, samantalang hindi nanatili ang mikrobyo
+## Ano ang nakita sa mga sampol ng pagkain at ng dumi?
 
-Ito ang natuklasang dapat magpabago sa iniisip mo tungkol sa garapon. Sinundan ng pangkat ng Stanford ang sequence ng mga pagkain pati ng dumi, at itinanong kung ang mga bagong organismo sa bituka ng mga tao ay iyong kinain nila. Kadalasan, hindi: sumipa sa 5.4 % ang pagkakapatong ng bagong ASV sa bituka at ng ASV ng fermented food noong maaga sa interbensiyon at, sa bandang huli, hindi na ito naiba sa brasong fermented kumpara sa brasong fiber [s1]. Napagpasiyahan ng mga may-akda na hindi pangunahing dulot ng kinaing mikrobyo ang pagtaas ng diversity, kundi ng paggalaw sa loob ng nakatirang komunidad o ng bagong nadagdag dito [s1].
+Sa simula ng pagbabago ng pagkain, umabot sa 5.4% ang bahagi ng mga variant ng sekuwensiya na unang nakita sa dumi at natagpuan din sa mga sampol ng pagkaing binuro. [s1]
 
-Sa mekanismo, iyon ang mas kawili-wiling kuwento. Hindi lang selula ang fermented food; lahat ito ng ginawa ng selula habang nakaupo ang garapon — organikong asido, peptide, hinati-hating asukal — na dumarating araw-araw sa bitukang tumutugon ang mga nakatira sa kemistring iyon. Kung alin sa kanila ang gumagawa ng trabaho, walang nakapaghihiwalay pa. Ang tinatanggal ng pagsubok ay ang larawang pinapatakbo ng marketing: lumunok ng bacteria, lumipat ang bacteria, tumaas ang diversity.
+Hindi masasabi sa pagtutugmang ito kung ilang mikrobyo mula sa pagkain ang nakaligtas o nanatili sa bituka. [s1]
 
-## Ano ang tinatanggal ng pasteurisation
+## Ano ang papel ng mga buhay na mikrobyo?
 
-Ang buhay na kalahati, nang buo. Malinaw ang panel ng ISAPP na ang fermented na gulay na dinaanan ng init o pinasteurisa, ang fermented na sausage, ang toyo, ang suka at ang ilang kombucha ay walang buhay na mikroorganismo sa oras na kainin ang mga ito [s2]. Hinuhurno ang tinapay pagkatapos ng fermentation, at diretsong pinapatay niyon ang mga organismo; dumadaan ang alak at ang karamihan ng beer sa mga hakbang na nag-aalis ng buhay na mikroorganismo; inihahaw ang butil ng kape at ng tsokolate [s2].
-
-Kaya hindi iisang pagkain para sa layuning ito ang sauerkraut na matatagalan sa istante at ang garapon sa repriherador. Parehong fermented; isa lang ang buhay. Nakakaligtas sa init ang itinayo ng fermentation sa lasa; hindi ang ekolohiya.
+Pagkaing binuro pa rin ang pasteurized na sauerkraut. Maaaring mawalan ng aktibidad ang mga buhay na kultura kapag pinainitan. Hindi inihambing sa pag-aaral sa Stanford ang sauerkraut bago at pagkatapos ng pasteurisasyon. [s2][s1]
 
 ## Ang isang benepisyong talagang nilulunok na selula
 
 May isang eksepsiyong tumatakbo sa kabilang direksiyon. Nakakatiis sa lactose sa yogurt ang mga taong hindi ito matunaw, at ang dahilan ay ang nilulunok na bacteria: protektado sa loob ng selula ang lactase nila, nakakaligtas ito sa tiyan, at gumagana sa maliit na bituka habang tumataas ang pH at bumabagal ang pagdaan [s5]. Halos pare-parehong mahusay dito ang komersiyal na yogurt dahil pare-pareho silang may humigit-kumulang 10⁸ bacteria kada mL [s5]. Nakasulat sa paligid ng buhay na culture ng yogurt ang inaprubahang pahayag sa kalusugan ng Europa para sa panunaw ng lactose [s2]; initin ang yogurt at mawawala ang mga selula, at mawawala rin ang lactase na nakakanlong sa loob nila.
 
-## Ano ang itsura ng isang linggo
+## Gaano karami ang kinain ng mga kalahok?
 
-Anim na serving kada araw ang sinubok [s1], at marami iyon. Ito rin lang ang tanging daming may kontroladong pagsubok sa likod, kaya ituring itong sinubok na dosis, hindi ang pinakamababang kapaki-pakinabang — walang brasong mas maliit ang dosis sa pagsubok [s1].
-
-Isang linggong umaabot doon: 6 oz na lalagyan ng buhay na yogurt o kefir sa almusal [s1], isang-kapat na tasa ng kimchi o sauerkraut sa tanghalian at sa hapunan [s1], at may fermented na kasama sa dalawa pang kainan. Magpalit-palit sa halip na ulitin: may magkakaibang organismo sa magkakaibang dami ang apat [s2][s3], at halo ang ipinakain ng pagsubok, hindi isang produkto.
+Anim na serving bawat araw ang target. Sa pagtatapos ng panahong pinanatili ang dami ng pagkain, 6.3 serving kada araw ang karaniwan. Hindi tinukoy ng pag-aaral ang pinakamababang daming may epekto. [s1]
 
 Mas katamtaman ang larawang obserbasyonal. Inihambing nina Taylor ang dumi ng 6,811 katao sa American Gut Project [s4] at nakita ang mga pagkakaiba sa pagitan ng kumakain at hindi kumakain na makabuluhan sa estadistika pero, sa sarili nilang salita, maselan [s4], na may dagdag na conjugated linoleic acid sa mga kumakain [s4]. Totoo. Maliit. Hindi patunay ng sanhi.
 
@@ -128,4 +124,4 @@ Mas katamtaman ang larawang obserbasyonal. Inihambing nina Taylor ang dumi ng 6,
 
 Hindi nito sinasabing may ginagamot ang fermented food: pag-aaral ng mekanismo na may hindi naabot na pangunahing endpoint [s1] ang 36 malusog na adulto sa loob ng 17 linggong protokol [s1]. Hindi nito sinasabing naibabalik ng isang kapsula ang epekto; walang nakakaalam kung aling bahagi ng pagkain ang may sala. At hindi nito sinasabing hawak ng garapon mo ang hawak ng mga garapon sa pag-aaral — umuugoy ang bilang nang sunod-sunod na hanay ng laki sa pagitan ng tatak at ng haba sa istante [s3].
 
-Ang sinasabi nito ay sapat na maikli para dalhin sa tindahan. Bumili ng malamig, bumili ng buhay, kainin sa halos lahat ng araw, at pag-iba-ibahin ang kinakain. Mapurol na utos na nakapatong sa kawili-wiling natuklasan: mas mahalaga ang iniiwan ng bacteriang nilulunok mo kaysa sa kanila mismo.
+Ang kabuuang pagbabago sa pagkain ang sinuri. Kailangan pang pag-aralan nang magkahiwalay ang ambag ng mga buhay na kultura at ng mga sangkap na nabubuo sa pagbuburo. [s1]

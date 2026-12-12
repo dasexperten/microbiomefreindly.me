@@ -1,6 +1,6 @@
 ---
-title: "Alimentos fermentados: los microbios que te comes no son lo importante"
-meta: "Stanford siguió a 36 adultos durante 17 semanas, la mitad con seis raciones al día: subió la diversidad intestinal y bajaron 19 proteínas inflamatorias."
+title: "¿Qué cambió al comer más alimentos fermentados?"
+meta: "En el grupo que comió más fermentados aumentó la diversidad de la microbiota intestinal. ¿Qué papel tuvieron los cultivos vivos?"
 kicker: "Alimentos fermentados"
 type: routine
 topic: gut
@@ -15,15 +15,15 @@ seo:
   pulled: "2026-09-16"
 author: magnus-larsen
 voice: greger
-answer: "Kéfir, yogur, kimchi y chucrut llevan bacterias lácticas vivas, hasta cien mil millones por ración. En un ensayo de Stanford de 17 semanas (Cell, 2021), seis raciones al día subieron la diversidad intestinal y bajaron 19 proteínas inflamatorias. Las bacterias que tragas casi no se quedan: se mueve tu comunidad residente. Los frascos pasteurizados no llevan ninguna."
+answer: "En el grupo que comió más fermentados aumentó la diversidad de la microbiota intestinal y bajaron los niveles de 19 de las 93 proteínas medidas en el suero. El ensayo evaluó el cambio de dieta en conjunto. Queda por determinar la contribución de los cultivos vivos y de los compuestos que se forman durante la fermentación."
 keyFacts:
   - fact: "Los cultivos del yogur de venta al público van desde menos de 10⁴ hasta 10⁹ UFC por gramo o mililitro; el kimchi comercial lleva 7,14–9,23 log UFC/g de bacterias lácticas, y los recuentos publicados del chucrut van de 3,79 a 8,3 log UFC/g según el estudio."
     source: s3
   - fact: "Un panel de expertos convocado por la ISAPP sitúa el techo en hasta 10¹¹ bacterias lácticas en una sola ración de yogur o kéfir vivos."
     source: s2
-  - fact: "En un estudio aleatorizado de Stanford de 17 semanas, 18 adultos que comían un objetivo de seis raciones de alimento fermentado al día ganaron diversidad microbiana intestinal y bajaron 19 de las 93 proteínas inflamatorias del suero medidas, entre ellas la IL-6, la IL-10 y la IL-12b."
+  - fact: "En el grupo que comió más fermentados aumentó la diversidad de la microbiota intestinal y bajaron los niveles de 19 de las 93 proteínas medidas en el suero."
     source: s1
-  - fact: "La ganancia de diversidad no se debió sobre todo a los microbios del alimento: el solapamiento entre las ASV nuevas del intestino y las ASV de los alimentos fermentados llegó como mucho al 5,4 % al principio y, más adelante, no se distinguió del de la rama de mucha fibra."
+  - fact: "Al principio de la intervención, hasta el 5,4 % de las variantes de secuencia detectadas por primera vez en las heces también aparecieron en los alimentos analizados."
     source: s1
   - fact: "Las verduras fermentadas tratadas con calor o pasteurizadas, el embutido fermentado, la salsa de soya, el vinagre, algunas kombuchas, el pan horneado, el vino y la mayoría de las cervezas llegan a quien los come sin ningún microorganismo vivo."
     source: s2
@@ -31,13 +31,13 @@ keyFacts:
     source: s5
 faq:
   - q: "¿De verdad necesito seis raciones al día?"
-    a: "Eso es lo que se probó, no un mínimo demostrado. La rama de Stanford subió poco a poco durante cuatro semanas y promedió 6,3 raciones al día, y esa es la dosis con un resultado humano controlado detrás. El ensayo no tuvo una rama con dosis menor, así que una cantidad más pequeña está sin probar allí, no demostrada como insuficiente."
+    a: "El objetivo era llegar a seis raciones diarias. Al final de la fase de mantenimiento, los participantes consumían una media de 6,3 al día. No se determinó una cantidad mínima eficaz."
   - q: "¿El chucrut pasteurizado no sirve de nada?"
-    a: "No es inútil, pero para este fin es otro alimento. El calor elimina del todo a los organismos vivos, y los organismos vivos son lo que el ensayo estaba dando de comer. Los ácidos y los aromas que creó la fermentación sobreviven al frasco; la ecología no. Si compras por los microbios, compra del refrigerador y revisa que la etiqueta diga vivo o sin pasteurizar."
+    a: "El chucrut pasteurizado sigue siendo un alimento fermentado. El calor puede inactivar los cultivos vivos. En Stanford no se comparó el chucrut antes y después de la pasteurización."
   - q: "¿Un alimento fermentado es lo mismo que un probiótico?"
     a: "No, y el panel de la ISAPP lo dice sin rodeos: probiótico solo se aplica a microorganismos vivos bien definidos y caracterizados con un beneficio para la salud demostrado, de modo que los dos términos no son intercambiables. A la mayoría de los alimentos fermentados nunca les han caracterizado su comunidad con ese nivel de exigencia."
   - q: "¿La kombucha cuenta?"
-    a: "Solo si está viva. La kombucha fue uno de los alimentos de la dieta de Stanford, pero ese mismo panel de expertos incluye algunas kombuchas entre los productos tratados con calor que llegan a quien los come sin ningún microorganismo vivo. La botella tiene que decírtelo, y muchas no lo hacen."
+    a: "La kombucha es una bebida fermentada. Algunos fabricantes la calientan después de la fermentación. Que contenga cultivos vivos depende de cómo se haya elaborado."
   - q: "¿Esto me va a arreglar el intestino?"
     a: "Nada de lo que hay aquí sostiene esa afirmación. Treinta y seis adultos sanos a lo largo de un protocolo de 17 semanas es un estudio de mecanismo; su desenlace principal, una puntuación de respuesta de citocinas, no fue significativo en ninguna de las dos ramas; y la gran encuesta sobre 6.811 personas encontró diferencias que sus propios autores llaman sutiles. Esto es un hábito razonable con pruebas tempranas, no un tratamiento."
 sources:
@@ -94,33 +94,29 @@ Los cuatro no son versiones de una misma cosa. El yogur es el más estrecho: dos
 
 ## El ensayo que le puso un número
 
-Wastyk, Fragiadakis y sus colegas, en Stanford, hicieron un estudio aleatorizado a lo largo de un protocolo de 17 semanas —una intervención dietética de 10 semanas, con tres semanas de base antes y cuatro semanas de seguimiento después [s1]—: 36 adultos generalmente sanos, 18 por rama [s1], con una dieta rica en fibra o una dieta rica en alimentos fermentados. Una ración se definió como 6 onzas de kombucha, yogur o kéfir, un cuarto de taza de kimchi o chucrut, o 2 onzas de bebida de salmuera vegetal [s1]. Una subida progresiva de cuatro semanas llevó a un objetivo de seis raciones al día [s1], y la rama de fermentados promedió 6,3 ± 2,9 raciones diarias al final del mantenimiento [s1].
+El análisis incluyó a 36 adultos, 18 por grupo. Un grupo aumentó el consumo de fibra y el otro, el de alimentos fermentados. [s1] Una ración se definió como 6 onzas de kombucha, yogur o kéfir, un cuarto de taza de kimchi o chucrut, o 2 onzas de bebida de salmuera vegetal [s1]. Una subida progresiva de cuatro semanas llevó a un objetivo de seis raciones al día [s1], y la rama de fermentados promedió 6,3 ± 2,9 raciones diarias al final del mantenimiento [s1].
 
 Pasaron dos cosas. La diversidad alfa microbiana del intestino subió en tres medidas —ASV observadas, PD whole tree y Shannon [s1]— y se mantuvo alta durante las cuatro semanas de elección libre posteriores [s1]. Y 19 de las 93 proteínas inflamatorias del suero medidas bajaron, la IL-6, la IL-10 y la IL-12b entre ellas [s1].
 
-La rama de mucha fibra no hizo ninguna de las dos cosas: la diversidad no se movió en el conjunto de la cohorte [s1], y ninguna de las 19 citocinas que bajaron en la rama de fermentados cambió en la rama de fibra [s1]. Y la advertencia, en voz alta, porque el artículo la dice: el desenlace principal del estudio, una puntuación de respuesta de citocinas, no fue significativo en ninguna de las dos ramas [s1]. El resultado de titular es aquí uno secundario.
+La medida principal del estudio fue una puntuación de la respuesta de las citocinas. Su cambio no alcanzó significación estadística en ninguno de los dos grupos. La diversidad y las proteínas individuales se evaluaron en otros análisis. [s1]
 
-## Por qué subió la diversidad si los microbios no se quedaron
+## ¿Qué tenían en común los alimentos y las muestras de heces?
 
-Este es el hallazgo que debería cambiar cómo piensas el frasco. El equipo de Stanford secuenció también los alimentos, además de las heces, para preguntarse si los microorganismos nuevos del intestino de la gente eran los que se habían comido. En su mayoría no lo eran: el solapamiento entre las ASV nuevas del intestino y las ASV de los alimentos fermentados llegó como mucho al 5,4 % al principio de la intervención y, más adelante, no fue distinto en la rama de fermentados que en la de fibra [s1]. Los autores concluyen que el aumento de diversidad no se debió principalmente a los microbios ingeridos, sino a cambios en la comunidad residente o a nuevas incorporaciones a ella [s1].
+Al principio de la intervención, hasta el 5,4 % de las variantes de secuencia detectadas por primera vez en las heces también aparecieron en los alimentos analizados. [s1]
 
-Desde el mecanismo, esa es la historia más interesante. Un alimento fermentado no son solo células; es todo lo que las células fabricaron mientras el frasco estuvo ahí —ácidos orgánicos, péptidos, azúcares ya rotos— y que llega cada día a un intestino cuyos residentes responden a esa química. Cuál de esas cosas hace el trabajo, nadie lo ha aislado. Lo que el ensayo descarta es la escena sobre la que corre el marketing: tragas bacterias, las bacterias se instalan, la diversidad sube.
+Esa coincidencia no permite saber cuántos microbios de la comida sobrevivieron o se establecieron en el intestino. [s1]
 
-## Qué quita la pasteurización
+## ¿Qué papel tuvieron los cultivos vivos?
 
-La mitad viva, entera. El panel de la ISAPP dice de forma explícita que las verduras fermentadas tratadas con calor o pasteurizadas, el embutido fermentado, la salsa de soya, el vinagre y algunas kombuchas no contienen microorganismos vivos para cuando se comen [s2]. El pan de levadura se hornea después de fermentar, lo que mata a los microorganismos de golpe; el vino y la mayoría de las cervezas pasan por etapas que eliminan los microorganismos vivos; los granos de café y de cacao se tuestan [s2].
-
-Así que el chucrut de anaquel y el frasco refrigerado no son el mismo alimento para este fin. Los dos se fermentaron; solo uno está vivo. Lo que la fermentación construyó en el sabor sobrevive al calor; la ecología no.
+El chucrut pasteurizado sigue siendo un alimento fermentado. El calor puede inactivar los cultivos vivos. En Stanford no se comparó el chucrut antes y después de la pasteurización. [s2][s1]
 
 ## El único beneficio que sí son las células que te tragas
 
 Una excepción va en sentido contrario. Las personas que no pueden digerir la lactosa la toleran en el yogur, y la razón son las bacterias que se tragan: su lactasa va protegida dentro de las células, sobrevive al estómago y trabaja en el intestino delgado a medida que sube el pH y se enlentece el tránsito [s5]. Los yogures comerciales hacen esto más o menos igual de bien porque todos llevan alrededor de 10⁸ bacterias por mililitro [s5]. La declaración de salud aprobada en Europa para la digestión de la lactosa está escrita en torno a los cultivos vivos del yogur [s2]; calienta el yogur y se van las células, y con ellas se va la lactasa que guardaban dentro.
 
-## Cómo se ve una semana
+## ¿Cuánto comieron los participantes?
 
-Seis raciones al día es lo que se probó [s1], y es mucho. Es también la única cantidad con un ensayo controlado detrás, así que trátala como la dosis probada y no como la mínima útil: el ensayo no tuvo una rama con dosis menor [s1].
-
-Una semana que llega ahí: un vaso de 6 onzas de yogur vivo o de kéfir en el desayuno [s1], un cuarto de taza de kimchi o de chucrut en la comida y en la cena [s1], y algo fermentado junto a otras dos comidas. Rota en vez de repetir: los cuatro llevan microorganismos distintos en cantidades distintas [s2][s3], y el ensayo daba una mezcla, no un producto.
+El objetivo era llegar a seis raciones diarias. Al final de la fase de mantenimiento, los participantes consumían una media de 6,3 al día. No se determinó una cantidad mínima eficaz. [s1]
 
 El retrato observacional es más modesto. Taylor y sus colegas compararon las heces de 6.811 personas del American Gut Project [s4] y encontraron diferencias entre quienes los consumían y quienes no, estadísticamente significativas pero, en su propia palabra, sutiles [s4], con un enriquecimiento de ácido linoleico conjugado entre los consumidores [s4]. Reales. Pequeñas. No una prueba de causa.
 
@@ -128,4 +124,4 @@ El retrato observacional es más modesto. Taylor y sus colegas compararon las he
 
 No te dice que el alimento fermentado trate nada: 36 adultos sanos a lo largo de un protocolo de 17 semanas [s1] es un estudio de mecanismo con un desenlace principal fallido [s1]. No te dice que una cápsula reproduzca el efecto; nadie sabe qué parte del alimento es la responsable. Y no te dice que tu frasco lleve lo que llevaban los frascos del estudio: los recuentos oscilan en órdenes de magnitud entre marcas y fechas de caducidad [s3].
 
-Lo que sí te dice es lo bastante corto como para llevarlo a la tienda. Cómpralo frío, cómpralo vivo, cómelo casi todos los días, varía lo que comes. Una instrucción sosa apoyada en un hallazgo interesante: las bacterias que tragas importan menos que lo que dejan detrás.
+El ensayo evaluó el cambio de dieta en conjunto. Queda por determinar la contribución de los cultivos vivos y de los compuestos que se forman durante la fermentación. [s1]

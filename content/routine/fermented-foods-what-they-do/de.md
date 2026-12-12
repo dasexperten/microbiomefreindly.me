@@ -1,6 +1,6 @@
 ---
-title: "Fermentierte Lebensmittel: nicht die Mikroben sind der Punkt"
-meta: "Stanford, 36 Erwachsene, 17 Wochen, die Hälfte mit sechs Portionen am Tag: Die Vielfalt im Darm stieg, 19 Entzündungseiweiße fielen — nicht wegen der Mikroben."
+title: "Was änderte sich bei mehr fermentierten Lebensmitteln?"
+meta: "In der Gruppe mit mehr fermentierten Lebensmitteln nahm die Vielfalt der Darmmikroben zu. Welcher Bestandteil der Kost dazu beitrug, bleibt offen."
 kicker: "Fermentierte Lebensmittel"
 type: routine
 topic: gut
@@ -15,15 +15,15 @@ seo:
   pulled: "2026-09-16"
 author: magnus-larsen
 voice: greger
-answer: "Kefir, Joghurt, Kimchi und Sauerkraut tragen lebende Milchsäurebakterien, bis zu hundert Milliarden Zellen je Portion. In einer Stanford-Studie über 17 Wochen (Cell, 2021) hoben sechs Portionen am Tag die Vielfalt der Darmmikroben und senkten 19 entzündungsbezogene Eiweiße im Blut. Die geschluckten Bakterien siedeln sich meist nicht an; stattdessen verschiebt sich die eigene ansässige Gemeinschaft. Pasteurisierte Gläser enthalten keine."
+answer: "In der Gruppe mit mehr fermentierten Lebensmitteln stieg die Vielfalt der Darmmikroben. Die Konzentrationen von 19 der 93 untersuchten Eiweiße im Blutserum sanken. Untersucht wurde die Ernährungsumstellung als Ganzes. Welche Rolle lebende Kulturen und die bei der Fermentation entstandenen Stoffe jeweils spielten, bleibt offen."
 keyFacts:
   - fact: "Joghurtkulturen aus dem Handel reichen von unter 10⁴ bis 10⁹ KBE je Gramm oder Milliliter; Kimchi aus dem Handel trägt 7,14–9,23 log KBE/g Milchsäurebakterien, während die berichteten Keimzahlen für Sauerkraut über die Studien hinweg von 3,79 bis 8,3 log KBE/g reichen."
     source: s3
   - fact: "Ein von ISAPP einberufenes Expertengremium setzt die Obergrenze bei bis zu 10¹¹ Milchsäurebakterien in einer einzigen Portion lebendigen Joghurts oder Kefirs an."
     source: s2
-  - fact: "In einer randomisierten Stanford-Studie über 17 Wochen gewannen 18 Erwachsene, die sechs Portionen fermentierte Lebensmittel am Tag anstrebten, an Vielfalt der Darmmikroben, und 19 von 93 gemessenen entzündungsbezogenen Eiweißen im Blut fielen, darunter IL-6, IL-10 und IL-12b."
+  - fact: "In der Gruppe mit mehr fermentierten Lebensmitteln stieg die Vielfalt der Darmmikroben. Die Konzentrationen von 19 der 93 untersuchten Eiweiße im Blutserum sanken."
     source: s1
-  - fact: "Der Zuwachs an Vielfalt ging nicht in erster Linie auf die Mikroben im Essen zurück: Die Überschneidung zwischen neuen ASV im Darm und ASV aus den fermentierten Lebensmitteln erreichte früh mit 5,4 % ihren höchsten Wert und unterschied sich zu den späteren Zeitpunkten nicht mehr vom ballaststoffreichen Arm."
+  - fact: "Zu Beginn der Ernährungsumstellung fanden die Forschenden bis zu 5,4 % der im Stuhl neu nachgewiesenen Sequenzvarianten auch in den untersuchten Lebensmitteln."
     source: s1
   - fact: "Hitzebehandeltes oder pasteurisiertes fermentiertes Gemüse, Rohwurst, Sojasoße, Essig, manche Kombuchas, gebackenes Brot, Wein und die meisten Biere erreichen den Essenden ohne lebende Mikroorganismen."
     source: s2
@@ -31,13 +31,13 @@ keyFacts:
     source: s5
 faq:
   - q: "Brauche ich wirklich sechs Portionen am Tag?"
-    a: "Das ist die geprüfte Menge, kein bewiesenes Minimum. Der Stanford-Arm steigerte über vier Wochen und kam im Mittel auf 6,3 Portionen am Tag; das ist die Dosis, hinter der ein kontrolliertes Ergebnis am Menschen steht. Die Studie hatte keinen Arm mit einer kleineren Dosis, eine kleinere Menge ist dort also ungeprüft und nicht etwa als wirkungslos gezeigt."
+    a: "Das Ziel waren sechs Portionen am Tag. Am Ende der Erhaltungsphase aßen die Teilnehmenden durchschnittlich 6,3 Portionen täglich. Welche Mindestmenge einen Effekt hätte, wurde nicht untersucht."
   - q: "Ist pasteurisiertes Sauerkraut sinnlos?"
-    a: "Nicht sinnlos, aber für diesen Zweck ein anderes Lebensmittel. Die Hitze nimmt die lebenden Keime restlos heraus, und die lebenden Keime sind das, was die Studie den Menschen gab. Die Säuren und Aromen, die beim Fermentieren entstanden sind, überleben das Glas; das Ökosystem nicht. Wer wegen der Mikroben kauft, kauft aus der Kühlung und sieht nach, ob auf dem Etikett lebend oder nicht pasteurisiert steht."
+    a: "Auch pasteurisiertes Sauerkraut ist fermentiert. Durch Erhitzen können lebende Kulturen inaktiviert werden. In Stanford wurden pasteurisiertes und unpasteurisiertes Sauerkraut nicht direkt verglichen."
   - q: "Ist ein fermentiertes Lebensmittel dasselbe wie ein Probiotikum?"
     a: "Nein, und das ISAPP-Gremium sagt es unumwunden: Probiotikum gilt nur für gut definierte, charakterisierte lebende Mikroorganismen mit einem nachgewiesenen gesundheitlichen Nutzen, die beiden Begriffe sind also nicht austauschbar. Bei den meisten fermentierten Lebensmitteln ist die Gemeinschaft nie nach diesem Maßstab charakterisiert worden."
   - q: "Zählt Kombucha?"
-    a: "Nur wenn er lebt. Kombucha war eines der Lebensmittel in der Stanford-Kost, doch dasselbe Expertengremium führt manche Kombuchas unter den hitzebehandelten Erzeugnissen auf, die den Essenden ohne lebende Mikroorganismen erreichen. Die Flasche muss es sagen, und viele tun es nicht."
+    a: "Kombucha ist ein fermentiertes Getränk. Manche Hersteller erhitzen es nach der Gärung. Ob es lebende Kulturen enthält, hängt von der Verarbeitung ab."
   - q: "Bringt das meinen Darm in Ordnung?"
     a: "Nichts hiervon stützt diese Behauptung. Sechsunddreißig gesunde Erwachsene über ein Protokoll von 17 Wochen sind eine Studie zum Mechanismus; ihr primärer Endpunkt, ein Punktwert für die Zytokinantwort, war in keinem der Arme bedeutsam; und die große Erhebung an 6.811 Menschen fand Unterschiede, die ihre eigenen Autoren fein nennen. Das ist eine vernünftige Gewohnheit mit frühen Belegen, keine Behandlung."
 sources:
@@ -94,33 +94,29 @@ Die vier sind keine Spielarten einer Sache. Joghurt ist das engste: zwei Keime l
 
 ## Die Studie, die eine Zahl daraufgesetzt hat
 
-Wastyk, Fragiadakis und Kollegen in Stanford führten eine randomisierte Studie über ein Protokoll von 17 Wochen durch — eine Ernährungsphase von 10 Wochen, davor drei Wochen Ausgangsmessung und danach vier Wochen Nachbeobachtung [s1]: 36 weitgehend gesunde Erwachsene, 18 je Arm [s1], entweder auf ballaststoffreicher oder auf fermentreicher Kost. Als Portion galten 6 oz Kombucha, Joghurt oder Kefir, eine viertel Tasse Kimchi oder Sauerkraut, 2 oz Gemüselake als Getränk [s1]. Eine Steigerung über vier Wochen führte zum Ziel von sechs Portionen am Tag [s1], und der Arm mit den fermentierten Lebensmitteln kam am Ende der Haltephase im Mittel auf 6,3 ± 2,9 Portionen am Tag [s1].
+Die Auswertung umfasste 36 Erwachsene, je 18 pro Ernährungsgruppe. Eine Gruppe aß mehr Ballaststoffe, die andere mehr fermentierte Lebensmittel. [s1] Als Portion galten 6 oz Kombucha, Joghurt oder Kefir, eine viertel Tasse Kimchi oder Sauerkraut, 2 oz Gemüselake als Getränk [s1]. Eine Steigerung über vier Wochen führte zum Ziel von sechs Portionen am Tag [s1], und der Arm mit den fermentierten Lebensmitteln kam am Ende der Haltephase im Mittel auf 6,3 ± 2,9 Portionen am Tag [s1].
 
 Zweierlei geschah. Die Alpha-Vielfalt der Darmmikroben stieg nach drei Maßen — beobachtete ASV, also Amplikon-Sequenzvarianten, PD whole tree und Shannon [s1] — und blieb über die anschließenden vier Wochen freier Wahl oben [s1]. Und 19 von 93 gemessenen entzündungsbezogenen Eiweißen im Blut fielen, darunter IL-6, IL-10 und IL-12b [s1].
 
-Der ballaststoffreiche Arm tat weder das eine noch das andere: Die Vielfalt bewegte sich über die Gruppe hinweg nicht [s1], und keines der 19 Zytokine, die im Ferment-Arm fielen, änderte sich im Ballaststoff-Arm [s1]. Und der Vorbehalt, laut ausgesprochen, weil die Arbeit ihn selbst nennt: Der primäre Endpunkt der Studie, ein Punktwert für die Zytokinantwort, war in keinem der beiden Arme bedeutsam [s1]. Das Ergebnis in der Überschrift ist hier ein sekundäres.
+Der primäre Endpunkt war ein Messwert für die Zytokinantwort. In keiner der beiden Gruppen änderte er sich statistisch signifikant. Die Befunde zur Vielfalt und zu den einzelnen Proteinen stammen aus weiteren Analysen. [s1]
 
-## Warum die Vielfalt stieg, obwohl die Mikroben nicht blieben
+## Was hatten Lebensmittel und Stuhlproben gemeinsam?
 
-Das ist der Befund, der das Denken über das Glas verändern sollte. Das Stanforder Team sequenzierte auch die Lebensmittel und nicht nur den Stuhl und fragte, ob die neuen Keime im Darm der Teilnehmer solche waren, die sie gegessen hatten. Meist waren sie es nicht: Die Überschneidung zwischen neuen ASV im Darm und ASV aus den fermentierten Lebensmitteln erreichte früh in der Ernährungsphase mit 5,4 % ihren höchsten Wert und unterschied sich später im Ferment-Arm nicht mehr von der im Ballaststoff-Arm [s1]. Die Autoren schließen daraus, dass der Zuwachs an Vielfalt nicht in erster Linie auf die verzehrten Mikroben zurückging, sondern auf Verschiebungen in der ansässigen Gemeinschaft oder auf Neuzugänge zu ihr [s1].
+Zu Beginn der Ernährungsumstellung fanden die Forschenden bis zu 5,4 % der im Stuhl neu nachgewiesenen Sequenzvarianten auch in den untersuchten Lebensmitteln. [s1]
 
-Vom Mechanismus her ist das die interessantere Geschichte. Ein fermentiertes Lebensmittel besteht nicht nur aus Zellen; es ist alles, was die Zellen hergestellt haben, während das Glas dastand — organische Säuren, Peptide, aufgespaltene Zucker —, und das trifft täglich in einem Darm ein, dessen Bewohner auf diese Chemie antworten. Welcher dieser Stoffe die Arbeit tut, hat niemand herausgelöst. Was die Studie ausschließt, ist das Bild, von dem die Werbung lebt: Bakterien schlucken, Bakterien ziehen ein, Vielfalt steigt.
+Aus dieser Überschneidung lässt sich nicht ablesen, wie viele Mikroben aus dem Essen überlebten oder sich im Darm ansiedelten. [s1]
 
-## Was das Pasteurisieren herausnimmt
+## Welche Rolle spielten lebende Kulturen?
 
-Die lebendige Hälfte, vollständig. Das ISAPP-Gremium sagt ausdrücklich, dass hitzebehandeltes oder pasteurisiertes fermentiertes Gemüse, Rohwurst, Sojasoße, Essig und manche Kombuchas zum Zeitpunkt des Verzehrs keine lebenden Mikroorganismen mehr enthalten [s2]. Hefeteigbrot wird nach der Gärung gebacken, was die Keime unmittelbar abtötet; Wein und die meisten Biere durchlaufen Schritte, die die lebenden Mikroorganismen entfernen; Kaffee- und Kakaobohnen werden geröstet [s2].
-
-Das ungekühlt haltbare Sauerkraut und das Glas aus der Kühlung sind für diesen Zweck also nicht dasselbe Lebensmittel. Beide wurden fermentiert; nur eines lebt. Was die Fermentation in den Geschmack gebaut hat, überlebt die Hitze; das Ökosystem nicht.
+Auch pasteurisiertes Sauerkraut ist fermentiert. Durch Erhitzen können lebende Kulturen inaktiviert werden. In Stanford wurden pasteurisiertes und unpasteurisiertes Sauerkraut nicht direkt verglichen. [s2][s1]
 
 ## Der eine Nutzen, der wirklich an den geschluckten Zellen hängt
 
 Eine Ausnahme läuft andersherum. Menschen, die Laktose nicht verdauen können, vertragen sie im Joghurt, und der Grund sind die geschluckten Bakterien: Ihre Laktase ist im Inneren der Zellen geschützt, übersteht den Magen und arbeitet im Dünndarm, während der pH-Wert steigt und die Passage langsamer wird [s5]. Joghurts aus dem Handel leisten das etwa gleich gut, weil sie alle rund 10⁸ Bakterien je Milliliter tragen [s5]. Die in Europa zugelassene gesundheitsbezogene Angabe zur Laktoseverdauung ist um lebende Joghurtkulturen herum geschrieben [s2]; erhitzt man den Joghurt, gehen die Zellen — und mit ihnen die Laktase, die in ihnen Schutz fand.
 
-## Wie eine Woche aussieht
+## Wie viel aßen die Teilnehmenden?
 
-Sechs Portionen am Tag sind das, was geprüft wurde [s1], und das ist viel. Es ist zugleich die einzige Menge, hinter der eine kontrollierte Studie steht; nehmen Sie sie also als die geprüfte Dosis und nicht als die kleinste nützliche — die Studie hatte keinen Arm mit einer kleineren Dosis [s1].
-
-Eine Woche, die dorthin kommt: ein Becher lebendiger Joghurt oder Kefir von 6 oz zum Frühstück [s1], eine viertel Tasse Kimchi oder Sauerkraut zum Mittag- und zum Abendessen [s1] und etwas Fermentiertes neben zwei weiteren Mahlzeiten. Wechseln statt wiederholen: Die vier tragen verschiedene Keime in verschiedenen Zahlen [s2][s3], und die Studie fütterte eine Mischung, kein Produkt.
+Das Ziel waren sechs Portionen am Tag. Am Ende der Erhaltungsphase aßen die Teilnehmenden durchschnittlich 6,3 Portionen täglich. Welche Mindestmenge einen Effekt hätte, wurde nicht untersucht. [s1]
 
 Das Bild aus der Beobachtung ist bescheidener. Taylor und Kollegen verglichen den Stuhl von 6.811 Menschen aus dem American Gut Project [s4] und fanden zwischen Verzehrern und Nichtverzehrern Unterschiede, die statistisch bedeutsam waren, mit ihrem eigenen Wort aber fein [s4], dazu eine Anreicherung konjugierter Linolsäure bei den Verzehrern [s4]. Echt. Klein. Kein Beweis für eine Ursache.
 
@@ -128,4 +124,4 @@ Das Bild aus der Beobachtung ist bescheidener. Taylor und Kollegen verglichen de
 
 Es sagt nicht, dass fermentierte Lebensmittel irgendetwas behandeln: 36 gesunde Erwachsene über ein Protokoll von 17 Wochen [s1] sind eine Studie zum Mechanismus mit verfehltem primärem Endpunkt [s1]. Es sagt nicht, dass eine Kapsel die Wirkung nachbaut; niemand weiß, welcher Teil des Lebensmittels dafür verantwortlich ist. Und es sagt nicht, dass Ihr Glas enthält, was die Gläser der Studie enthielten — die Keimzahlen schwanken zwischen Marken und Haltbarkeiten um Größenordnungen [s3].
 
-Was es sagt, ist kurz genug, um es in den Laden mitzunehmen. Kalt kaufen, lebendig kaufen, an den meisten Tagen essen, abwechseln. Eine langweilige Anweisung, die auf einem interessanten Befund ruht: Die Bakterien, die Sie schlucken, zählen weniger als das, was sie hinterlassen.
+Untersucht wurde die Ernährungsumstellung als Ganzes. Welche Rolle lebende Kulturen und die bei der Fermentation entstandenen Stoffe jeweils spielten, bleibt offen. [s1]
