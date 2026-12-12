@@ -286,7 +286,7 @@ function layout({ lang, title, desc, url, alternates, bodyHtml, jsonld, ogImage,
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&family=Jost:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/assets/css/portal.css?v=${CSS_V}">
+  <link rel="stylesheet" href="/assets/css/portal.css?v=${CSS_V}">${type === 'home' && HOME_MEDIA[lang] ? '<link rel="stylesheet" href="/assets/css/home-media.css">' : ''}
   ${jsonld.map((j) => `<script type="application/ld+json">${JSON.stringify(j).replaceAll('<', '\\u003c')}</script>`).join('\n  ')}
 </head>
 <body>
@@ -455,6 +455,38 @@ function listPage(lang, type, clusters, alternates) {
   return layout({ lang, title: `${title} · ${BRAND}`, desc: t.tagline, url, alternates, bodyHtml, jsonld: ld, current: type === 'hubs' ? 'topics' : type, type: 'list' });
 }
 
+const HOME_MEDIA = {
+  en: {
+    heading: 'Watch & listen', subscribe: 'Subscribe on YouTube',
+    film: ['Film · 1:50', 'Why is sourdough still a fermented food after baking?'],
+    audio: ['Audio · 1:27', 'Weight loss and fat loss: what did the trial measure?'],
+    short: ['YouTube Short · 0:44', '5.2% of what? A closer look at a saliva study'],
+    shortId: '6dOBZar3GPU',
+  },
+  ru: {
+    heading: 'Смотреть и слушать', subscribe: 'Подписаться на YouTube',
+    film: ['Фильм · 1:36', 'Почему хлеб на закваске остаётся ферментированным после выпечки?'],
+    audio: ['Аудио · 1:15', 'Потеря веса и потеря жира. Что измеряли в исследовании?'],
+    short: ['YouTube Short · 0:45', '5,2% от чего? Как учёные сравнивали пробы слюны'],
+    shortId: 'lonsrsTkt2A',
+  },
+};
+
+function homeMedia(lang) {
+  const media = HOME_MEDIA[lang];
+  if (!media) return '';
+  const rows = [
+    [...media.film, pageUrl(lang, 'routine', 'fermented-foods-what-they-do') + '#film'],
+    [...media.audio, pageUrl(lang, 'news', 'probiotic-responders-baseline-gut-diversity') + '#audio'],
+    [...media.short, `https://www.youtube.com/shorts/${media.shortId}`],
+  ];
+  return `<section class="section section--tight home-media" id="media" aria-labelledby="media-title"><div class="wrap">
+  <h2 class="h2" id="media-title">${esc(media.heading)}</h2>
+  <ul>${rows.map(([format, title, url]) => `<li><a href="${attr(url)}"><span class="home-media__format">${esc(format)}</span><span class="home-media__title">${esc(title)}</span></a></li>`).join('')}</ul>
+  <a class="home-media__channel" href="${CHANNEL_URL}">${esc(media.subscribe)}</a>
+  </div></section>`;
+}
+
 function homePage(lang, clusters, alternates) {
   const t = UI[lang];
   const news = clusters.filter((c) => c.type === 'news' && c.langs[lang]).sort((a, b) => (b.langs[lang].fm.date || '').localeCompare(a.langs[lang].fm.date || '')).slice(0, 6);
@@ -473,7 +505,7 @@ function homePage(lang, clusters, alternates) {
     : '<div class="hero__art hero__art--empty" aria-hidden="true"></div>';
   const bodyHtml = `<section class="hero"><div class="hero__in"><div class="hero__text"><div class="kicker">${esc(t.siteName)}</div><h1>${esc(t.tagline)}</h1><p class="sub">${esc(t.aboutText)}</p><div class="hero__pills">${TOPICS.map((tp) => `<span class="pill">${esc(t.topicNames[tp])}</span>`).join('')}</div></div>${heroArt}</div></section>
 ${empty && lang !== 'en' ? `<section class="section"><div class="wrap"><p class="notice">${esc(t.preparing)} <a href="/">English →</a></p></div></section>` : ''}
-${news.length ? `<section class="section"><div class="wrap"><div class="kicker">${esc(t.nav.news)}</div><h2 class="h1">${esc(t.latestNews)}</h2><div class="grid g3" style="margin-top:30px">${news.map((c) => card(lang, c, c.langs[lang])).join('')}</div><p style="margin-top:22px"><a class="more" href="${typeUrl(lang, 'news')}">${esc(t.allNews)} →</a></p></div></section>` : ''}
+${news.length ? `<section class="section"><div class="wrap"><div class="kicker">${esc(t.nav.news)}</div><h2 class="h1">${esc(t.latestNews)}</h2><div class="grid g3" style="margin-top:30px">${news.map((c) => card(lang, c, c.langs[lang])).join('')}</div><p style="margin-top:22px"><a class="more" href="${typeUrl(lang, 'news')}">${esc(t.allNews)} →</a></p></div></section>` : ''}${homeMedia(lang)}
 ${bact.length ? `<section class="section ivory2"><div class="wrap"><div class="kicker">${esc(t.nav.bacteria)}</div><h2 class="h1">${esc(t.encyclopedia)}</h2><div class="grid g3" style="margin-top:30px">${bact.map((c) => card(lang, c, c.langs[lang])).join('')}</div><p style="margin-top:22px"><a class="more" href="${typeUrl(lang, 'bacteria')}">${esc(t.allBacteria)} →</a></p></div></section>` : ''}
 ${hubs.length ? `<section class="section"><div class="wrap"><div class="kicker">${esc(t.nav.topics)}</div><ul class="topic-list">${hubs.map((tp) => `<li><a href="${pageUrl(lang, 'hubs', tp)}">${esc(t.topicNames[tp])}</a></li>`).join('')}</ul></div></section>` : ''}`;
   const ld = [{ '@context': 'https://schema.org', '@type': 'WebSite', name: BRAND, url: abs(homeUrl(lang)), inLanguage: LOCALES.meta[lang].html, publisher: PUBLISHER }];
