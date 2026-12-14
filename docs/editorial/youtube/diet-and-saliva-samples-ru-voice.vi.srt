@@ -1,0 +1,63 @@
+1
+00:00:00,000 --> 00:00:04,060
+5,2% của cái gì?
+
+2
+00:00:04,220 --> 00:00:07,900
+11 người cung cấp mẫu nước bọt
+trong 15 tháng.
+
+3
+00:00:08,060 --> 00:00:11,260
+Ai cũng trải qua 5 giai đoạn ăn uống
+theo cùng thứ tự.
+
+4
+00:00:11,420 --> 00:00:14,300
+Hãy xếp các mẫu có hệ vi khuẩn
+giống nhau gần nhau.
+
+5
+00:00:14,460 --> 00:00:16,354
+Liệu các mẫu lấy khi dùng thêm
+
+6
+00:00:16,354 --> 00:00:18,780
+sản phẩm từ sữa có gần nhau không?
+
+7
+00:00:18,940 --> 00:00:22,940
+Còn các mẫu lấy khi ăn thêm đường
+thì sao?
+
+8
+00:00:23,100 --> 00:00:27,193
+Theo ước tính, giai đoạn ăn uống
+giải thích khoảng 5% mức biến thiên
+
+9
+00:00:27,193 --> 00:00:29,180
+về thành phần vi khuẩn giữa các mẫu.
+
+10
+00:00:29,340 --> 00:00:32,700
+Kết quả chung không đạt
+mức ý nghĩa thống kê.
+
+11
+00:00:32,860 --> 00:00:34,431
+Còn một chi tiết.
+
+12
+00:00:34,431 --> 00:00:38,680
+Ai cũng dùng thêm sản phẩm từ sữa
+ngay sau giai đoạn ăn thêm đường.
+
+13
+00:00:38,840 --> 00:00:43,160
+Làm sao tách tác động của sữa và
+các sản phẩm từ sữa khỏi chế độ ăn cũ?
+
+14
+00:00:43,320 --> 00:00:44,920
+Vẫn chưa có lời giải.
