@@ -25,8 +25,19 @@ Sign in to the channel to review the private playlists. [English Shorts](https:/
 | Gut recovery after antibiotics | [English](gut-recovery-en.mp4) · [Russian](gut-recovery-ru.mp4) | Both masters await upload. | [English](https://microbiomefriendly.me/ask/can-i-rebuild-my-gut-after-antibiotics) · [Russian](https://microbiomefriendly.me/ru/ask/can-i-rebuild-my-gut-after-antibiotics) |
 | What did four of 21 probiotic products have in common? | [English](product-check-en.mp4) · [Russian](product-check-ru.mp4) | Both masters await upload. | [English](https://microbiomefriendly.me/ask/do-probiotics-survive-stomach-acid) · [Russian](https://microbiomefriendly.me/ru/ask/do-probiotics-survive-stomach-acid) |
 | What did the trial set out to measure? · [Audio summaries and transcripts](baseline-diversity.md#audio-summaries) | [English](baseline-diversity-en.mp4) · [Russian](baseline-diversity-ru.mp4) | Both masters await upload. | [English](https://microbiomefriendly.me/news/probiotic-responders-baseline-gut-diversity) · [Russian](https://microbiomefriendly.me/ru/news/probiotic-responders-baseline-gut-diversity) |
-| [Why is sourdough still a fermented food after baking? · 16:9 documentary](sourdough.md) | [English](sourdough-en.mp4) · [Russian](sourdough-ru.mp4) | Both masters await upload. | [English](https://microbiomefriendly.me/routine/fermented-foods-what-they-do) · [Russian](https://microbiomefriendly.me/ru/routine/fermented-foods-what-they-do) |
+| [Why is sourdough still a fermented food after baking? · 16:9 documentary](sourdough.md) | [English](sourdough-en.mp4) · [Russian](sourdough-ru.mp4) | [English](https://studio.youtube.com/video/UyvKZ3eNI8E/edit) · [Russian](https://studio.youtube.com/video/WRBjZCCN5ko/edit) · [Schedule and captions](#sourdough-release) | [English](https://microbiomefriendly.me/routine/fermented-foods-what-they-do) · [Russian](https://microbiomefriendly.me/ru/routine/fermented-foods-what-they-do) |
 | [Does a higher CFU count mean a better probiotic? · 16:9 documentary](cfu.md) | [English](cfu-film-en.mp4) · [Russian](cfu-film-ru.mp4) | Both masters await upload. | [English](https://microbiomefriendly.me/myth/more-cfu-means-a-better-probiotic) · [Russian](https://microbiomefriendly.me/ru/myth/more-cfu-means-a-better-probiotic) |
+
+## Sourdough release
+
+Studio confirmed both regular videos as Scheduled for 14 December 2026. Times below are in Yerevan (UTC+4). Check these IDs before any further upload. Public access remains to be checked after release.
+
+| Audio | Watch link | Scheduled time | Published manual subtitles | Translated titles and descriptions |
+| --- | --- | --- | --- | --- |
+| English | [1:50](https://youtu.be/UyvKZ3eNI8E) | 09:00 | EN, ES, RU, VI | ES, VI |
+| Russian | [1:36](https://youtu.be/WRBjZCCN5ko) | 10:00 | RU, EN | — |
+
+The [localized cover files and chapter lists](sourdough.md) are in the release package. Studio requires phone verification for custom thumbnails and additional verification for clickable external links. The descriptions include directions through the channel profile.
 
 ## Probiotic dose audio
 
@@ -36,7 +47,7 @@ Sign in to the channel to review the private playlists. [English Shorts](https:/
 
 On 12 December 2026 at 10:56 Yerevan time, Studio reported the daily upload limit and offered a 24-hour wait. The next attempt can start on 13 December at 10:57 Yerevan time. Before selecting a file, check Content in @MicrobiomeFriendlyMe for an existing upload or draft of that language and cut. If a previous submission is uncertain, resolve its video ID in Studio first. Record the ID for each accepted file before moving to the next language.
 
-The released saliva films already have public links: [English](https://www.youtube.com/shorts/6dOBZar3GPU) and [Russian](https://www.youtube.com/shorts/lonsrsTkt2A). The private ProSci draft listed above is the superseded cut. For the revised queue, use the masters linked in the table. The sourdough documentary is a regular horizontal video, with a [localized thumbnails, descriptions and chapters](sourdough.md).
+The released saliva films already have public links: [English](https://www.youtube.com/shorts/6dOBZar3GPU) and [Russian](https://www.youtube.com/shorts/lonsrsTkt2A). The private ProSci draft listed above is the superseded cut. For the revised queue, use the masters linked in the table. The sourdough documentary is a regular horizontal video, with [localized thumbnails, descriptions and chapters](sourdough.md).
 
 The [sourdough](sourdough.md#documentary-masters) and [probiotic dose](cfu.md#documentary-masters) films have dedicated watch pages in English, Russian, Spanish and Vietnamese. Each film has two masters pending upload to YouTube.
 
